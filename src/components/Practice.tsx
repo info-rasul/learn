@@ -2,13 +2,11 @@ import { useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import type { Lesson } from '../types';
 import { useUserData } from '../lib/userData';
+import { useCourseLinks } from '../lib/courseContext';
 import { shuffle } from '../lib/tiles';
 import { formatScore, isPassing, lessonScore, PASS_SCORE, pushResult } from '../lib/scoring';
 import TaskScreen from './TaskScreen';
 import ResultStrip from './ResultStrip';
-
-/** A wrong phrase comes back after this many other phrases. */
-const RETRY_GAP = 3;
 
 function newDeck(size: number, avoidFirst?: number): number[] {
   const deck = shuffle(Array.from({ length: size }, (_, i) => i));
@@ -24,6 +22,7 @@ interface Props {
 /** Endless practice, as in the original app: phrases keep coming, the score is taken from the last 100 answers. */
 export default function Practice({ lesson, nextLesson }: Props) {
   const navigate = useNavigate();
+  const links = useCourseLinks();
   const { results, passed, settings, recordAttempt, resetLesson } = useUserData();
   const [deck, setDeck] = useState<number[]>(() => newDeck(lesson.items.length));
   const [taskKey, setTaskKey] = useState(0);
@@ -54,9 +53,9 @@ export default function Practice({ lesson, nextLesson }: Props) {
   function onNext() {
     setDeck((prev) => {
       const [head, ...rest] = prev;
-      const next = [...rest];
-      if (lastWrong.current) next.splice(Math.min(RETRY_GAP, next.length), 0, head);
-      return next.length ? next : newDeck(lesson.items.length, head);
+      // After a mistake the same sentence is the next task, as in Polyglot.
+      if (lastWrong.current) return [head, ...rest];
+      return rest.length ? rest : newDeck(lesson.items.length, head);
     });
     setTaskKey((k) => k + 1);
   }
@@ -69,11 +68,11 @@ export default function Practice({ lesson, nextLesson }: Props) {
       <b>Урок пройден — {formatScore(PASS_SCORE)} балла!</b>
       {nextLesson ? (
         <span>
-          Открыт урок {nextLesson.id} «{nextLesson.title}». <Link to={`/lesson/${nextLesson.id}`}>Перейти</Link>
+          Открыт урок {nextLesson.id} «{nextLesson.title}». <Link to={links.lesson(nextLesson.id)}>Перейти</Link>
         </span>
       ) : (
         <span>
-          Это последний урок курса. Проверьте себя на <Link to="/exam">экзамене</Link>.
+          Это последний урок курса. Проверьте себя на <Link to={links.exam}>экзамене</Link>.
         </span>
       )}
     </div>
@@ -83,7 +82,7 @@ export default function Practice({ lesson, nextLesson }: Props) {
     <TaskScreen
       key={taskKey}
       title={`Урок ${lesson.id}`}
-      backTo={`/lesson/${lesson.id}`}
+      backTo={links.lesson(lesson.id)}
       stats={
         <>
           <span title="Балл урока из 5">
@@ -98,7 +97,7 @@ export default function Practice({ lesson, nextLesson }: Props) {
         </>
       }
       menu={[
-        { label: 'Описание урока', onSelect: () => navigate(`/lesson/${lesson.id}/theory`) },
+        { label: 'Описание урока', onSelect: () => navigate(links.lesson(lesson.id, 'theory')) },
         {
           label: 'Обнулить балл урока',
           danger: true,

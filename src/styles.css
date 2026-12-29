@@ -2090,6 +2090,188 @@ body.task-open {
   writing-mode: horizontal-tb;
 }
 
+/* ---------- Course switch and Polyglot word study ---------- */
+
+.course-switch {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  padding: 0.25rem;
+  background: var(--card);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+}
+
+.course-switch a {
+  flex: 1;
+  text-align: center;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.course-switch a.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.word-study {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.word-study-bar {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 0.8rem;
+  background: #2f6fed;
+  color: #fff;
+}
+
+.word-study-bar .task-back {
+  color: #fff;
+}
+
+.word-study-train,
+.word-study-list {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.word-checks {
+  display: flex;
+  justify-content: center;
+  gap: 1.4rem;
+  padding: 1rem 0 0.4rem;
+}
+
+.word-check {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #c5c9d4;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.word-check.on {
+  background: var(--good);
+  border-color: var(--good);
+}
+
+.word-prompt {
+  padding: 1.4rem 1rem 0.6rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.word-choice-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: stretch;
+}
+
+.word-choice {
+  border: 0;
+  background: none;
+  color: #8b909c;
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+.word-choice.right {
+  color: #2f6fed;
+  font-weight: 700;
+}
+
+.word-choice.wrong {
+  color: var(--bad);
+}
+
+.word-progress {
+  position: relative;
+  height: 28px;
+  margin: 0.4rem 0 0;
+  background: #eceef3;
+}
+
+.word-progress-fill {
+  height: 100%;
+  background: #f0a202;
+}
+
+.word-progress span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  color: #5c6270;
+}
+
+.word-study-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #2f6fed;
+}
+
+.word-study-tabs button {
+  border: 0;
+  background: none;
+  color: rgba(255, 255, 255, 0.75);
+  padding: 0.85rem 0.4rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.word-study-tabs button.active {
+  color: #fff;
+}
+
+.word-group {
+  margin: 0.8rem 1rem 0.2rem;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.word-score {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #c5c9d4;
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #8b909c;
+}
+
+.word-score.mid {
+  border-color: #f0a202;
+  color: #c47d00;
+}
+
+.word-score.done {
+  border-color: #2f6fed;
+  color: #2f6fed;
+}
+
 /* ---------- Lesson menu ---------- */
 
 .lesson-menu {

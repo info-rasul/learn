@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useLessons } from '../lib/content';
+import { useCourseLinks } from '../lib/courseContext';
 import { useUserData } from '../lib/userData';
 import { AiError, analyzeHistory, hasAiKey } from '../lib/deepseek';
 import SpeakButton from '../components/SpeakButton';
@@ -9,6 +10,7 @@ import ScoreChart from '../components/ScoreChart';
 const MIN_ATTEMPTS_FOR_ANALYSIS = 10;
 
 export default function StatsPage() {
+  const links = useCourseLinks();
   const { lessons, error } = useLessons();
   const { history, analysis, saveAnalysis, results, passed } = useUserData();
   const [loading, setLoading] = useState(false);
@@ -107,7 +109,7 @@ export default function StatsPage() {
                     {t.lessonIds?.length > 0 && (
                       <div className="chips">
                         {t.lessonIds.map((id) => (
-                          <Link key={id} className="chip" to={`/lesson/${id}`}>
+                          <Link key={id} className="chip" to={links.lesson(id)}>
                             Урок {id}
                           </Link>
                         ))}

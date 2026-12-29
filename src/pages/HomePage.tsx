@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { Lesson, LessonResults } from '../types';
+import { COURSES, type CourseId } from '../lib/course';
+import { useCourseLinks } from '../lib/courseContext';
 import { useLessons } from '../lib/content';
 import { useUserData } from '../lib/userData';
 import { correctCount, formatScore, isUnlocked, lessonScore, PASS_SCORE } from '../lib/scoring';
@@ -7,8 +9,10 @@ import { groupBySection } from '../lib/sections';
 import ScoreMeter from '../components/ScoreMeter';
 
 export default function HomePage() {
+  const links = useCourseLinks();
   const { lessons, error } = useLessons();
   const { results, passed } = useUserData();
+  const course = COURSES[links.course];
 
   if (error) return <div className="error-box">{error}</div>;
   if (!lessons) return <div className="loading">Загрузка уроков…</div>;
@@ -19,11 +23,19 @@ export default function HomePage() {
 
   return (
     <div className="home">
+      <div className="course-switch" role="tablist" aria-label="Курс">
+        {(Object.keys(COURSES) as CourseId[]).map((id) => (
+          <Link key={id} role="tab" aria-selected={id === links.course} className={id === links.course ? 'active' : ''} to={COURSES[id].home}>
+            {COURSES[id].short}
+          </Link>
+        ))}
+      </div>
+
       <section className="hero">
-        <h1>Грамматика Мёрфи по методу «Полиглот»</h1>
+        <h1>{course.title}</h1>
         <p className="muted">
-          {lessons.length} уроков по разделам English Grammar in Use. Следующий урок открывается, когда в предыдущем
-          набрано {formatScore(PASS_SCORE)} балла — это 90 правильных ответов из последних 100.
+          {course.blurb} Следующий урок открывается, когда в предыдущем набрано {formatScore(PASS_SCORE)} балла — это 90
+          правильных ответов из последних 100.
         </p>
         <div className="hero-progress">
           <div className="progress">
@@ -34,11 +46,11 @@ export default function HomePage() {
           </span>
         </div>
         <div className="row">
-          <Link className="btn" to={`/lesson/${current.id}/practice`}>
+          <Link className="btn" to={links.lesson(current.id, 'practice')}>
             {passedCount === 0 && !results[current.id] ? 'Начать обучение' : `Продолжить: урок ${current.id}`}
           </Link>
           {passedCount > 0 && (
-            <Link className="btn-ghost" to="/exam">
+            <Link className="btn-ghost" to={links.exam}>
               Экзамен
             </Link>
           )}
@@ -59,7 +71,7 @@ export default function HomePage() {
             </summary>
             <div className="lesson-grid">
               {section.lessons.map((lesson) => (
-                <LessonCard key={lesson.id} lessons={lessons} lesson={lesson} results={results} passed={passed} />
+                <LessonCard key={lesson.id} lessons={lessons} lesson={lesson} results={results} passed={passed} href={links.lesson(lesson.id)} />
               ))}
             </div>
           </details>
@@ -74,11 +86,13 @@ function LessonCard({
   lesson,
   results,
   passed,
+  href,
 }: {
   lessons: Lesson[];
   lesson: Lesson;
   results: LessonResults;
   passed: number[];
+  href: string;
 }) {
   const i = lessons.indexOf(lesson);
   const unlocked = isUnlocked(lessons, i, passed);
@@ -106,7 +120,7 @@ function LessonCard({
     </>
   );
   return unlocked ? (
-    <Link to={`/lesson/${lesson.id}`} className={className}>
+    <Link to={href} className={className}>
       {content}
     </Link>
   ) : (

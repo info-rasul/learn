@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { LessonWord } from '../types';
 import { speak, speakAll, speechSupported } from '../lib/speech';
 import { useUserData } from '../lib/userData';
+import { wordGroup, wordScore } from '../lib/wordProgress';
 
 const spoken = (w: LessonWord) => (w.forms ? `${w.en}, ${w.forms}` : w.en);
 
@@ -13,11 +14,16 @@ export function wordsCount(n: number): string {
   return `${n} ${form}`;
 }
 
-/** The lesson's new words: tap a word to hear it; translations can be hidden to test yourself. */
-export default function WordList({ words }: { words: LessonWord[] }) {
+interface Props {
+  words: LessonWord[];
+  /** Per-word score 0–3, as in the Polyglot word list. */
+  scores?: Record<string, number>;
+  grouped?: boolean;
+}
+
+/** The lesson's new words: tap a word to hear it. */
+export default function WordList({ words, scores, grouped = false }: Props) {
   const { settings } = useUserData();
-  const [hideRu, setHideRu] = useState(false);
-  const [shown, setShown] = useState<Set<number>>(new Set());
   const [playing, setPlaying] = useState(-1);
   const stop = useRef<(() => void) | null>(null);
 
@@ -27,7 +33,6 @@ export default function WordList({ words }: { words: LessonWord[] }) {
     stop.current?.();
     stop.current = null;
     speak(spoken(words[i]), settings.speechRate);
-    if (hideRu) setShown((prev) => new Set(prev).add(i));
   }
 
   function toggleAll() {
@@ -39,6 +44,12 @@ export default function WordList({ words }: { words: LessonWord[] }) {
     stop.current = speakAll(words.map(spoken), settings.speechRate, setPlaying);
   }
 
+  const groups = grouped
+    ? ['Глаголы', 'Выражения', 'Слова']
+        .map((name) => ({ name, items: words.map((word, index) => ({ word, index })).filter((row) => wordGroup(row.word) === name) }))
+        .filter((group) => group.items.length)
+    : [{ name: '', items: words.map((word, index) => ({ word, index })) }];
+
   return (
     <div className="words">
       <div className="words-tools">
@@ -47,38 +58,39 @@ export default function WordList({ words }: { words: LessonWord[] }) {
             {playing >= 0 ? 'Остановить' : 'Прослушать все'}
           </button>
         )}
-        <label className="check">
-          <input
-            type="checkbox"
-            checked={hideRu}
-            onChange={(e) => {
-              setHideRu(e.target.checked);
-              setShown(new Set());
-            }}
-          />
-          Скрыть перевод
-        </label>
       </div>
-      {hideRu && <p className="muted small words-note">Вспомните перевод и нажмите на слово, чтобы проверить себя.</p>}
-      <ul className="word-list">
-        {words.map((w, i) => (
-          <li key={w.en}>
-            <button type="button" className={playing === i ? 'word-row playing' : 'word-row'} onClick={() => tap(i)}>
-              <span className="word-en">
-                <b>{w.en}</b>
-                {w.forms && <span className="word-forms"> · {w.forms.replace(/,\s*/g, ' · ')}</span>}
-              </span>
-              <span className={hideRu && !shown.has(i) ? 'word-ru hidden' : 'word-ru'}>{w.ru}</span>
-              {speechSupported && (
-                <svg className="word-speaker" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M11 5 6 9H2v6h4l5 4V5z" />
-                  <path d="M15.5 8.5a5 5 0 0 1 0 7" />
-                </svg>
-              )}
-            </button>
-          </li>
-        ))}
-      </ul>
+      {groups.map((group) => (
+        <section key={group.name || 'all'}>
+          {group.name && <h2 className="word-group">{group.name}</h2>}
+          <ul className="word-list">
+            {group.items.map(({ word, index }) => {
+              const score = scores ? wordScore(scores, word.en) : null;
+              return (
+                <li key={word.en}>
+                  <button type="button" className={playing === index ? 'word-row playing' : 'word-row'} onClick={() => tap(index)}>
+                    {score !== null && (
+                      <span className={score >= 3 ? 'word-score done' : score > 0 ? 'word-score mid' : 'word-score'} aria-label={`Балл ${score}`}>
+                        {score || ''}
+                      </span>
+                    )}
+                    <span className="word-en">
+                      <b>{word.en}</b>
+                      {word.forms && <span className="word-forms"> · {word.forms.replace(/,\s*/g, ' · ')}</span>}
+                    </span>
+                    <span className="word-ru">{word.ru}</span>
+                    {speechSupported && (
+                      <svg className="word-speaker" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M11 5 6 9H2v6h4l5 4V5z" />
+                        <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                      </svg>
+                    )}
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
     </div>
   );
 }

@@ -1,0 +1,1260 @@
+{
+  "id": 19,
+  "section": "Perfect",
+  "title": "Future Perfect",
+  "subtitle": "Готовность к будущему сроку",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Future Perfect нужен, когда действие уже будет закончено к будущему сроку. Форма: <b>will have + третья форма</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Есть срок готовности: by Friday, by then.",
+        "Важно, что к этому моменту дело уже будет сделано."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Просто будущее действие без срока готовности: on Friday, tomorrow."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Will без have — просто будущее. Will have — уже готово к сроку."
+    }
+  ],
+  "words": [
+    {
+      "en": "by the time",
+      "ru": "к тому времени, как"
+    },
+    {
+      "en": "ski",
+      "ru": "кататься на лыжах",
+      "forms": "skied, skied"
+    },
+    {
+      "en": "land",
+      "ru": "приземляться",
+      "forms": "landed, landed"
+    },
+    {
+      "en": "match",
+      "ru": "матч"
+    },
+    {
+      "en": "interview",
+      "ru": "собеседование"
+    },
+    {
+      "en": "birthday",
+      "ru": "день рождения"
+    },
+    {
+      "en": "ready",
+      "ru": "готовый"
+    },
+    {
+      "en": "result",
+      "ru": "результат"
+    },
+    {
+      "en": "email",
+      "ru": "электронная почта"
+    },
+    {
+      "en": "storm",
+      "ru": "гроза, буря"
+    },
+    {
+      "en": "noon",
+      "ru": "полдень"
+    },
+    {
+      "en": "June",
+      "ru": "июнь"
+    },
+    {
+      "en": "July",
+      "ru": "июль"
+    },
+    {
+      "en": "Tuesday",
+      "ru": "вторник"
+    },
+    {
+      "en": "summer holidays",
+      "ru": "летние каникулы"
+    },
+    {
+      "en": "pay back",
+      "ru": "вернуть деньги"
+    },
+    {
+      "en": "make coffee",
+      "ru": "варить кофе"
+    },
+    {
+      "en": "worry",
+      "ru": "волноваться",
+      "forms": "worried, worried"
+    },
+    {
+      "en": "feel sick",
+      "ru": "плохо себя чувствовать"
+    },
+    {
+      "en": "surprised",
+      "ru": "удивлённый"
+    },
+    {
+      "en": "sunny",
+      "ru": "солнечный"
+    },
+    {
+      "en": "early",
+      "ru": "рано"
+    },
+    {
+      "en": "later",
+      "ru": "позже"
+    },
+    {
+      "en": "in a year",
+      "ru": "через год"
+    },
+    {
+      "en": "be sure",
+      "ru": "быть уверенным"
+    },
+    {
+      "en": "guess",
+      "ru": "угадать",
+      "forms": "guessed, guessed"
+    },
+    {
+      "en": "easily",
+      "ru": "легко"
+    },
+    {
+      "en": "check",
+      "ru": "проверять",
+      "forms": "checked, checked"
+    },
+    {
+      "en": "lend",
+      "ru": "одалживать",
+      "forms": "lent, lent"
+    },
+    {
+      "en": "boot",
+      "ru": "ботинок"
+    },
+    {
+      "en": "fish",
+      "ru": "рыба"
+    },
+    {
+      "en": "colour",
+      "ru": "цвет"
+    },
+    {
+      "en": "warm",
+      "ru": "тёплый"
+    },
+    {
+      "en": "blue",
+      "ru": "синий"
+    },
+    {
+      "en": "crash",
+      "ru": "врезаться",
+      "forms": "crashed, crashed"
+    },
+    {
+      "en": "call back",
+      "ru": "перезвонить"
+    },
+    {
+      "en": "make it",
+      "ru": "успеть"
+    },
+    {
+      "en": "everyone",
+      "ru": "все"
+    },
+    {
+      "en": "pass",
+      "ru": "сдать",
+      "forms": "passed, passed"
+    },
+    {
+      "en": "use",
+      "ru": "пользоваться",
+      "forms": "used, used"
+    }
+  ],
+  "items": [
+    {
+      "ru": "К тому времени как ты приедешь, я уже закончу отчёт.",
+      "en": [
+        "By the time you arrive, I will have finished the report."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже покатаюсь.",
+      "en": [
+        "By Friday I will have skied."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже приземлюсь.",
+      "en": [
+        "By Friday I will have landed."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже найду матч.",
+      "en": [
+        "By Friday I will have found the match."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже прошёл собеседование.",
+      "en": [
+        "By Friday I will have had the interview."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже отметил день рождения.",
+      "en": [
+        "By Friday I will have celebrated the birthday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице отчёт уже будет готовым.",
+      "en": [
+        "By Friday the report will already be ready."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже найду результат.",
+      "en": [
+        "By Friday I will have found the result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже найду письмо.",
+      "en": [
+        "By Friday I will have found the email."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице гроза уже закончилась.",
+      "en": [
+        "By Friday the storm will have stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К полудню я уже закончу отчёт.",
+      "en": [
+        "By noon I will have finished the report."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К июню я уже закончу курс.",
+      "en": [
+        "By June I will have finished the course."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К июлю я уже уеду.",
+      "en": [
+        "By July I will have left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вторнику я уже оплачу счёт.",
+      "en": [
+        "By Tuesday I will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К июлю летние каникулы уже начнутся.",
+      "en": [
+        "By July the summer holidays will have started."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже верну долг.",
+      "en": [
+        "By Friday I will have paid back the loan."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К восьми я уже сварю кофе.",
+      "en": [
+        "By eight I will have made coffee."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже поволнуюсь.",
+      "en": [
+        "By Friday I will have worried."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру ему уже станет плохо.",
+      "en": [
+        "By evening he will have felt sick."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице гость уже будет удивлённым.",
+      "en": [
+        "By Friday the guest will already be surprised."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице день уже будет солнечным.",
+      "en": [
+        "By Friday the day will already be sunny."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже закончу рано.",
+      "en": [
+        "By Friday I will have finished early."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже вернусь позже.",
+      "en": [
+        "By evening I will have come back later."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Через год я уже закончу курс.",
+      "en": [
+        "In a year I will have finished the course."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже буду уверен.",
+      "en": [
+        "By Friday I will be sure."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже угадаю результат.",
+      "en": [
+        "By Friday I will have guessed the result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже легко сдам проверку.",
+      "en": [
+        "By Friday I will have passed the test easily."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже проверю почту.",
+      "en": [
+        "By Friday I will have checked the email."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже одолжу зонт.",
+      "en": [
+        "By Friday I will have lent the umbrella."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже найду ботинок.",
+      "en": [
+        "By Friday I will have found the boot."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже найду рыбу.",
+      "en": [
+        "By Friday I will have found the fish."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже найду цвет.",
+      "en": [
+        "By Friday I will have found the colour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице вечер уже будет тёплым.",
+      "en": [
+        "By Friday the evening will already be warm."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице шарф уже будет синим.",
+      "en": [
+        "By Friday the scarf will already be blue."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже врежусь.",
+      "en": [
+        "By Friday I will have crashed."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду я уже перезвоню.",
+      "en": [
+        "By lunch I will have called back."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К началу я уже успею.",
+      "en": [
+        "By the start I will have made it."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К началу все уже придут.",
+      "en": [
+        "By the start everyone will have arrived."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже воспользуюсь ноутбуком.",
+      "en": [
+        "By Friday I will have used the laptop."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже забуду кошелёк.",
+      "en": [
+        "By Friday I will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени я уже забуду кошелёк.",
+      "en": [
+        "By then I will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже забудешь кошелёк.",
+      "en": [
+        "By Friday you will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени ты уже забудешь кошелёк.",
+      "en": [
+        "By then you will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже забудем кошелёк.",
+      "en": [
+        "By Friday we will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени мы уже забудем кошелёк.",
+      "en": [
+        "By then we will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже забудут кошелёк.",
+      "en": [
+        "By Friday they will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени они уже забудут кошелёк.",
+      "en": [
+        "By then they will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже забудет кошелёк.",
+      "en": [
+        "By Friday he will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени он уже забудет кошелёк.",
+      "en": [
+        "By then he will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже забудет кошелёк.",
+      "en": [
+        "By Friday she will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени она уже забудет кошелёк.",
+      "en": [
+        "By then she will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже забудет кошелёк.",
+      "en": [
+        "By Friday Anna will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени Анна уже забудет кошелёк.",
+      "en": [
+        "By then Anna will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже забудет кошелёк.",
+      "en": [
+        "By Friday Tom will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени Том уже забудет кошелёк.",
+      "en": [
+        "By then Tom will have forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже оплачу счёт.",
+      "en": [
+        "By Friday I will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени я уже оплачу счёт.",
+      "en": [
+        "By then I will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже оплатишь счёт.",
+      "en": [
+        "By Friday you will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени ты уже оплатишь счёт.",
+      "en": [
+        "By then you will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже оплатим счёт.",
+      "en": [
+        "By Friday we will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени мы уже оплатим счёт.",
+      "en": [
+        "By then we will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже оплатят счёт.",
+      "en": [
+        "By Friday they will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени они уже оплатят счёт.",
+      "en": [
+        "By then they will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже оплатит счёт.",
+      "en": [
+        "By Friday he will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени он уже оплатит счёт.",
+      "en": [
+        "By then he will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже оплатит счёт.",
+      "en": [
+        "By Friday she will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени она уже оплатит счёт.",
+      "en": [
+        "By then she will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже оплатит счёт.",
+      "en": [
+        "By Friday Anna will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени Анна уже оплатит счёт.",
+      "en": [
+        "By then Anna will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже оплатит счёт.",
+      "en": [
+        "By Friday Tom will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени Том уже оплатит счёт.",
+      "en": [
+        "By then Tom will have paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже навещу соседа.",
+      "en": [
+        "By Friday I will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени я уже навещу соседа.",
+      "en": [
+        "By then I will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже навестишь соседа.",
+      "en": [
+        "By Friday you will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени ты уже навестишь соседа.",
+      "en": [
+        "By then you will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже навестим соседа.",
+      "en": [
+        "By Friday we will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени мы уже навестим соседа.",
+      "en": [
+        "By then we will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже навестят соседа.",
+      "en": [
+        "By Friday they will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени они уже навестят соседа.",
+      "en": [
+        "By then they will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже навестит соседа.",
+      "en": [
+        "By Friday he will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени он уже навестит соседа.",
+      "en": [
+        "By then he will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже навестит соседа.",
+      "en": [
+        "By Friday she will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени она уже навестит соседа.",
+      "en": [
+        "By then she will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже навестит соседа.",
+      "en": [
+        "By Friday Anna will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени Анна уже навестит соседа.",
+      "en": [
+        "By then Anna will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже навестит соседа.",
+      "en": [
+        "By Friday Tom will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени Том уже навестит соседа.",
+      "en": [
+        "By then Tom will have visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже приготовлю завтрак.",
+      "en": [
+        "By Friday I will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени я уже приготовлю завтрак.",
+      "en": [
+        "By then I will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже приготовишь завтрак.",
+      "en": [
+        "By Friday you will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени ты уже приготовишь завтрак.",
+      "en": [
+        "By then you will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже приготовим завтрак.",
+      "en": [
+        "By Friday we will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени мы уже приготовим завтрак.",
+      "en": [
+        "By then we will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже приготовят завтрак.",
+      "en": [
+        "By Friday they will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени они уже приготовят завтрак.",
+      "en": [
+        "By then they will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже приготовит завтрак.",
+      "en": [
+        "By Friday he will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени он уже приготовит завтрак.",
+      "en": [
+        "By then he will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже приготовит завтрак.",
+      "en": [
+        "By Friday she will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому времени она уже приготовит завтрак.",
+      "en": [
+        "By then she will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже приготовит завтрак.",
+      "en": [
+        "By Friday Anna will have cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "В пятницу я покатаюсь.",
+      "en": [
+        "On Friday I will ski."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я приземлюсь.",
+      "en": [
+        "On Friday I will land."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я найду матч.",
+      "en": [
+        "On Friday I will find the match."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я прошёл собеседование вчера.",
+      "en": [
+        "I had the interview yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я отметил день рождения вчера.",
+      "en": [
+        "I celebrated the birthday yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу отчёт будет готовым.",
+      "en": [
+        "The report will be ready on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я найду результат.",
+      "en": [
+        "On Friday I will find the result."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я найду письмо.",
+      "en": [
+        "On Friday I will find the email."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Гроза закончилась вчера.",
+      "en": [
+        "The storm stopped yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я закончу отчёт в полдень.",
+      "en": [
+        "I will finish the report at noon."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Курс закончится в июне.",
+      "en": [
+        "The course will finish in June."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я уеду в июле.",
+      "en": [
+        "I will leave in July."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я оплачу счёт во вторник.",
+      "en": [
+        "I will pay the bill on Tuesday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Летние каникулы начнутся в июле.",
+      "en": [
+        "The summer holidays will start in July."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я верну долг.",
+      "en": [
+        "I will pay back the loan on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В восемь я сварю кофе.",
+      "en": [
+        "I will make coffee at eight."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я поволнуюсь.",
+      "en": [
+        "On Friday I will worry."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером ему станет плохо.",
+      "en": [
+        "He will feel sick in the evening."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу гость будет удивлённым.",
+      "en": [
+        "The guest will be surprised on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу день будет солнечным.",
+      "en": [
+        "The day will be sunny on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я закончу рано.",
+      "en": [
+        "I will finish early."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я вернусь позже.",
+      "en": [
+        "I will come back later."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Через год я закончу курс.",
+      "en": [
+        "I will finish the course in a year."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я буду уверен.",
+      "en": [
+        "I will be sure on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я угадаю результат.",
+      "en": [
+        "On Friday I will guess the result."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я легко сдам проверку.",
+      "en": [
+        "I will pass the test easily."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я проверю почту.",
+      "en": [
+        "On Friday I will check the email."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я одолжу зонт.",
+      "en": [
+        "On Friday I will lend the umbrella."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я найду ботинок.",
+      "en": [
+        "On Friday I will find the boot."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я найду рыбу.",
+      "en": [
+        "On Friday I will find the fish."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я найду цвет.",
+      "en": [
+        "On Friday I will find the colour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу вечер будет тёплым.",
+      "en": [
+        "The evening will be warm on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу шарф будет синим.",
+      "en": [
+        "The scarf will be blue on Friday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я врежусь.",
+      "en": [
+        "On Friday I will crash."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "После обеда я перезвоню.",
+      "en": [
+        "I will call back after lunch."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я успею к началу.",
+      "en": [
+        "I will make it by the start."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Все придут к началу.",
+      "en": [
+        "Everyone will arrive by the start."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я воспользуюсь ноутбуком.",
+      "en": [
+        "On Friday I will use the laptop."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда ты приедешь, я закончу отчёт.",
+      "en": [
+        "When you arrive, I will finish the report."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я забуду кошелёк.",
+      "en": [
+        "On Friday I will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтра я забуду кошелёк.",
+      "en": [
+        "Tomorrow I will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу ты забудешь кошелёк.",
+      "en": [
+        "On Friday you will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтра ты забудешь кошелёк.",
+      "en": [
+        "Tomorrow you will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу мы забудем кошелёк.",
+      "en": [
+        "On Friday we will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтра мы забудем кошелёк.",
+      "en": [
+        "Tomorrow we will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу они забудут кошелёк.",
+      "en": [
+        "On Friday they will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтра они забудут кошелёк.",
+      "en": [
+        "Tomorrow they will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу он забудет кошелёк.",
+      "en": [
+        "On Friday he will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтра он забудет кошелёк.",
+      "en": [
+        "Tomorrow he will forget the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу она забудет кошелёк.",
+      "en": [
+        "On Friday she will forget the wallet."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

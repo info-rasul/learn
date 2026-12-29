@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { AiError, askTutor, hasAiKey, type AskContext, type ChatMessage } from '../lib/deepseek';
 import { readJSON, writeJSON } from '../lib/storage';
+import { useCourse } from '../lib/courseContext';
 import { courseKey, useUserData } from '../lib/userData';
 
 /** Dialogs are kept per lesson; older turns are dropped so localStorage stays small. */
@@ -16,7 +17,8 @@ const TASK_QUESTIONS = ['Почему здесь такое время?', 'Ра�
 
 export default function AskTutor({ context }: { context: AskContext }) {
   const { email } = useUserData();
-  const key = courseKey(email, `chat:${context.lesson.id}`);
+  const course = useCourse();
+  const key = courseKey(email, course, `chat:${context.lesson.id}`);
   const [messages, setMessages] = useState<ChatMessage[]>(() => readJSON(key, []));
   const [draft, setDraft] = useState('');
   const [pending, setPending] = useState<string | null>(null);

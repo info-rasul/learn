@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import type { Lesson, LessonResults } from '../types';
+import { useCourseLinks } from '../lib/courseContext';
 import { formatScore, isUnlocked, lessonScore, MAX_SCORE, PASS_SCORE } from '../lib/scoring';
 
 interface Props {
@@ -10,6 +11,7 @@ interface Props {
 
 /** Column per lesson: current score out of 5 with the 4.5 pass line. */
 export default function ScoreChart({ lessons, results, passed }: Props) {
+  const links = useCourseLinks();
   const passLine = (PASS_SCORE / MAX_SCORE) * 100;
   return (
     <div className={lessons.length > 30 ? 'score-chart dense' : 'score-chart'}>
@@ -26,7 +28,7 @@ export default function ScoreChart({ lessons, results, passed }: Props) {
           return (
             <Link
               key={lesson.id}
-              to={`/lesson/${lesson.id}`}
+              to={links.lesson(lesson.id)}
               className={cls}
               title={`Урок ${lesson.id}: ${formatScore(score)}`}
             >

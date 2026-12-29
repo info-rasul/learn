@@ -1,0 +1,1255 @@
+{
+  "id": 21,
+  "section": "Perfect Continuous",
+  "title": "Present Perfect Continuous",
+  "subtitle": "Процесс, который длится до сих пор",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Present Perfect Continuous нужен, когда процесс начался раньше и длится до сих пор. Форма: <b>have/has been + -ing</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Есть длительность к настоящему: for an hour, since morning."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Важен готовый результат.",
+        "Процесс идёт только сейчас, без длительности."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Если важно, сколько уже длится процесс, нужен Perfect Continuous. Если важен готовый результат — Perfect."
+    }
+  ],
+  "words": [
+    {
+      "en": "how long",
+      "ru": "как долго"
+    },
+    {
+      "en": "all day",
+      "ru": "весь день"
+    },
+    {
+      "en": "cry",
+      "ru": "плакать",
+      "forms": "cried, cried"
+    },
+    {
+      "en": "paint",
+      "ru": "красить",
+      "forms": "painted, painted"
+    },
+    {
+      "en": "fence",
+      "ru": "забор"
+    },
+    {
+      "en": "repair",
+      "ru": "чинить",
+      "forms": "repaired, repaired"
+    },
+    {
+      "en": "hour",
+      "ru": "час"
+    },
+    {
+      "en": "minute",
+      "ru": "минута"
+    },
+    {
+      "en": "piano",
+      "ru": "пианино"
+    },
+    {
+      "en": "fix",
+      "ru": "чинить",
+      "forms": "fixed, fixed"
+    },
+    {
+      "en": "walk around",
+      "ru": "гулять по"
+    },
+    {
+      "en": "kitchen",
+      "ru": "кухня"
+    },
+    {
+      "en": "hand",
+      "ru": "рука, кисть"
+    },
+    {
+      "en": "dirty",
+      "ru": "грязный"
+    },
+    {
+      "en": "tap",
+      "ru": "кран"
+    },
+    {
+      "en": "sweet",
+      "ru": "конфета"
+    },
+    {
+      "en": "report",
+      "ru": "отчёт"
+    },
+    {
+      "en": "page",
+      "ru": "страница"
+    },
+    {
+      "en": "client",
+      "ru": "клиент"
+    },
+    {
+      "en": "kilometre",
+      "ru": "километр"
+    },
+    {
+      "en": "farm",
+      "ru": "ферма"
+    },
+    {
+      "en": "Japanese",
+      "ru": "японский язык"
+    },
+    {
+      "en": "be late",
+      "ru": "опаздывать"
+    },
+    {
+      "en": "hospital",
+      "ru": "больница"
+    },
+    {
+      "en": "sign",
+      "ru": "знак, вывеска"
+    },
+    {
+      "en": "gym",
+      "ru": "спортзал"
+    },
+    {
+      "en": "mistake",
+      "ru": "ошибка"
+    },
+    {
+      "en": "degree",
+      "ru": "градус"
+    },
+    {
+      "en": "west",
+      "ru": "запад"
+    },
+    {
+      "en": "while",
+      "ru": "пока"
+    },
+    {
+      "en": "more than",
+      "ru": "больше чем"
+    },
+    {
+      "en": "mean to",
+      "ru": "собираться"
+    },
+    {
+      "en": "how many",
+      "ru": "сколько"
+    },
+    {
+      "en": "how much",
+      "ru": "сколько"
+    },
+    {
+      "en": "too many",
+      "ru": "слишком много"
+    },
+    {
+      "en": "offer",
+      "ru": "предложение"
+    },
+    {
+      "en": "hurry up",
+      "ru": "поторопиться"
+    },
+    {
+      "en": "well",
+      "ru": "хорошо"
+    },
+    {
+      "en": "as",
+      "ru": "в качестве"
+    },
+    {
+      "en": "queue",
+      "ru": "очередь"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Как долго ты уже ждёшь?",
+      "en": [
+        "How long have you been waiting?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я работаю весь день.",
+      "en": [
+        "I have been working all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я плачу уже час.",
+      "en": [
+        "I have been crying for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я крашу забор уже час.",
+      "en": [
+        "I have been painting the fence for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я чиню пианино уже час.",
+      "en": [
+        "I have been repairing the piano for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я жду уже минуту.",
+      "en": [
+        "I have been waiting for a minute."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я чиню кран уже час.",
+      "en": [
+        "I have been fixing the tap for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы гуляем по парку уже час.",
+      "en": [
+        "We have been walking around the park for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже час иду на кухню.",
+      "en": [
+        "I have been walking to the kitchen for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу руку уже час.",
+      "en": [
+        "I have been looking for the hand for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день ковёр остаётся грязным.",
+      "en": [
+        "The carpet has been dirty all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу конфету уже час.",
+      "en": [
+        "I have been looking for the sweet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу отчёт уже час.",
+      "en": [
+        "I have been looking for the report for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу страницу уже час.",
+      "en": [
+        "I have been looking for the page for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу клиента уже час.",
+      "en": [
+        "I have been looking for the client for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу километр уже час.",
+      "en": [
+        "I have been looking for the kilometre for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже час иду на ферму.",
+      "en": [
+        "I have been walking to the farm for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я учу японский уже год.",
+      "en": [
+        "I have been learning Japanese for a year."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он опаздывает уже десять минут.",
+      "en": [
+        "He has been late for ten minutes."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже час иду в больницу.",
+      "en": [
+        "I have been walking to the hospital for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу вывеску уже час.",
+      "en": [
+        "I have been looking for the sign for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже час иду в спортзал.",
+      "en": [
+        "I have been walking to the gym for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу ошибку уже час.",
+      "en": [
+        "I have been looking for the mistake for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу градус уже час.",
+      "en": [
+        "I have been looking for the degree for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы едем на запад уже час.",
+      "en": [
+        "We have been driving west for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пока ты звонил, я уже час ждал.",
+      "en": [
+        "While you were calling, I have been waiting for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я жду больше часа.",
+      "en": [
+        "I have been waiting for more than an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже час собираюсь позвонить.",
+      "en": [
+        "I have been meaning to call for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сколько страниц ты уже написал?",
+      "en": [
+        "How many pages have you written so far?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сколько времени ты уже ждёшь?",
+      "en": [
+        "How much time have you been waiting?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже сделал слишком много ошибок.",
+      "en": [
+        "I have already made too many mistakes."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу предложение уже час.",
+      "en": [
+        "I have been looking for the offer for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Поторопись, мы уже ждём.",
+      "en": [
+        "Hurry up, we have been waiting."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он хорошо играет уже год.",
+      "en": [
+        "He has been playing well for a year."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу очередь уже час.",
+      "en": [
+        "I have been looking for the queue for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я забываю кошелёк уже час.",
+      "en": [
+        "I have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты забываешь кошелёк уже час.",
+      "en": [
+        "You have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы забываем кошелёк уже час.",
+      "en": [
+        "We have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они забывают кошелёк уже час.",
+      "en": [
+        "They have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он забывает кошелёк уже час.",
+      "en": [
+        "He has been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он забывает кошелёк с утра.",
+      "en": [
+        "He has been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она забывает кошелёк уже час.",
+      "en": [
+        "She has been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она забывает кошелёк с утра.",
+      "en": [
+        "She has been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна забывает кошелёк уже час.",
+      "en": [
+        "Anna has been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна забывает кошелёк с утра.",
+      "en": [
+        "Anna has been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том забывает кошелёк уже час.",
+      "en": [
+        "Tom has been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том забывает кошелёк с утра.",
+      "en": [
+        "Tom has been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я оплачиваю счёт уже час.",
+      "en": [
+        "I have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты оплачиваешь счёт уже час.",
+      "en": [
+        "You have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы оплачиваем счёт уже час.",
+      "en": [
+        "We have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они оплачивают счёт уже час.",
+      "en": [
+        "They have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он оплачивает счёт уже час.",
+      "en": [
+        "He has been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он оплачивает счёт с утра.",
+      "en": [
+        "He has been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она оплачивает счёт уже час.",
+      "en": [
+        "She has been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она оплачивает счёт с утра.",
+      "en": [
+        "She has been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна оплачивает счёт уже час.",
+      "en": [
+        "Anna has been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна оплачивает счёт с утра.",
+      "en": [
+        "Anna has been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том оплачивает счёт уже час.",
+      "en": [
+        "Tom has been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том оплачивает счёт с утра.",
+      "en": [
+        "Tom has been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я навещаю соседа уже час.",
+      "en": [
+        "I have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты навещаешь соседа уже час.",
+      "en": [
+        "You have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы навещаем соседа уже час.",
+      "en": [
+        "We have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они навещают соседа уже час.",
+      "en": [
+        "They have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он навещает соседа уже час.",
+      "en": [
+        "He has been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он навещает соседа с утра.",
+      "en": [
+        "He has been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она навещает соседа уже час.",
+      "en": [
+        "She has been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она навещает соседа с утра.",
+      "en": [
+        "She has been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна навещает соседа уже час.",
+      "en": [
+        "Anna has been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна навещает соседа с утра.",
+      "en": [
+        "Anna has been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том навещает соседа уже час.",
+      "en": [
+        "Tom has been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том навещает соседа с утра.",
+      "en": [
+        "Tom has been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я готовлю завтрак уже час.",
+      "en": [
+        "I have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я готовлю завтрак с утра.",
+      "en": [
+        "I have been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты готовишь завтрак уже час.",
+      "en": [
+        "You have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты готовишь завтрак с утра.",
+      "en": [
+        "You have been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы готовим завтрак уже час.",
+      "en": [
+        "We have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы готовим завтрак с утра.",
+      "en": [
+        "We have been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они готовят завтрак уже час.",
+      "en": [
+        "They have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они готовят завтрак с утра.",
+      "en": [
+        "They have been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он готовит завтрак уже час.",
+      "en": [
+        "He has been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он готовит завтрак с утра.",
+      "en": [
+        "He has been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она готовит завтрак уже час.",
+      "en": [
+        "She has been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она готовит завтрак с утра.",
+      "en": [
+        "She has been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна готовит завтрак уже час.",
+      "en": [
+        "Anna has been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна готовит завтрак с утра.",
+      "en": [
+        "Anna has been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том готовит завтрак уже час.",
+      "en": [
+        "Tom has been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том готовит завтрак с утра.",
+      "en": [
+        "Tom has been cooking breakfast since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу очки уже час.",
+      "en": [
+        "I have been looking for the glasses for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ищу очки с утра.",
+      "en": [
+        "I have been looking for the glasses since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я забываю кошелёк с утра.",
+      "en": [
+        "I have been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты забываешь кошелёк с утра.",
+      "en": [
+        "You have been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы забываем кошелёк с утра.",
+      "en": [
+        "We have been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они забывают кошелёк с утра.",
+      "en": [
+        "They have been forgetting the wallet since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я оплачиваю счёт с утра.",
+      "en": [
+        "I have been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты оплачиваешь счёт с утра.",
+      "en": [
+        "You have been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы оплачиваем счёт с утра.",
+      "en": [
+        "We have been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они оплачивают счёт с утра.",
+      "en": [
+        "They have been paying the bill since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я навещаю соседа с утра.",
+      "en": [
+        "I have been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты навещаешь соседа с утра.",
+      "en": [
+        "You have been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы навещаем соседа с утра.",
+      "en": [
+        "We have been visiting the neighbour since morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сколько ты ждал вчера?",
+      "en": [
+        "How long did you wait yesterday?"
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я работал весь день.",
+      "en": [
+        "I worked all day yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я плачу.",
+      "en": [
+        "I am crying now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я крашу забор.",
+      "en": [
+        "I am painting the fence now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я чиню пианино.",
+      "en": [
+        "I am repairing the piano now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я подождал минуту.",
+      "en": [
+        "I waited for a minute."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я чиню кран.",
+      "en": [
+        "I am fixing the tap now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы гуляем по парку.",
+      "en": [
+        "We are walking around the park now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я иду на кухню.",
+      "en": [
+        "I am walking to the kitchen now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу руку.",
+      "en": [
+        "I am looking for the hand now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас ковёр грязный.",
+      "en": [
+        "The carpet is dirty now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу конфету.",
+      "en": [
+        "I am looking for the sweet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу отчёт.",
+      "en": [
+        "I am looking for the report now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу страницу.",
+      "en": [
+        "I am looking for the page now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу клиента.",
+      "en": [
+        "I am looking for the client now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу километр.",
+      "en": [
+        "I am looking for the kilometre now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я иду на ферму.",
+      "en": [
+        "I am walking to the farm now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я учил японский.",
+      "en": [
+        "I studied Japanese yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера он опоздал.",
+      "en": [
+        "He was late yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я иду в больницу.",
+      "en": [
+        "I am walking to the hospital now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу вывеску.",
+      "en": [
+        "I am looking for the sign now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я иду в спортзал.",
+      "en": [
+        "I am walking to the gym now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу ошибку.",
+      "en": [
+        "I am looking for the mistake now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу градус.",
+      "en": [
+        "I am looking for the degree now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы едем на запад.",
+      "en": [
+        "We are driving west now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Пока ты звонил, я ждал.",
+      "en": [
+        "While you were calling, I waited."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я ждал больше часа вчера.",
+      "en": [
+        "I waited for more than an hour yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сколько страниц ты написал вчера?",
+      "en": [
+        "How many pages did you write yesterday?"
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сколько времени ты ждал вчера?",
+      "en": [
+        "How much time did you wait yesterday?"
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я сделал слишком много ошибок.",
+      "en": [
+        "I made too many mistakes yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу предложение.",
+      "en": [
+        "I am looking for the offer now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Поторопись, мы ждём сейчас.",
+      "en": [
+        "Hurry up, we are waiting now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера он играл хорошо.",
+      "en": [
+        "He played well yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу очередь.",
+      "en": [
+        "I am looking for the queue now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он уже забыл кошелёк.",
+      "en": [
+        "He has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она уже забыла кошелёк.",
+      "en": [
+        "She has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна уже забыла кошелёк.",
+      "en": [
+        "Anna has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том уже забыл кошелёк.",
+      "en": [
+        "Tom has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он уже оплатил счёт.",
+      "en": [
+        "He has already paid the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она уже оплатила счёт.",
+      "en": [
+        "She has already paid the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна уже оплатила счёт.",
+      "en": [
+        "Anna has already paid the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том уже оплатил счёт.",
+      "en": [
+        "Tom has already paid the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он уже навестил соседа.",
+      "en": [
+        "He has already visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она уже навестила соседа.",
+      "en": [
+        "She has already visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна уже навестила соседа.",
+      "en": [
+        "Anna has already visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том уже навестил соседа.",
+      "en": [
+        "Tom has already visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я уже приготовил завтрак.",
+      "en": [
+        "I have already cooked breakfast."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я готовлю завтрак.",
+      "en": [
+        "I am cooking breakfast now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты уже приготовил завтрак.",
+      "en": [
+        "You have already cooked breakfast."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас ты готовишь завтрак.",
+      "en": [
+        "You are cooking breakfast now."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

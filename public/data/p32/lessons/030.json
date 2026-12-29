@@ -1,0 +1,1266 @@
+{
+  "id": 30,
+  "section": "Passive",
+  "title": "Continuous Passive",
+  "subtitle": "Процесс над предметом прямо сейчас",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Continuous Passive нужен, когда над предметом идёт процесс. Форма: <b>be being + третья форма</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Процесс над предметом сейчас или в названный момент."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Обычный факт.",
+        "Исполнитель сам делает действие сейчас."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Is washed — факт. Is being washed — процесс над предметом прямо сейчас."
+    }
+  ],
+  "words": [
+    {
+      "en": "dishes",
+      "ru": "посуда"
+    },
+    {
+      "en": "wash",
+      "ru": "мыть",
+      "forms": "washed, washed"
+    },
+    {
+      "en": "serve",
+      "ru": "обслуживать",
+      "forms": "served, served"
+    },
+    {
+      "en": "document",
+      "ru": "документ"
+    },
+    {
+      "en": "disturb",
+      "ru": "беспокоить",
+      "forms": "disturbed, disturbed"
+    },
+    {
+      "en": "solve",
+      "ru": "решать",
+      "forms": "solved, solved"
+    },
+    {
+      "en": "wasp",
+      "ru": "оса"
+    },
+    {
+      "en": "sting",
+      "ru": "жалить",
+      "forms": "stung, stung"
+    },
+    {
+      "en": "deliver",
+      "ru": "доставлять",
+      "forms": "delivered, delivered"
+    },
+    {
+      "en": "repair",
+      "ru": "чинить",
+      "forms": "repaired, repaired"
+    },
+    {
+      "en": "paint",
+      "ru": "красить",
+      "forms": "painted, painted"
+    },
+    {
+      "en": "fix",
+      "ru": "чинить",
+      "forms": "fixed, fixed"
+    },
+    {
+      "en": "clean",
+      "ru": "чистить",
+      "forms": "cleaned, cleaned"
+    },
+    {
+      "en": "check",
+      "ru": "проверять",
+      "forms": "checked, checked"
+    },
+    {
+      "en": "translate",
+      "ru": "переводить",
+      "forms": "translated, translated"
+    },
+    {
+      "en": "search",
+      "ru": "обыскивать",
+      "forms": "searched, searched"
+    },
+    {
+      "en": "test",
+      "ru": "проверять",
+      "forms": "tested, tested"
+    },
+    {
+      "en": "frame",
+      "ru": "вставлять в рамку",
+      "forms": "framed, framed"
+    },
+    {
+      "en": "picture",
+      "ru": "снимок"
+    },
+    {
+      "en": "roof",
+      "ru": "крыша"
+    },
+    {
+      "en": "parcel",
+      "ru": "посылка"
+    },
+    {
+      "en": "bridge",
+      "ru": "мост"
+    },
+    {
+      "en": "concert",
+      "ru": "концерт"
+    },
+    {
+      "en": "lecture",
+      "ru": "лекция"
+    },
+    {
+      "en": "report",
+      "ru": "отчёт"
+    },
+    {
+      "en": "client",
+      "ru": "клиент"
+    },
+    {
+      "en": "kitchen",
+      "ru": "кухня"
+    },
+    {
+      "en": "tap",
+      "ru": "кран"
+    },
+    {
+      "en": "fence",
+      "ru": "забор"
+    },
+    {
+      "en": "piano",
+      "ru": "пианино"
+    },
+    {
+      "en": "carpet",
+      "ru": "ковёр"
+    },
+    {
+      "en": "pan",
+      "ru": "сковородка"
+    },
+    {
+      "en": "bill",
+      "ru": "счёт"
+    },
+    {
+      "en": "wallet",
+      "ru": "кошелёк"
+    },
+    {
+      "en": "glasses",
+      "ru": "очки"
+    },
+    {
+      "en": "breakfast",
+      "ru": "завтрак"
+    },
+    {
+      "en": "email",
+      "ru": "электронная почта"
+    },
+    {
+      "en": "laptop",
+      "ru": "ноутбук"
+    },
+    {
+      "en": "van",
+      "ru": "фургон"
+    },
+    {
+      "en": "biscuit",
+      "ru": "печенье"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Сейчас посуду проверяют.",
+      "en": [
+        "The dishes are being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас посуду моют.",
+      "en": [
+        "The dishes are being washed now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас гостя обслуживают.",
+      "en": [
+        "The guest is being served now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас документ проверяют.",
+      "en": [
+        "The document is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас соседа беспокоят.",
+      "en": [
+        "The neighbour is being disturbed now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас задачу решают.",
+      "en": [
+        "The problem is being solved now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас осу проверяют.",
+      "en": [
+        "The wasp is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас работу жалят.",
+      "en": [
+        "The work is being stung now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас посылку доставляют.",
+      "en": [
+        "The parcel is being delivered now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас пианино чинят.",
+      "en": [
+        "The piano is being repaired now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас забор красят.",
+      "en": [
+        "The fence is being painted now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кран чинят.",
+      "en": [
+        "The tap is being fixed now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас ковёр чистят.",
+      "en": [
+        "The carpet is being cleaned now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас документ переводят.",
+      "en": [
+        "The document is being translated now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас фургон обыскивают.",
+      "en": [
+        "The van is being searched now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас ноутбук проверяют.",
+      "en": [
+        "The laptop is being tested now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас снимок вставляют в рамку.",
+      "en": [
+        "The picture is being framed now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас крышу проверяют.",
+      "en": [
+        "The roof is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас мост проверяют.",
+      "en": [
+        "The bridge is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас концерт проверяют.",
+      "en": [
+        "The concert is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас лекцию проверяют.",
+      "en": [
+        "The lecture is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас отчёт проверяют.",
+      "en": [
+        "The report is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас клиента проверяют.",
+      "en": [
+        "The client is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кухню проверяют.",
+      "en": [
+        "The kitchen is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас сковородку проверяют.",
+      "en": [
+        "The pan is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас счёт проверяют.",
+      "en": [
+        "The bill is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кошелёк проверяют.",
+      "en": [
+        "The wallet is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас очки проверяют.",
+      "en": [
+        "The glasses are being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас завтрак проверяют.",
+      "en": [
+        "Breakfast is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас письмо проверяют.",
+      "en": [
+        "The email is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас печенье проверяют.",
+      "en": [
+        "The biscuit is being checked now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кошелёк забывают на кухне.",
+      "en": [
+        "The wallet is being forgotten in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть кошелёк забывали.",
+      "en": [
+        "Yesterday at six the wallet was being forgotten."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кошелёк забывают дома.",
+      "en": [
+        "The wallet is being forgotten at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь кошелёк забывали.",
+      "en": [
+        "Yesterday at seven the wallet was being forgotten."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кошелёк забывают у двери.",
+      "en": [
+        "The wallet is being forgotten by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь кошелёк забывали.",
+      "en": [
+        "Yesterday at eight the wallet was being forgotten."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас счёт оплачивают у двери.",
+      "en": [
+        "The bill is being paid by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь счёт оплачивали.",
+      "en": [
+        "Yesterday at eight the bill was being paid."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас счёт оплачивают на кухне.",
+      "en": [
+        "The bill is being paid in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть счёт оплачивали.",
+      "en": [
+        "Yesterday at six the bill was being paid."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас счёт оплачивают дома.",
+      "en": [
+        "The bill is being paid at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь счёт оплачивали.",
+      "en": [
+        "Yesterday at seven the bill was being paid."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас соседа навещают на кухне.",
+      "en": [
+        "The neighbour is being visited in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас завтрак готовят на кухне.",
+      "en": [
+        "Breakfast is being cooked in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть завтрак готовили.",
+      "en": [
+        "Yesterday at six breakfast was being cooked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас завтрак готовят дома.",
+      "en": [
+        "Breakfast is being cooked at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь завтрак готовили.",
+      "en": [
+        "Yesterday at seven breakfast was being cooked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас завтрак готовят у двери.",
+      "en": [
+        "Breakfast is being cooked by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь завтрак готовили.",
+      "en": [
+        "Yesterday at eight breakfast was being cooked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас очки ищут у двери.",
+      "en": [
+        "The glasses are being found by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь очки искали.",
+      "en": [
+        "Yesterday at eight the glasses were being found."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас очки ищут на кухне.",
+      "en": [
+        "The glasses are being found in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть очки искали.",
+      "en": [
+        "Yesterday at six the glasses were being found."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас очки ищут дома.",
+      "en": [
+        "The glasses are being found at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь очки искали.",
+      "en": [
+        "Yesterday at seven the glasses were being found."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас лекарство проливают на кухне.",
+      "en": [
+        "The medicine is being spilt in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас сковородку жгут на кухне.",
+      "en": [
+        "The pan is being burnt in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть сковородку жгли.",
+      "en": [
+        "Yesterday at six the pan was being burnt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас сковородку жгут дома.",
+      "en": [
+        "The pan is being burnt at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь сковородку жгли.",
+      "en": [
+        "Yesterday at seven the pan was being burnt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас сковородку жгут у двери.",
+      "en": [
+        "The pan is being burnt by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь сковородку жгли.",
+      "en": [
+        "Yesterday at eight the pan was being burnt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас ковёр чистят у двери.",
+      "en": [
+        "The carpet is being cleaned by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь ковёр чистили.",
+      "en": [
+        "Yesterday at eight the carpet was being cleaned."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас ковёр чистят на кухне.",
+      "en": [
+        "The carpet is being cleaned in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть ковёр чистили.",
+      "en": [
+        "Yesterday at six the carpet was being cleaned."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас ковёр чистят дома.",
+      "en": [
+        "The carpet is being cleaned at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь ковёр чистили.",
+      "en": [
+        "Yesterday at seven the carpet was being cleaned."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас почту проверяют дома.",
+      "en": [
+        "The email is being checked at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь почту проверяли.",
+      "en": [
+        "Yesterday at seven the email was being checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас почту проверяют у двери.",
+      "en": [
+        "The email is being checked by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь почту проверяли.",
+      "en": [
+        "Yesterday at eight the email was being checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас почту проверяют на кухне.",
+      "en": [
+        "The email is being checked in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть почту проверяли.",
+      "en": [
+        "Yesterday at six the email was being checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас отчёт пишут на кухне.",
+      "en": [
+        "The report is being written in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть отчёт писали.",
+      "en": [
+        "Yesterday at six the report was being written."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас отчёт пишут дома.",
+      "en": [
+        "The report is being written at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь отчёт писали.",
+      "en": [
+        "Yesterday at seven the report was being written."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас отчёт пишут у двери.",
+      "en": [
+        "The report is being written by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь отчёт писали.",
+      "en": [
+        "Yesterday at eight the report was being written."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас забор красят у двери.",
+      "en": [
+        "The fence is being painted by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь забор красили.",
+      "en": [
+        "Yesterday at eight the fence was being painted."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас забор красят на кухне.",
+      "en": [
+        "The fence is being painted in the kitchen now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть забор красили.",
+      "en": [
+        "Yesterday at six the fence was being painted."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас забор красят дома.",
+      "en": [
+        "The fence is being painted at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь забор красили.",
+      "en": [
+        "Yesterday at seven the fence was being painted."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас пианино чинят дома.",
+      "en": [
+        "The piano is being repaired at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь пианино чинили.",
+      "en": [
+        "Yesterday at seven the piano was being repaired."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас пианино чинят у двери.",
+      "en": [
+        "The piano is being repaired by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь пианино чинили.",
+      "en": [
+        "Yesterday at eight the piano was being repaired."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас соседа навещают дома.",
+      "en": [
+        "The neighbour is being visited at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь соседа навещали.",
+      "en": [
+        "Yesterday at seven the neighbour was being visited."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас соседа навещают у двери.",
+      "en": [
+        "The neighbour is being visited by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь соседа навещали.",
+      "en": [
+        "Yesterday at eight the neighbour was being visited."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в шесть соседа навещали.",
+      "en": [
+        "Yesterday at six the neighbour was being visited."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас лекарство проливают дома.",
+      "en": [
+        "The medicine is being spilt at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь лекарство проливали.",
+      "en": [
+        "Yesterday at seven the medicine was being spilt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас лекарство проливают у двери.",
+      "en": [
+        "The medicine is being spilt by the door now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в восемь лекарство проливали.",
+      "en": [
+        "Yesterday at eight the medicine was being spilt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду проверяют каждое утро.",
+      "en": [
+        "The dishes are checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Посуду моют каждое утро.",
+      "en": [
+        "The dishes are washed every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Гостя обслуживают каждое утро.",
+      "en": [
+        "The guest is served every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Документ проверяют каждое утро.",
+      "en": [
+        "The document is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Соседа беспокоят каждое утро.",
+      "en": [
+        "The neighbour is disturbed every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Задачу решают каждое утро.",
+      "en": [
+        "The problem is solved every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Осу проверяют каждое утро.",
+      "en": [
+        "The wasp is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Работу жалят каждое утро.",
+      "en": [
+        "The work is stung every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Посылку доставляют каждое утро.",
+      "en": [
+        "The parcel is delivered every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Пианино чинят каждое утро.",
+      "en": [
+        "The piano is repaired every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Забор красят каждое утро.",
+      "en": [
+        "The fence is painted every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кран чинят каждое утро.",
+      "en": [
+        "The tap is fixed every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ковёр чистят каждое утро.",
+      "en": [
+        "The carpet is cleaned every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Документ переводят каждое утро.",
+      "en": [
+        "The document is translated every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Фургон обыскивают каждое утро.",
+      "en": [
+        "The van is searched every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ноутбук проверяют каждое утро.",
+      "en": [
+        "The laptop is tested every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Снимок вставляют в рамку каждое утро.",
+      "en": [
+        "The picture is framed every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Крышу проверяют каждое утро.",
+      "en": [
+        "The roof is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мост проверяют каждое утро.",
+      "en": [
+        "The bridge is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Концерт проверяют каждое утро.",
+      "en": [
+        "The concert is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Лекцию проверяют каждое утро.",
+      "en": [
+        "The lecture is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Отчёт проверяют каждое утро.",
+      "en": [
+        "The report is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Клиента проверяют каждое утро.",
+      "en": [
+        "The client is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кухню проверяют каждое утро.",
+      "en": [
+        "The kitchen is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сковородку проверяют каждое утро.",
+      "en": [
+        "The pan is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Счёт проверяют каждое утро.",
+      "en": [
+        "The bill is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кошелёк проверяют каждое утро.",
+      "en": [
+        "The wallet is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Очки проверяют каждое утро.",
+      "en": [
+        "The glasses are checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтрак проверяют каждое утро.",
+      "en": [
+        "Breakfast is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Письмо проверяют каждое утро.",
+      "en": [
+        "The email is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Печенье проверяют каждое утро.",
+      "en": [
+        "The biscuit is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кошелёк забывают каждое утро.",
+      "en": [
+        "The wallet is forgotten every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я забываю кошелёк.",
+      "en": [
+        "I am forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас ты забываешь кошелёк.",
+      "en": [
+        "You are forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы забываем кошелёк.",
+      "en": [
+        "We are forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас они забывают кошелёк.",
+      "en": [
+        "They are forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас он забывает кошелёк.",
+      "en": [
+        "He is forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас она забывает кошелёк.",
+      "en": [
+        "She is forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас Анна забывает кошелёк.",
+      "en": [
+        "Anna is forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас Том забывает кошелёк.",
+      "en": [
+        "Tom is forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Счёт оплачивают каждое утро.",
+      "en": [
+        "The bill is paid every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я оплачиваю счёт.",
+      "en": [
+        "I am paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас ты оплачиваешь счёт.",
+      "en": [
+        "You are paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы оплачиваем счёт.",
+      "en": [
+        "We are paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас они оплачивают счёт.",
+      "en": [
+        "They are paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас он оплачивает счёт.",
+      "en": [
+        "He is paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас она оплачивает счёт.",
+      "en": [
+        "She is paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас Анна оплачивает счёт.",
+      "en": [
+        "Anna is paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас Том оплачивает счёт.",
+      "en": [
+        "Tom is paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Завтрак готовят каждое утро.",
+      "en": [
+        "Breakfast is cooked every morning."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

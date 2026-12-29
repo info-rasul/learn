@@ -1,18 +1,22 @@
 import { Link, useParams } from 'react-router-dom';
 import { useLessons } from '../lib/content';
+import { useCourseLinks } from '../lib/courseContext';
 import { useUserData } from '../lib/userData';
 import { formatScore, isUnlocked, lessonScore, PASS_SCORE } from '../lib/scoring';
+import { wordsPercent } from '../lib/wordProgress';
 import Theory from '../components/Theory';
 import Practice from '../components/Practice';
 import AskTutor from '../components/AskTutor';
-import WordList, { wordsCount } from '../components/WordList';
+import WordStudy from '../components/WordStudy';
+import { wordsCount } from '../components/WordList';
 
 type View = 'menu' | 'theory' | 'practice' | 'ask' | 'words';
 
 export default function LessonPage({ view = 'menu' }: { view?: View }) {
   const { id } = useParams();
+  const links = useCourseLinks();
   const { lessons, error } = useLessons();
-  const { results, passed } = useUserData();
+  const { results, passed, wordScores } = useUserData();
 
   if (error) return <div className="error-box">{error}</div>;
   if (!lessons) return <div className="loading">Загрузка…</div>;
@@ -21,7 +25,7 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
   if (index === -1) {
     return (
       <div className="error-box">
-        Урок не найден. <Link to="/">К списку уроков</Link>
+        Урок не найден. <Link to={links.home}>К списку уроков</Link>
       </div>
     );
   }
@@ -39,7 +43,7 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
           Урок пока закрыт. Он откроется, когда в уроке {prev.id} «{prev.title}» будет {formatScore(PASS_SCORE)} балла —
           90 правильных ответов из последних 100. Сейчас там {formatScore(lessonScore(results[prev.id]))}.
         </p>
-        <Link className="btn" to={`/lesson/${prev.id}/practice`}>
+        <Link className="btn" to={links.lesson(prev.id, 'practice')}>
           Тренировать урок {prev.id}
         </Link>
       </div>
@@ -47,11 +51,12 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
   }
 
   if (view === 'practice') return <Practice key={lesson.id} lesson={lesson} nextLesson={nextLesson} />;
+  if (view === 'words') return <WordStudy key={lesson.id} lesson={lesson} />;
 
   if (view === 'theory') {
     return (
       <div className="lesson">
-        <Link to={`/lesson/${lesson.id}`} className="back-link">
+        <Link to={links.lesson(lesson.id)} className="back-link">
           ← Урок {lesson.id}
         </Link>
         <h1>{lesson.title}</h1>
@@ -63,11 +68,11 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
         </section>
         <div className="lesson-footer">
           {lesson.words?.length ? (
-            <Link className="btn wide" to={`/lesson/${lesson.id}/words`}>
-              Новые слова
+            <Link className="btn wide" to={links.lesson(lesson.id, 'words')}>
+              Учить новые слова
             </Link>
           ) : (
-            <Link className="btn wide" to={`/lesson/${lesson.id}/practice`}>
+            <Link className="btn wide" to={links.lesson(lesson.id, 'practice')}>
               К заданиям
             </Link>
           )}
@@ -76,34 +81,10 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
     );
   }
 
-  if (view === 'words') {
-    return (
-      <div className="lesson">
-        <Link to={`/lesson/${lesson.id}`} className="back-link">
-          ← Урок {lesson.id}
-        </Link>
-        <h1>Новые слова</h1>
-        <p className="muted">
-          {lesson.title} — {wordsCount(lesson.words?.length ?? 0)}. Нажмите на слово, чтобы услышать произношение.
-        </p>
-        {lesson.words?.length ? (
-          <WordList words={lesson.words} />
-        ) : (
-          <p className="muted">В этом уроке нет новых слов.</p>
-        )}
-        <div className="lesson-footer">
-          <Link className="btn wide" to={`/lesson/${lesson.id}/practice`}>
-            К заданиям
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
   if (view === 'ask') {
     return (
       <div className="lesson">
-        <Link to={`/lesson/${lesson.id}`} className="back-link">
+        <Link to={links.lesson(lesson.id)} className="back-link">
           ← Урок {lesson.id}
         </Link>
         <h1>Вопрос DeepSeek</h1>
@@ -119,10 +100,11 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
 
   const score = lessonScore(results[lesson.id]);
   const done = passed.includes(lesson.id);
+  const learned = wordsPercent(lesson.words, wordScores[lesson.id]);
 
   return (
     <div className="lesson-menu">
-      <Link to="/" className="back-link">
+      <Link to={links.home} className="back-link">
         ← Уроки
       </Link>
       <div className="lesson-menu-head">
@@ -132,7 +114,7 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
       </div>
       <ul className="lesson-menu-list">
         <li>
-          <Link to={`/lesson/${lesson.id}/practice`}>
+          <Link to={links.lesson(lesson.id, 'practice')}>
             <span className={done ? 'menu-badge good' : 'menu-badge'}>{formatScore(score)}</span>
             <span className="menu-label">
               {results[lesson.id]?.length ? 'Продолжить урок' : 'Начать урок'}
@@ -143,27 +125,27 @@ export default function LessonPage({ view = 'menu' }: { view?: View }) {
             <span className="menu-arrow">›</span>
           </Link>
         </li>
-        <li>
-          <Link to={`/lesson/${lesson.id}/theory`}>
-            <span className="menu-badge plain">≡?</span>
-            <span className="menu-label">Описание урока</span>
-            <span className="menu-arrow">›</span>
-          </Link>
-        </li>
         {lesson.words?.length ? (
           <li>
-            <Link to={`/lesson/${lesson.id}/words`}>
-              <span className="menu-badge plain">Aa</span>
+            <Link to={links.lesson(lesson.id, 'words')}>
+              <span className="menu-badge plain">{learned}%</span>
               <span className="menu-label">
-                Новые слова
-                <span className="muted small">{wordsCount(lesson.words.length)} с озвучкой</span>
+                Учить новые слова
+                <span className="muted small">{wordsCount(lesson.words.length)}</span>
               </span>
               <span className="menu-arrow">›</span>
             </Link>
           </li>
         ) : null}
         <li>
-          <Link to={`/lesson/${lesson.id}/ask`}>
+          <Link to={links.lesson(lesson.id, 'theory')}>
+            <span className="menu-badge plain">≡?</span>
+            <span className="menu-label">Описание урока</span>
+            <span className="menu-arrow">›</span>
+          </Link>
+        </li>
+        <li>
+          <Link to={links.lesson(lesson.id, 'ask')}>
             <span className="menu-badge plain">?</span>
             <span className="menu-label">
               Спросить DeepSeek

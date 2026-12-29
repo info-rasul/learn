@@ -2,8 +2,15 @@ import type { LessonItem } from '../types';
 import { keepsCase, shuffle, splitWords, tileWord } from './tiles';
 import { thirdPersonForm, VERBS } from './verbs';
 
-/** How many options are offered for each next word. */
+/** How many options are offered for each next word, as in the Polyglot apps. */
 export const OPTIONS_PER_STEP = 8;
+
+const FALLBACK = [
+  'the', 'a', 'an', 'to', 'of', 'and', 'in', 'on', 'for', 'with', 'at', 'from', 'by',
+  'is', 'are', 'was', 'were', 'be', 'been', 'have', 'has', 'had', 'will', 'would',
+  'do', 'does', 'did', 'not', 'I', 'you', 'we', 'they', 'he', 'she', 'it',
+  'this', 'that', 'my', 'your', 'his', 'her', 'our', 'their', 'already', 'yet', 'never',
+];
 
 /** Words that are easy to confuse with each other — they make the best distractors. */
 const GROUPS: string[][] = [
@@ -84,6 +91,7 @@ export function buildSteps(items: LessonItem[], index: number): { answer: string
     };
     add(relatedWords(word));
     add([...lessonWords]);
+    add(FALLBACK);
     return shuffle([...picked.values()]);
   });
 

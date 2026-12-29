@@ -1,6 +1,6 @@
 // Offline support: the page and lesson data come from the network when possible (so updates show up at once)
 // and from the cache when offline; hashed build assets never change, so they are served from the cache.
-const CACHE = 'murphy-v1';
+const CACHE = 'grammar-v2';
 const SCOPE = new URL(self.registration.scope);
 
 const isAsset = (url) => url.pathname.startsWith(`${SCOPE.pathname}assets/`) || url.pathname.startsWith(`${SCOPE.pathname}icons/`);

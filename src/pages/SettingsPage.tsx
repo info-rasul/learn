@@ -104,7 +104,7 @@ export default function SettingsPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `murphy-${user?.email ?? 'user'}.json`;
+    a.download = `grammar-${user?.email ?? 'user'}.json`;
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -219,7 +219,7 @@ export default function SettingsPage() {
       <section className="panel">
         <h2>Данные</h2>
         <p className="muted small">
-          История и прогресс хранятся в этом браузере. Ответов в истории: {history.length}.
+          История и прогресс текущего курса хранятся в этом браузере. Ответов в истории: {history.length}.
         </p>
         <div className="row">
           <button type="button" className="btn-ghost" onClick={exportData}>

@@ -12,12 +12,15 @@ const option = (name) => {
 const bookPath = option('--book');
 // --local checks the owner-only lessons built from the book's exercises (public/data/book).
 const local = args.includes('--local') && args.splice(args.indexOf('--local'), 1);
-const [first = 1, last = 145] = args.map(Number);
+const p32 = args.includes('--p32') && args.splice(args.indexOf('--p32'), 1);
+const [first = p32 ? 17 : 1, last = p32 ? 32 : 145] = args.map(Number);
 
-const dir = join(import.meta.dirname, '..', 'public', 'data', ...(local ? ['book'] : []), 'lessons');
-const MIN_ITEMS = local ? 5 : 20;
-const MAX_ITEMS = local ? 80 : 30;
-const MAX_WORDS = local ? 24 : 14;
+const dir = join(import.meta.dirname, '..', 'public', 'data', ...(local ? ['book'] : p32 ? ['p32'] : []), 'lessons');
+const MIN_ITEMS = local ? 5 : p32 ? 150 : 20;
+const MAX_ITEMS = local ? 80 : p32 ? 150 : 30;
+const MAX_WORDS = local ? 24 : p32 ? 16 : 14;
+const MIN_WORD_ENTRIES = p32 ? 40 : 8;
+const MAX_WORD_ENTRIES = p32 ? 40 : 25;
 const BLOCK_TYPES = new Set(['p', 'h', 'tip', 'list', 'table']);
 
 const norm = (s) =>
@@ -74,7 +77,7 @@ for (let id = first; id <= last; id++) {
     });
   if (lesson.words !== undefined || process.env.REQUIRE_WORDS) {
     const list = lesson.words;
-    if (!Array.isArray(list) || list.length < 8 || list.length > 25) fail(id, `words: needs 8-25 entries, has ${list?.length}`);
+    if (!Array.isArray(list) || list.length < MIN_WORD_ENTRIES || list.length > MAX_WORD_ENTRIES) fail(id, `words: needs ${MIN_WORD_ENTRIES}-${MAX_WORD_ENTRIES} entries, has ${list?.length}`);
     else {
       const seenWords = new Set();
       list.forEach((w, i) => {
@@ -95,8 +98,15 @@ for (let id = first; id <= last; id++) {
     continue;
   }
   const seenRu = new Set();
+  let ruleCount = 0;
+  let contrastCount = 0;
   items.forEach((item, i) => {
     const at = `item ${i + 1}`;
+    if (p32) {
+      if (item.focus !== 'rule' && item.focus !== 'contrast') fail(id, `${at}: focus must be rule or contrast`);
+      else if (item.focus === 'rule') ruleCount++;
+      else contrastCount++;
+    }
     if (typeof item.ru !== 'string' || !/[а-яё]/i.test(item.ru)) fail(id, `${at}: ru must be Russian text`);
     if (!Array.isArray(item.en) || item.en.length === 0 || item.en.some((e) => typeof e !== 'string' || !e.trim())) {
       fail(id, `${at}: en must be a non-empty list of strings`);
@@ -113,6 +123,9 @@ for (let id = first; id <= last; id++) {
     if (new Set(item.en.map(norm)).size !== item.en.length) fail(id, `${at}: duplicate alternatives`);
     if (bookSentences && bookSentences.has(norm(ref))) fail(id, `${at}: copied from the book "${ref}"`);
   });
+  if (p32 && (ruleCount !== 100 || contrastCount !== 50)) {
+    fail(id, `needs 100 rule items and 50 contrast items, has ${ruleCount} and ${contrastCount}`);
+  }
 }
 
 console.log(errors ? `\n${errors} problem(s)` : `lessons ${first}-${last}: OK`);

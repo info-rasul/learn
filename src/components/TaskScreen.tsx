@@ -2,7 +2,8 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import type { Lesson } from '../types';
 import { useUserData } from '../lib/userData';
-import { buildTiles, joinTiles, splitWords, type Tile } from '../lib/tiles';
+import { buildSteps } from '../lib/steps';
+import { joinTiles, type Tile } from '../lib/tiles';
 import { closestAnswer, isCorrect, normalize, sameAnswer } from '../lib/check';
 import { speak } from '../lib/speech';
 import { listen, listenAvailable } from '../lib/listen';
@@ -55,8 +56,8 @@ export default function TaskScreen(props: Props) {
   const { settings, updateSettings } = useUserData();
   const item = lesson.items[index];
   const mode = settings.mode;
-  const [tiles] = useState(() => buildTiles(lesson.items, index));
-  const answerLen = splitWords(item.en[0]).length;
+  const [steps] = useState(() => buildSteps(lesson.items, index));
+  const answerLen = steps.answer.length;
   const [picked, setPicked] = useState<Tile[]>([]);
   const [input, setInput] = useState('');
   const [status, setStatus] = useState<Status>('answer');
@@ -71,7 +72,7 @@ export default function TaskScreen(props: Props) {
 
   const closest = closestAnswer(answer, item.en);
   const hint = findVerb(item.en[0]);
-  const remaining = tiles.filter((t) => !picked.some((p) => p.id === t.id));
+  const remaining = (steps.options[picked.length] ?? []).map((word, id) => ({ id, word }));
 
   function check(text: string) {
     if (status !== 'answer' || !normalize(text)) return;

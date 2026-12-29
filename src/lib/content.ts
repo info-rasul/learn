@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
 import type { Lesson } from '../types';
+import type { CourseId } from './course';
+import { useCourse } from './courseContext';
 import { decryptBook, getBookPassword, type EncryptedBook } from './bookCrypto';
 
 const BASE = import.meta.env.BASE_URL;
 
-let cache: Promise<Lesson[]> | null = null;
+const cache = new Map<CourseId, Promise<Lesson[]>>();
 
 async function fetchJSON<T>(path: string): Promise<T> {
   const res = await fetch(`${BASE}data/${path}`);
@@ -54,31 +56,45 @@ export async function checkBookPassword(password: string): Promise<number> {
   return lessons.length;
 }
 
-export function loadLessons(): Promise<Lesson[]> {
-  if (!cache) {
-    cache = loadBookLessons()
-      .then((book) => book ?? loadOwnLessons())
-      .then((lessons) => lessons.sort((a, b) => a.id - b.id));
-    cache.catch(() => {
-      cache = null;
-    });
+async function loadPolyglot32(): Promise<Lesson[]> {
+  try {
+    return (await fetchJSON<{ lessons: Lesson[] }>('p32/lessons.json')).lessons;
+  } catch {
+    return loadFromIndex('p32/');
   }
-  return cache;
+}
+
+export function loadLessons(course: CourseId = 'murphy'): Promise<Lesson[]> {
+  const hit = cache.get(course);
+  if (hit) return hit;
+  const pending = (
+    course === 'p32'
+      ? loadPolyglot32()
+      : loadBookLessons().then((book) => book ?? loadOwnLessons())
+  ).then((lessons) => lessons.sort((a, b) => a.id - b.id));
+  cache.set(course, pending);
+  pending.catch(() => {
+    cache.delete(course);
+  });
+  return pending;
 }
 
 export function useLessons(): { lessons: Lesson[] | null; error: string | null } {
+  const course = useCourse();
   const [lessons, setLessons] = useState<Lesson[] | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     let alive = true;
-    loadLessons()
+    setLessons(null);
+    setError(null);
+    loadLessons(course)
       .then((data) => alive && setLessons(data))
       .catch((err: unknown) => alive && setError(err instanceof Error ? err.message : String(err)));
     return () => {
       alive = false;
     };
-  }, []);
+  }, [course]);
 
   return { lessons, error };
 }

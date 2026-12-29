@@ -1,0 +1,1259 @@
+{
+  "id": 25,
+  "section": "Причастия",
+  "title": "Present Participle Simple",
+  "subtitle": "Одновременность и признак через -ing",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Present Participle — форма на <b>-ing</b>. Она показывает действие одновременно с другим или признак."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Два действия идут одновременно.",
+        "Признак: the person washing the dishes."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Обычное сказуемое.",
+        "Два действия просто подряд через and."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Если в русской фразе есть одновременность или признак, часто нужен -ing."
+    }
+  ],
+  "words": [
+    {
+      "en": "while",
+      "ru": "пока"
+    },
+    {
+      "en": "having done",
+      "ru": "сделав"
+    },
+    {
+      "en": "catch a cold",
+      "ru": "простудиться"
+    },
+    {
+      "en": "heavy",
+      "ru": "тяжёлый"
+    },
+    {
+      "en": "set off",
+      "ru": "отправиться в путь"
+    },
+    {
+      "en": "armchair",
+      "ru": "кресло"
+    },
+    {
+      "en": "newspaper",
+      "ru": "газета"
+    },
+    {
+      "en": "vegetarian",
+      "ru": "вегетарианец"
+    },
+    {
+      "en": "meat",
+      "ru": "мясо"
+    },
+    {
+      "en": "salad",
+      "ru": "салат"
+    },
+    {
+      "en": "bark",
+      "ru": "лаять",
+      "forms": "barked, barked"
+    },
+    {
+      "en": "theft",
+      "ru": "кража"
+    },
+    {
+      "en": "van",
+      "ru": "фургон"
+    },
+    {
+      "en": "biscuit",
+      "ru": "печенье"
+    },
+    {
+      "en": "unhappy",
+      "ru": "недовольный"
+    },
+    {
+      "en": "sandwich",
+      "ru": "бутерброд"
+    },
+    {
+      "en": "laptop",
+      "ru": "ноутбук"
+    },
+    {
+      "en": "email",
+      "ru": "электронная почта"
+    },
+    {
+      "en": "fish",
+      "ru": "рыба"
+    },
+    {
+      "en": "boot",
+      "ru": "ботинок"
+    },
+    {
+      "en": "storm",
+      "ru": "гроза"
+    },
+    {
+      "en": "kettle",
+      "ru": "чайник"
+    },
+    {
+      "en": "ice",
+      "ru": "лёд"
+    },
+    {
+      "en": "rain",
+      "ru": "дождь"
+    },
+    {
+      "en": "weather",
+      "ru": "погода"
+    },
+    {
+      "en": "arrive",
+      "ru": "прибывать",
+      "forms": "arrived, arrived"
+    },
+    {
+      "en": "entrance",
+      "ru": "вход"
+    },
+    {
+      "en": "police",
+      "ru": "полиция"
+    },
+    {
+      "en": "investigate",
+      "ru": "расследовать",
+      "forms": "investigated, investigated"
+    },
+    {
+      "en": "overlook",
+      "ru": "выходить на",
+      "forms": "overlooked, overlooked"
+    },
+    {
+      "en": "popular",
+      "ru": "популярный"
+    },
+    {
+      "en": "park",
+      "ru": "парк"
+    },
+    {
+      "en": "address",
+      "ru": "адрес"
+    },
+    {
+      "en": "everywhere",
+      "ru": "везде"
+    },
+    {
+      "en": "lie",
+      "ru": "лежать",
+      "forms": "lay, lain"
+    },
+    {
+      "en": "begin",
+      "ru": "начинаться",
+      "forms": "began, begun"
+    },
+    {
+      "en": "lead",
+      "ru": "вести",
+      "forms": "led, led"
+    },
+    {
+      "en": "on holiday",
+      "ru": "в отпуске"
+    },
+    {
+      "en": "warm",
+      "ru": "тёплый"
+    },
+    {
+      "en": "queue",
+      "ru": "очередь"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Пока я готовил завтрак, я слушал радио.",
+      "en": [
+        "While cooking breakfast, I listened to the radio."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сделав работу, я ушёл.",
+      "en": [
+        "Having done the work, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Простудившись, он остался дома.",
+      "en": [
+        "Having caught a cold, he stayed at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Будучи тяжёлым, он остался дома.",
+      "en": [
+        "Being heavy, he stayed at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отправившись в путь, мы закрыли дверь.",
+      "en": [
+        "Having set off, we closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища кресло, я остановился.",
+      "en": [
+        "Looking for the armchair, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища газету, я остановился.",
+      "en": [
+        "Looking for the newspaper, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища вегетарианца, я остановился.",
+      "en": [
+        "Looking for the vegetarian, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища мясо, я остановился.",
+      "en": [
+        "Looking for the meat, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища салат, я остановился.",
+      "en": [
+        "Looking for the salad, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лая, я остановился.",
+      "en": [
+        "Barking, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища кражу, я остановился.",
+      "en": [
+        "Looking for the theft, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища фургон, я остановился.",
+      "en": [
+        "Looking for the van, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища печенье, я остановился.",
+      "en": [
+        "Looking for the biscuit, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Будучи недовольным, он остался дома.",
+      "en": [
+        "Being unhappy, he stayed at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища бутерброд, я остановился.",
+      "en": [
+        "Looking for the sandwich, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища ноутбук, я остановился.",
+      "en": [
+        "Looking for the laptop, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища письмо, я остановился.",
+      "en": [
+        "Looking for the email, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища рыбу, я остановился.",
+      "en": [
+        "Looking for the fish, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища ботинок, я остановился.",
+      "en": [
+        "Looking for the boot, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища грозу, я остановился.",
+      "en": [
+        "Looking for the storm, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища чайник, я остановился.",
+      "en": [
+        "Looking for the kettle, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища лёд, я остановился.",
+      "en": [
+        "Looking for the ice, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища дождь, я остановился.",
+      "en": [
+        "Looking for the rain, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы вышли, погода уже час была плохой.",
+      "en": [
+        "When we left, the weather had been bad for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Прибывая, я остановился.",
+      "en": [
+        "Arriving, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Идя ко входу, я остановился.",
+      "en": [
+        "Walking to the entrance, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Полиция, расследуя кражу, приехала утром.",
+      "en": [
+        "The police, investigating the theft, arrived in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Выходя на парк, я остановился.",
+      "en": [
+        "Overlooking the park, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Будучи популярным, он остался дома.",
+      "en": [
+        "Being popular, he stayed at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища адрес, я остановился.",
+      "en": [
+        "Looking for the address, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очки везде, я устал.",
+      "en": [
+        "Looking everywhere, I got tired."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Начиная лекцию, я остановился.",
+      "en": [
+        "Begining the lecture, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ведя гостя, я остановился.",
+      "en": [
+        "Leading the guest, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Будучи в отпуске, они не отвечали.",
+      "en": [
+        "Being on holiday, they did not answer."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Будучи тёплым, он остался дома.",
+      "en": [
+        "Being warm, he stayed at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очередь, я остановился.",
+      "en": [
+        "Looking for the queue, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, я заметил завтрак.",
+      "en": [
+        "Forgetting the wallet, I noticed breakfast in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, ты заметил очки.",
+      "en": [
+        "Forgetting the wallet, you noticed the glasses in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, мы заметили лекарство.",
+      "en": [
+        "Forgetting the wallet, we noticed the medicine in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, они заметили сковородку.",
+      "en": [
+        "Forgetting the wallet, they noticed the pan in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, он заметил ковёр.",
+      "en": [
+        "Forgetting the wallet, he noticed the carpet in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, она заметила почту.",
+      "en": [
+        "Forgetting the wallet, she noticed the email in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, Анна заметила отчёт.",
+      "en": [
+        "Forgetting the wallet, Anna noticed the report in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, Том заметил забор.",
+      "en": [
+        "Forgetting the wallet, Tom noticed the fence in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, я заметил пианино.",
+      "en": [
+        "Paying the bill, I noticed the piano in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, ты заметил посуду.",
+      "en": [
+        "Paying the bill, you noticed the dishes in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, мы заметили посылку.",
+      "en": [
+        "Paying the bill, we noticed the parcel in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, они заметили ноутбук.",
+      "en": [
+        "Paying the bill, they noticed the laptop in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, он заметил газету.",
+      "en": [
+        "Paying the bill, he noticed the newspaper in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, она заметила сад.",
+      "en": [
+        "Paying the bill, she noticed the garden in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, Анна заметила клиенту.",
+      "en": [
+        "Paying the bill, Anna noticed the client in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, Том заметил кран.",
+      "en": [
+        "Paying the bill, Tom noticed the tap in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, я заметил документ.",
+      "en": [
+        "Visiting the neighbour, I noticed the document in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, ты заметил кошелёк.",
+      "en": [
+        "Visiting the neighbour, you noticed the wallet in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, мы заметили счёт.",
+      "en": [
+        "Visiting the neighbour, we noticed the bill in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, они заметили соседа.",
+      "en": [
+        "Visiting the neighbour, they noticed the neighbour in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, он заметил завтрак.",
+      "en": [
+        "Visiting the neighbour, he noticed breakfast in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, она заметила очки.",
+      "en": [
+        "Visiting the neighbour, she noticed the glasses in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, Анна заметила лекарство.",
+      "en": [
+        "Visiting the neighbour, Anna noticed the medicine in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, Том заметил сковородку.",
+      "en": [
+        "Visiting the neighbour, Tom noticed the pan in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, я заметил ковёр.",
+      "en": [
+        "Cooking breakfast, I noticed the carpet in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, ты заметил почту.",
+      "en": [
+        "Cooking breakfast, you noticed the email in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, мы заметили отчёт.",
+      "en": [
+        "Cooking breakfast, we noticed the report in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, они заметили забор.",
+      "en": [
+        "Cooking breakfast, they noticed the fence in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, он заметил пианино.",
+      "en": [
+        "Cooking breakfast, he noticed the piano in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, она заметила посуду.",
+      "en": [
+        "Cooking breakfast, she noticed the dishes in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, Анна заметила посылку.",
+      "en": [
+        "Cooking breakfast, Anna noticed the parcel in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, Том заметил ноутбук.",
+      "en": [
+        "Cooking breakfast, Tom noticed the laptop in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очки утром, я заметил газету.",
+      "en": [
+        "Looking for the glasses, I noticed the newspaper in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очки утром, ты заметил сад.",
+      "en": [
+        "Looking for the glasses, you noticed the garden in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очки утром, мы заметили клиенту.",
+      "en": [
+        "Looking for the glasses, we noticed the client in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очки утром, они заметили кран.",
+      "en": [
+        "Looking for the glasses, they noticed the tap in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ища очки утром, он заметил документ.",
+      "en": [
+        "Looking for the glasses, he noticed the document in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лёжа, я остановился.",
+      "en": [
+        "Lying, I stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забываю кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забываешь кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забываем кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забывают кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забывает кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачиваю счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачиваешь счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачиваем счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачивают счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачивает счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещаю соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещаешь соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещаем соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещают соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещает соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовлю завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовишь завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовим завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовят завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовит завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас ищу очки, наш сосед.",
+      "en": [
+        "The person looking for the glasses is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас ищешь очки, наш сосед.",
+      "en": [
+        "The person looking for the glasses is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас ищем очки, наш сосед.",
+      "en": [
+        "The person looking for the glasses is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас ищут очки, наш сосед.",
+      "en": [
+        "The person looking for the glasses is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас ищет очки, наш сосед.",
+      "en": [
+        "The person looking for the glasses is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он простудился и остался дома.",
+      "en": [
+        "He caught a cold and stayed at home."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он был тяжёлым и остался дома.",
+      "en": [
+        "He was heavy and stayed at home."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы отправились в путь и закрыли дверь.",
+      "en": [
+        "We set off and closed the door."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал кресло и остановился.",
+      "en": [
+        "I looked for the armchair and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал газету и остановился.",
+      "en": [
+        "I looked for the newspaper and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал вегетарианца и остановился.",
+      "en": [
+        "I looked for the vegetarian and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал мясо и остановился.",
+      "en": [
+        "I looked for the meat and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал салат и остановился.",
+      "en": [
+        "I looked for the salad and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я лаял и остановился.",
+      "en": [
+        "I barked and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал кражу и остановился.",
+      "en": [
+        "I looked for the theft and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал фургон и остановился.",
+      "en": [
+        "I looked for the van and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал печенье и остановился.",
+      "en": [
+        "I looked for the biscuit and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он был недовольным и остался дома.",
+      "en": [
+        "He was unhappy and stayed at home."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал бутерброд и остановился.",
+      "en": [
+        "I looked for the sandwich and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал ноутбук и остановился.",
+      "en": [
+        "I looked for the laptop and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал письмо и остановился.",
+      "en": [
+        "I looked for the email and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал рыбу и остановился.",
+      "en": [
+        "I looked for the fish and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал ботинок и остановился.",
+      "en": [
+        "I looked for the boot and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал грозу и остановился.",
+      "en": [
+        "I looked for the storm and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал чайник и остановился.",
+      "en": [
+        "I looked for the kettle and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал лёд и остановился.",
+      "en": [
+        "I looked for the ice and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал дождь и остановился.",
+      "en": [
+        "I looked for the rain and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера погода была плохой.",
+      "en": [
+        "The weather was bad yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я прибыл и остановился.",
+      "en": [
+        "I arrived and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я шёл ко входу и остановился.",
+      "en": [
+        "I walked to the entrance and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Полиция приехала утром.",
+      "en": [
+        "The police arrived in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я выходил на парк и остановился.",
+      "en": [
+        "I overlooked the park and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он был популярным и остался дома.",
+      "en": [
+        "He was popular and stayed at home."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал адрес и остановился.",
+      "en": [
+        "I looked for the address and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал очки везде.",
+      "en": [
+        "I looked everywhere."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я лежал и остановился.",
+      "en": [
+        "I lay and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я начал лекцию и остановился.",
+      "en": [
+        "I began the lecture and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я вёл гостя и остановился.",
+      "en": [
+        "I led the guest and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они были в отпуске и не отвечали.",
+      "en": [
+        "They were on holiday and did not answer."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он был тёплым и остался дома.",
+      "en": [
+        "He was warm and stayed at home."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я искал очередь и остановился.",
+      "en": [
+        "I looked for the queue and stopped."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я забыл кошелёк утром и заметил завтрак.",
+      "en": [
+        "I forgot the wallet in the morning and noticed breakfast."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты забыл кошелёк утром и заметил очки.",
+      "en": [
+        "You forgot the wallet in the morning and noticed the glasses."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы забыли кошелёк утром и заметили лекарство.",
+      "en": [
+        "We forgot the wallet in the morning and noticed the medicine."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они забыли кошелёк утром и заметили сковородку.",
+      "en": [
+        "They forgot the wallet in the morning and noticed the pan."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он забыл кошелёк утром и заметил ковёр.",
+      "en": [
+        "He forgot the wallet in the morning and noticed the carpet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она забыла кошелёк утром и заметила почту.",
+      "en": [
+        "She forgot the wallet in the morning and noticed the email."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна забыла кошелёк утром и заметила отчёт.",
+      "en": [
+        "Anna forgot the wallet in the morning and noticed the report."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том забыл кошелёк утром и заметил забор.",
+      "en": [
+        "Tom forgot the wallet in the morning and noticed the fence."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я оплатил счёт утром и заметил пианино.",
+      "en": [
+        "I paid the bill in the morning and noticed the piano."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты оплатил счёт утром и заметил посуду.",
+      "en": [
+        "You paid the bill in the morning and noticed the dishes."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы оплатили счёт утром и заметили посылку.",
+      "en": [
+        "We paid the bill in the morning and noticed the parcel."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они оплатили счёт утром и заметили ноутбук.",
+      "en": [
+        "They paid the bill in the morning and noticed the laptop."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он оплатил счёт утром и заметил газету.",
+      "en": [
+        "He paid the bill in the morning and noticed the newspaper."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она оплатила счёт утром и заметила сад.",
+      "en": [
+        "She paid the bill in the morning and noticed the garden."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

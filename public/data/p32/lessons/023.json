@@ -1,0 +1,1267 @@
+{
+  "id": 23,
+  "section": "Perfect Continuous",
+  "title": "Future Perfect Continuous",
+  "subtitle": "К сроку процесс уже будет длиться",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Future Perfect Continuous нужен, когда к будущему сроку процесс уже будет длиться какое-то время. Форма: <b>will have been + -ing</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Есть будущий срок и длительность процесса."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Просто процесс в будущем.",
+        "К сроку важен готовый результат."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Will be doing — процесс в тот момент. Will have been doing — к сроку процесс уже длится."
+    }
+  ],
+  "words": [
+    {
+      "en": "invite",
+      "ru": "приглашать",
+      "forms": "invited, invited"
+    },
+    {
+      "en": "write",
+      "ru": "писать",
+      "forms": "wrote, written"
+    },
+    {
+      "en": "buy",
+      "ru": "покупать",
+      "forms": "bought, bought"
+    },
+    {
+      "en": "pass",
+      "ru": "сдать",
+      "forms": "passed, passed"
+    },
+    {
+      "en": "cut",
+      "ru": "резать",
+      "forms": "cut, cut"
+    },
+    {
+      "en": "finger",
+      "ru": "палец"
+    },
+    {
+      "en": "bench",
+      "ru": "скамейка"
+    },
+    {
+      "en": "drive",
+      "ru": "ехать",
+      "forms": "drove, driven"
+    },
+    {
+      "en": "dance",
+      "ru": "танцевать",
+      "forms": "danced, danced"
+    },
+    {
+      "en": "drop",
+      "ru": "ронять",
+      "forms": "dropped, dropped"
+    },
+    {
+      "en": "wash the dishes",
+      "ru": "мыть посуду"
+    },
+    {
+      "en": "have lunch",
+      "ru": "обедать"
+    },
+    {
+      "en": "wake up",
+      "ru": "просыпаться"
+    },
+    {
+      "en": "shine",
+      "ru": "светить",
+      "forms": "shone, shone"
+    },
+    {
+      "en": "break down",
+      "ru": "сломаться"
+    },
+    {
+      "en": "busy",
+      "ru": "занятой"
+    },
+    {
+      "en": "tired",
+      "ru": "уставший"
+    },
+    {
+      "en": "patient",
+      "ru": "терпеливый"
+    },
+    {
+      "en": "rude",
+      "ru": "грубый"
+    },
+    {
+      "en": "cold",
+      "ru": "холодный"
+    },
+    {
+      "en": "lovely",
+      "ru": "чудесный"
+    },
+    {
+      "en": "cost",
+      "ru": "стоить",
+      "forms": "cost, cost"
+    },
+    {
+      "en": "turn on",
+      "ru": "включать"
+    },
+    {
+      "en": "meet",
+      "ru": "встречать",
+      "forms": "met, met"
+    },
+    {
+      "en": "sit",
+      "ru": "сидеть",
+      "forms": "sat, sat"
+    },
+    {
+      "en": "happen",
+      "ru": "случаться",
+      "forms": "happened, happened"
+    },
+    {
+      "en": "paint",
+      "ru": "красить",
+      "forms": "painted, painted"
+    },
+    {
+      "en": "repair",
+      "ru": "чинить",
+      "forms": "repaired, repaired"
+    },
+    {
+      "en": "fence",
+      "ru": "забор"
+    },
+    {
+      "en": "report",
+      "ru": "отчёт"
+    },
+    {
+      "en": "kitchen",
+      "ru": "кухня"
+    },
+    {
+      "en": "piano",
+      "ru": "пианино"
+    },
+    {
+      "en": "client",
+      "ru": "клиент"
+    },
+    {
+      "en": "farm",
+      "ru": "ферма"
+    },
+    {
+      "en": "walk",
+      "ru": "гулять",
+      "forms": "walked, walked"
+    },
+    {
+      "en": "kettle",
+      "ru": "чайник"
+    },
+    {
+      "en": "rain",
+      "ru": "дождь"
+    },
+    {
+      "en": "food",
+      "ru": "еда"
+    },
+    {
+      "en": "road",
+      "ru": "дорога"
+    },
+    {
+      "en": "email",
+      "ru": "электронная почта"
+    }
+  ],
+  "items": [
+    {
+      "ru": "К вечеру я уже час буду приглашать гостя.",
+      "en": [
+        "By evening I will have been inviting the guest for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду писать отчёт.",
+      "en": [
+        "By evening I will have been writing the report for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду покупать лекарство.",
+      "en": [
+        "By evening I will have been buying the medicine for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду сдавать проверку.",
+      "en": [
+        "By evening I will have been passing the test for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду резать салат.",
+      "en": [
+        "By evening I will have been cutting the salad for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру палец уже час будет болеть.",
+      "en": [
+        "By evening my finger will have been hurting for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду искать скамейку.",
+      "en": [
+        "By evening I will have been looking for the bench for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду ехать.",
+      "en": [
+        "By evening I will have been driving for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду танцевать.",
+      "en": [
+        "By evening I will have been dancing for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду ронять очки.",
+      "en": [
+        "By evening I will have been dropping the glasses for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К восьми я уже полчаса буду мыть посуду.",
+      "en": [
+        "By eight I will have been washing the dishes for half an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К часу мы уже полчаса будем обедать.",
+      "en": [
+        "By one we will have been having lunch for half an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К семи ребёнок уже десять минут будет просыпаться.",
+      "en": [
+        "By seven the child will have been waking up for ten minutes."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду светить.",
+      "en": [
+        "By evening I will have been shining for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру машина уже час будет стоять сломанной.",
+      "en": [
+        "By evening the car will have been broken down for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день клиент остаётся занятым.",
+      "en": [
+        "The client has been busy all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день ребёнок остаётся уставшим.",
+      "en": [
+        "The child has been tired all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день гость остаётся терпеливым.",
+      "en": [
+        "The guest has been patient all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день клиент остаётся грубым.",
+      "en": [
+        "The client has been rude all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день чай остаётся холодным.",
+      "en": [
+        "The tea has been cold all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день вечер остаётся чудесным.",
+      "en": [
+        "The evening has been lovely all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду ждать и всё ещё буду стоить.",
+      "en": [
+        "By evening I will have been waiting for an hour, and I will still cost."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду встречать клиента.",
+      "en": [
+        "By evening I will have been meeting the client for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду сидеть.",
+      "en": [
+        "By evening I will have been sitting for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду случаться.",
+      "en": [
+        "By evening I will have been happening for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду красить забор.",
+      "en": [
+        "By evening I will have been painting the fence for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду чинить пианино.",
+      "en": [
+        "By evening I will have been repairing the piano for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду идти на кухню.",
+      "en": [
+        "By evening I will have been walking to the kitchen for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду идти на ферму.",
+      "en": [
+        "By evening I will have been walking to the farm for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду искать чайник.",
+      "en": [
+        "By evening I will have been looking for the kettle for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду искать дождь.",
+      "en": [
+        "By evening I will have been looking for the rain for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду искать еду.",
+      "en": [
+        "By evening I will have been looking for the food for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду искать дорогу.",
+      "en": [
+        "By evening I will have been looking for the road for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже час буду искать письмо.",
+      "en": [
+        "By evening I will have been looking for the email for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже час буду навещать соседа.",
+      "en": [
+        "By Friday I will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже два часа буду навещать соседа.",
+      "en": [
+        "By evening I will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже час будешь навещать соседа.",
+      "en": [
+        "By Friday you will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру ты уже два часа будешь навещать соседа.",
+      "en": [
+        "By evening you will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже час будем навещать соседа.",
+      "en": [
+        "By Friday we will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру мы уже два часа будем навещать соседа.",
+      "en": [
+        "By evening we will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже час будут навещать соседа.",
+      "en": [
+        "By Friday they will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру они уже два часа будут навещать соседа.",
+      "en": [
+        "By evening they will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже час будет навещать соседа.",
+      "en": [
+        "By Friday he will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру он уже два часа будет навещать соседа.",
+      "en": [
+        "By evening he will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже час будет навещать соседа.",
+      "en": [
+        "By Friday she will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру она уже два часа будет навещать соседа.",
+      "en": [
+        "By evening she will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже час будет навещать соседа.",
+      "en": [
+        "By Friday Anna will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Анна уже два часа будет навещать соседа.",
+      "en": [
+        "By evening Anna will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже час будет навещать соседа.",
+      "en": [
+        "By Friday Tom will have been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Том уже два часа будет навещать соседа.",
+      "en": [
+        "By evening Tom will have been visiting the neighbour for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру свет уже час будет включён.",
+      "en": [
+        "By evening the light will have been on for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже час буду забывать кошелёк.",
+      "en": [
+        "By Friday I will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже два часа буду забывать кошелёк.",
+      "en": [
+        "By evening I will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже час будешь забывать кошелёк.",
+      "en": [
+        "By Friday you will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру ты уже два часа будешь забывать кошелёк.",
+      "en": [
+        "By evening you will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже час будем забывать кошелёк.",
+      "en": [
+        "By Friday we will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру мы уже два часа будем забывать кошелёк.",
+      "en": [
+        "By evening we will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже час будут забывать кошелёк.",
+      "en": [
+        "By Friday they will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру они уже два часа будут забывать кошелёк.",
+      "en": [
+        "By evening they will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже час будет забывать кошелёк.",
+      "en": [
+        "By Friday he will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру он уже два часа будет забывать кошелёк.",
+      "en": [
+        "By evening he will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже час будет забывать кошелёк.",
+      "en": [
+        "By Friday she will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру она уже два часа будет забывать кошелёк.",
+      "en": [
+        "By evening she will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже час будет забывать кошелёк.",
+      "en": [
+        "By Friday Anna will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Анна уже два часа будет забывать кошелёк.",
+      "en": [
+        "By evening Anna will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже час будет забывать кошелёк.",
+      "en": [
+        "By Friday Tom will have been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Том уже два часа будет забывать кошелёк.",
+      "en": [
+        "By evening Tom will have been forgetting the wallet for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже час буду оплачивать счёт.",
+      "en": [
+        "By Friday I will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже два часа буду оплачивать счёт.",
+      "en": [
+        "By evening I will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже час будешь оплачивать счёт.",
+      "en": [
+        "By Friday you will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру ты уже два часа будешь оплачивать счёт.",
+      "en": [
+        "By evening you will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже час будем оплачивать счёт.",
+      "en": [
+        "By Friday we will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру мы уже два часа будем оплачивать счёт.",
+      "en": [
+        "By evening we will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже час будут оплачивать счёт.",
+      "en": [
+        "By Friday they will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру они уже два часа будут оплачивать счёт.",
+      "en": [
+        "By evening they will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже час будет оплачивать счёт.",
+      "en": [
+        "By Friday he will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру он уже два часа будет оплачивать счёт.",
+      "en": [
+        "By evening he will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже час будет оплачивать счёт.",
+      "en": [
+        "By Friday she will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру она уже два часа будет оплачивать счёт.",
+      "en": [
+        "By evening she will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже час будет оплачивать счёт.",
+      "en": [
+        "By Friday Anna will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Анна уже два часа будет оплачивать счёт.",
+      "en": [
+        "By evening Anna will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже час будет оплачивать счёт.",
+      "en": [
+        "By Friday Tom will have been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Том уже два часа будет оплачивать счёт.",
+      "en": [
+        "By evening Tom will have been paying the bill for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже час буду готовить завтрак.",
+      "en": [
+        "By Friday I will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру я уже два часа буду готовить завтрак.",
+      "en": [
+        "By evening I will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице ты уже час будешь готовить завтрак.",
+      "en": [
+        "By Friday you will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру ты уже два часа будешь готовить завтрак.",
+      "en": [
+        "By evening you will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице мы уже час будем готовить завтрак.",
+      "en": [
+        "By Friday we will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру мы уже два часа будем готовить завтрак.",
+      "en": [
+        "By evening we will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице они уже час будут готовить завтрак.",
+      "en": [
+        "By Friday they will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру они уже два часа будут готовить завтрак.",
+      "en": [
+        "By evening they will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице он уже час будет готовить завтрак.",
+      "en": [
+        "By Friday he will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру он уже два часа будет готовить завтрак.",
+      "en": [
+        "By evening he will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице она уже час будет готовить завтрак.",
+      "en": [
+        "By Friday she will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру она уже два часа будет готовить завтрак.",
+      "en": [
+        "By evening she will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Анна уже час будет готовить завтрак.",
+      "en": [
+        "By Friday Anna will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Анна уже два часа будет готовить завтрак.",
+      "en": [
+        "By evening Anna will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице Том уже час будет готовить завтрак.",
+      "en": [
+        "By Friday Tom will have been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К вечеру Том уже два часа будет готовить завтрак.",
+      "en": [
+        "By evening Tom will have been cooking breakfast for two hours."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К пятнице я уже час буду искать очки.",
+      "en": [
+        "By Friday I will have been looking for the glasses for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вечером я буду приглашать гостя.",
+      "en": [
+        "In the evening I will be inviting the guest."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду писать отчёт.",
+      "en": [
+        "In the evening I will be writing the report."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду покупать лекарство.",
+      "en": [
+        "In the evening I will be buying the medicine."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду сдавать проверку.",
+      "en": [
+        "In the evening I will be passing the test."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду резать салат.",
+      "en": [
+        "In the evening I will be cutting the salad."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером палец будет болеть.",
+      "en": [
+        "In the evening my finger will hurt."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду искать скамейку.",
+      "en": [
+        "In the evening I will be looking for the bench."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду ехать.",
+      "en": [
+        "In the evening I will be driving."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду танцевать.",
+      "en": [
+        "In the evening I will be dancing."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду ронять очки.",
+      "en": [
+        "In the evening I will be dropping the glasses."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В восемь я буду мыть посуду.",
+      "en": [
+        "At eight I will be washing the dishes."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В час мы будем обедать.",
+      "en": [
+        "At one we will be having lunch."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В семь ребёнок будет просыпаться.",
+      "en": [
+        "At seven the child will be waking up."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду светить.",
+      "en": [
+        "In the evening I will be shining."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером машина может сломаться.",
+      "en": [
+        "The car may break down in the evening."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас клиент занятой.",
+      "en": [
+        "The client is busy now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас ребёнок уставший.",
+      "en": [
+        "The child is tired now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас гость терпеливый.",
+      "en": [
+        "The guest is patient now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас клиент грубый.",
+      "en": [
+        "The client is rude now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас чай холодный.",
+      "en": [
+        "The tea is cold now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас вечер чудесный.",
+      "en": [
+        "The evening is lovely now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду стоить.",
+      "en": [
+        "In the evening I will cost."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я включу свет.",
+      "en": [
+        "I will turn on the light in the evening."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду встречать клиента.",
+      "en": [
+        "In the evening I will be meeting the client."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду сидеть.",
+      "en": [
+        "In the evening I will be sitting."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду случаться.",
+      "en": [
+        "In the evening I will be happening."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду красить забор.",
+      "en": [
+        "In the evening I will be painting the fence."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду чинить пианино.",
+      "en": [
+        "In the evening I will be repairing the piano."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду идти на кухню.",
+      "en": [
+        "In the evening I will be walking to the kitchen."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду идти на ферму.",
+      "en": [
+        "In the evening I will be walking to the farm."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду искать чайник.",
+      "en": [
+        "In the evening I will be looking for the kettle."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду искать дождь.",
+      "en": [
+        "In the evening I will be looking for the rain."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду искать еду.",
+      "en": [
+        "In the evening I will be looking for the food."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду искать дорогу.",
+      "en": [
+        "In the evening I will be looking for the road."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вечером я буду искать письмо.",
+      "en": [
+        "In the evening I will be looking for the email."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу я буду навещать соседа.",
+      "en": [
+        "On Friday I will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице я уже навещу соседа.",
+      "en": [
+        "By Friday I will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу ты будешь навещать соседа.",
+      "en": [
+        "On Friday you will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице ты уже навестишь соседа.",
+      "en": [
+        "By Friday you will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу мы будем навещать соседа.",
+      "en": [
+        "On Friday we will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице мы уже навестим соседа.",
+      "en": [
+        "By Friday we will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу они будут навещать соседа.",
+      "en": [
+        "On Friday they will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице они уже навестят соседа.",
+      "en": [
+        "By Friday they will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу он будет навещать соседа.",
+      "en": [
+        "On Friday he will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице он уже навестит соседа.",
+      "en": [
+        "By Friday he will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу она будет навещать соседа.",
+      "en": [
+        "On Friday she will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице она уже навестит соседа.",
+      "en": [
+        "By Friday she will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу Анна будет навещать соседа.",
+      "en": [
+        "On Friday Anna will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "К пятнице Анна уже навестит соседа.",
+      "en": [
+        "By Friday Anna will have visited the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В пятницу Том будет навещать соседа.",
+      "en": [
+        "On Friday Tom will be visiting the neighbour."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

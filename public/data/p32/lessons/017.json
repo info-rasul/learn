@@ -1,0 +1,1274 @@
+{
+  "id": 17,
+  "section": "Perfect",
+  "title": "Present Perfect",
+  "subtitle": "Результат к настоящему и граница с простым прошедшим",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Present Perfect нужен, когда важен результат сейчас, опыт или период, который ещё не закончился. Форма: <b>have/has + третья форма</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Результат важен сейчас.",
+        "Период ещё не закрыт: this morning, so far.",
+        "Опыт без точного закрытого времени."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Названо законченное прошлое: yesterday, last year.",
+        "Обычное действие: usually.",
+        "Действие идёт прямо сейчас."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Сначала решите, есть ли связь с настоящим. Если назван закрытый момент прошлого, нужен Past Simple."
+    }
+  ],
+  "words": [
+    {
+      "en": "have been to",
+      "ru": "побывать, съездить и вернуться"
+    },
+    {
+      "en": "have gone to",
+      "ru": "уехать, уйти и ещё не вернуться"
+    },
+    {
+      "en": "wallet",
+      "ru": "кошелёк"
+    },
+    {
+      "en": "glasses",
+      "ru": "очки"
+    },
+    {
+      "en": "breakfast",
+      "ru": "завтрак"
+    },
+    {
+      "en": "petrol",
+      "ru": "бензин"
+    },
+    {
+      "en": "bill",
+      "ru": "счёт"
+    },
+    {
+      "en": "forget",
+      "ru": "забывать",
+      "forms": "forgot, forgotten"
+    },
+    {
+      "en": "decide",
+      "ru": "решать",
+      "forms": "decided, decided"
+    },
+    {
+      "en": "pay",
+      "ru": "платить",
+      "forms": "paid, paid"
+    },
+    {
+      "en": "leave",
+      "ru": "уходить, уезжать",
+      "forms": "left, left"
+    },
+    {
+      "en": "neighbour",
+      "ru": "сосед"
+    },
+    {
+      "en": "chess",
+      "ru": "шахматы"
+    },
+    {
+      "en": "ice cream",
+      "ru": "мороженое"
+    },
+    {
+      "en": "abroad",
+      "ru": "за границей"
+    },
+    {
+      "en": "visit",
+      "ru": "посещать",
+      "forms": "visited, visited"
+    },
+    {
+      "en": "delicious",
+      "ru": "очень вкусный"
+    },
+    {
+      "en": "spill",
+      "ru": "пролить",
+      "forms": "spilt, spilt"
+    },
+    {
+      "en": "carpet",
+      "ru": "ковёр"
+    },
+    {
+      "en": "pan",
+      "ru": "сковородка"
+    },
+    {
+      "en": "medicine",
+      "ru": "лекарство"
+    },
+    {
+      "en": "scientist",
+      "ru": "учёный"
+    },
+    {
+      "en": "invent",
+      "ru": "изобретать",
+      "forms": "invented, invented"
+    },
+    {
+      "en": "burn",
+      "ru": "обжечь, сжечь",
+      "forms": "burnt, burnt"
+    },
+    {
+      "en": "pick up",
+      "ru": "взять, поднять"
+    },
+    {
+      "en": "grow up",
+      "ru": "вырасти"
+    },
+    {
+      "en": "be back",
+      "ru": "вернуться"
+    },
+    {
+      "en": "find",
+      "ru": "находить",
+      "forms": "found, found"
+    },
+    {
+      "en": "study",
+      "ru": "учиться, изучать",
+      "forms": "studied, studied"
+    },
+    {
+      "en": "drink",
+      "ru": "пить",
+      "forms": "drank, drunk"
+    },
+    {
+      "en": "try",
+      "ru": "пробовать",
+      "forms": "tried, tried"
+    },
+    {
+      "en": "word",
+      "ru": "слово"
+    },
+    {
+      "en": "move",
+      "ru": "переезжать",
+      "forms": "moved, moved"
+    },
+    {
+      "en": "so far",
+      "ru": "пока что, до сих пор"
+    },
+    {
+      "en": "the first time",
+      "ru": "первый раз, впервые"
+    },
+    {
+      "en": "this morning",
+      "ru": "сегодня утром"
+    },
+    {
+      "en": "sea",
+      "ru": "море"
+    },
+    {
+      "en": "child",
+      "ru": "ребёнок"
+    },
+    {
+      "en": "return",
+      "ru": "возвращаться",
+      "forms": "returned, returned"
+    },
+    {
+      "en": "stop",
+      "ru": "прекращаться, останавливаться",
+      "forms": "stopped, stopped"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Я уже побывал в Испании.",
+      "en": [
+        "I have been to Spain.",
+        "I've been to Spain."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже уехал в Париж.",
+      "en": [
+        "Tom has gone to Paris."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже забыл кошелёк.",
+      "en": [
+        "I have already forgotten the wallet.",
+        "I've already forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна уже нашла очки.",
+      "en": [
+        "Anna has already found the glasses."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы уже приготовили завтрак.",
+      "en": [
+        "We have already cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже купили бензин.",
+      "en": [
+        "They have already bought petrol."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты уже оплатил счёт?",
+      "en": [
+        "Have you paid the bill yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ещё не решил.",
+      "en": [
+        "I haven't decided yet.",
+        "I have not decided yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сосед уже ушёл.",
+      "en": [
+        "The neighbour has already left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я никогда не играл в шахматы.",
+      "en": [
+        "I have never played chess."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это мороженое очень вкусное, я уже попробовал.",
+      "en": [
+        "This ice cream is delicious, I have already tried it."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не были за границей.",
+      "en": [
+        "We haven't been abroad yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна уже навестила бабушку.",
+      "en": [
+        "Anna has already visited her grandmother."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже пролил лекарство.",
+      "en": [
+        "I have already spilt the medicine."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кто-то уже почистил ковёр.",
+      "en": [
+        "Somebody has already cleaned the carpet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже сжёг сковородку.",
+      "en": [
+        "Tom has already burnt the pan."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Учёный уже изобрёл новое лекарство.",
+      "en": [
+        "The scientist has already invented a new medicine."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже поднял газету.",
+      "en": [
+        "I have already picked up the newspaper."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мой брат уже вырос.",
+      "en": [
+        "My brother has already grown up."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна уже вернулась.",
+      "en": [
+        "Anna is already back.",
+        "Anna has already come back."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже нашёл нужное слово.",
+      "en": [
+        "I have already found the right word."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже переехали.",
+      "en": [
+        "They have already moved."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пока что я выучил десять слов.",
+      "en": [
+        "So far I have learnt ten words."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я впервые пробую это блюдо.",
+      "en": [
+        "This is the first time I have tried this dish."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сегодня утром я уже выпил чай.",
+      "en": [
+        "I have already drunk tea this morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы уже были у моря.",
+      "en": [
+        "We have already been to the sea."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ребёнок уже уснул.",
+      "en": [
+        "The child has already fallen asleep."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Дождь уже прекратился.",
+      "en": [
+        "The rain has already stopped."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я учился весь день.",
+      "en": [
+        "I have studied all day.",
+        "I've studied all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже вернулся.",
+      "en": [
+        "I have already returned."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что забыл кошелёк.",
+      "en": [
+        "You have just forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не забыли кошелёк.",
+      "en": [
+        "We haven't forgotten the wallet yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже забыли кошелёк?",
+      "en": [
+        "Have they forgotten the wallet yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже забыл кошелёк.",
+      "en": [
+        "He has already forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что забыла кошелёк.",
+      "en": [
+        "She has just forgotten the wallet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не забыла кошелёк.",
+      "en": [
+        "Anna hasn't forgotten the wallet yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже забыл кошелёк?",
+      "en": [
+        "Has Tom forgotten the wallet yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже оплатил счёт.",
+      "en": [
+        "I have already paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что оплатил счёт.",
+      "en": [
+        "You have just paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не оплатили счёт.",
+      "en": [
+        "We haven't paid the bill yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже оплатили счёт?",
+      "en": [
+        "Have they paid the bill yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже оплатил счёт.",
+      "en": [
+        "He has already paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что оплатила счёт.",
+      "en": [
+        "She has just paid the bill."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не оплатила счёт.",
+      "en": [
+        "Anna hasn't paid the bill yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже оплатил счёт?",
+      "en": [
+        "Has Tom paid the bill yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже навестил соседа.",
+      "en": [
+        "I have already visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что навестил соседа.",
+      "en": [
+        "You have just visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не навестили соседа.",
+      "en": [
+        "We haven't visited the neighbour yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже навестили соседа?",
+      "en": [
+        "Have they visited the neighbour yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже навестил соседа.",
+      "en": [
+        "He has already visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что навестила соседа.",
+      "en": [
+        "She has just visited the neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не навестила соседа.",
+      "en": [
+        "Anna hasn't visited the neighbour yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже навестил соседа?",
+      "en": [
+        "Has Tom visited the neighbour yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже приготовил завтрак.",
+      "en": [
+        "I have already cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что приготовил завтрак.",
+      "en": [
+        "You have just cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не приготовили завтрак.",
+      "en": [
+        "We haven't cooked breakfast yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже приготовили завтрак?",
+      "en": [
+        "Have they cooked breakfast yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже приготовил завтрак.",
+      "en": [
+        "He has already cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что приготовила завтрак.",
+      "en": [
+        "She has just cooked breakfast."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не приготовила завтрак.",
+      "en": [
+        "Anna hasn't cooked breakfast yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже приготовил завтрак?",
+      "en": [
+        "Has Tom cooked breakfast yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже нашёл очки.",
+      "en": [
+        "I have already found the glasses."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что нашёл очки.",
+      "en": [
+        "You have just found the glasses."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не нашли очки.",
+      "en": [
+        "We haven't found the glasses yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже нашли очки?",
+      "en": [
+        "Have they found the glasses yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже нашёл очки.",
+      "en": [
+        "He has already found the glasses."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что нашла очки.",
+      "en": [
+        "She has just found the glasses."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не нашла очки.",
+      "en": [
+        "Anna hasn't found the glasses yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже нашёл очки?",
+      "en": [
+        "Has Tom found the glasses yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что пролил лекарство.",
+      "en": [
+        "You have just spilt the medicine."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не пролили лекарство.",
+      "en": [
+        "We haven't spilt the medicine yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже пролили лекарство?",
+      "en": [
+        "Have they spilt the medicine yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже пролил лекарство.",
+      "en": [
+        "He has already spilt the medicine."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что пролила лекарство.",
+      "en": [
+        "She has just spilt the medicine."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не пролила лекарство.",
+      "en": [
+        "Anna hasn't spilt the medicine yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже пролил лекарство?",
+      "en": [
+        "Has Tom spilt the medicine yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже сжёг сковородку.",
+      "en": [
+        "I have already burnt the pan."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что сжёг сковородку.",
+      "en": [
+        "You have just burnt the pan."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не сожгли сковородку.",
+      "en": [
+        "We haven't burnt the pan yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже сожгли сковородку?",
+      "en": [
+        "Have they burnt the pan yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже сжёг сковородку.",
+      "en": [
+        "He has already burnt the pan."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что сожгла сковородку.",
+      "en": [
+        "She has just burnt the pan."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не сожгла сковородку.",
+      "en": [
+        "Anna hasn't burnt the pan yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже сжёг сковородку?",
+      "en": [
+        "Has Tom burnt the pan yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже почистил ковёр.",
+      "en": [
+        "I have already cleaned the carpet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что почистил ковёр.",
+      "en": [
+        "You have just cleaned the carpet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не почистили ковёр.",
+      "en": [
+        "We haven't cleaned the carpet yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже почистили ковёр?",
+      "en": [
+        "Have they cleaned the carpet yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже почистил ковёр.",
+      "en": [
+        "He has already cleaned the carpet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что почистила ковёр.",
+      "en": [
+        "She has just cleaned the carpet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не почистила ковёр.",
+      "en": [
+        "Anna hasn't cleaned the carpet yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже почистил ковёр?",
+      "en": [
+        "Has Tom cleaned the carpet yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я уже проверил почту.",
+      "en": [
+        "I have already checked the email."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты только что проверил почту.",
+      "en": [
+        "You have just checked the email."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы ещё не проверили почту.",
+      "en": [
+        "We haven't checked the email yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они уже проверили почту?",
+      "en": [
+        "Have they checked the email yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он уже проверил почту.",
+      "en": [
+        "He has already checked the email."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она только что проверила почту.",
+      "en": [
+        "She has just checked the email."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна ещё не проверила почту.",
+      "en": [
+        "Anna hasn't checked the email yet."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том уже проверил почту?",
+      "en": [
+        "Has Tom checked the email yet?"
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я забыл кошелёк вчера.",
+      "en": [
+        "I forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна нашла очки утром.",
+      "en": [
+        "Anna found the glasses in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы приготовили завтрак в восемь.",
+      "en": [
+        "We cooked breakfast at eight."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они купили бензин вчера.",
+      "en": [
+        "They bought petrol yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты оплатил счёт в пятницу?",
+      "en": [
+        "Did you pay the bill on Friday?"
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я решил остаться.",
+      "en": [
+        "I decided to stay yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сосед ушёл час назад.",
+      "en": [
+        "The neighbour left an hour ago."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В детстве я играл в шахматы.",
+      "en": [
+        "I played chess as a child."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера мороженое было вкусным.",
+      "en": [
+        "The ice cream was delicious yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В прошлом году мы были за границей.",
+      "en": [
+        "We were abroad last year."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна навестила бабушку в воскресенье.",
+      "en": [
+        "Anna visited her grandmother on Sunday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я пролил лекарство утром.",
+      "en": [
+        "I spilt the medicine in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ковёр почистили вчера.",
+      "en": [
+        "They cleaned the carpet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том сжёг сковородку вечером.",
+      "en": [
+        "Tom burnt the pan in the evening."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Учёный изобрёл это лекарство давно.",
+      "en": [
+        "The scientist invented this medicine long ago."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я поднял газету минуту назад.",
+      "en": [
+        "I picked up the newspaper a minute ago."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мой брат вырос в этом городе.",
+      "en": [
+        "My brother grew up in this city."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я ищу нужное слово.",
+      "en": [
+        "I am looking for the right word now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они переехали в прошлом месяце.",
+      "en": [
+        "They moved last month."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я выучил десять слов.",
+      "en": [
+        "I learnt ten words yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Утром я выпил чай.",
+      "en": [
+        "I drank tea in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "В прошлом году мы были у моря.",
+      "en": [
+        "We were at the sea last year."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ребёнок уснул час назад.",
+      "en": [
+        "The child fell asleep an hour ago."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Дождь прекратился вечером.",
+      "en": [
+        "The rain stopped in the evening."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я учился весь день.",
+      "en": [
+        "I studied all day yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я вернулся.",
+      "en": [
+        "I returned yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я забываю кошелёк.",
+      "en": [
+        "I am forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты забыл кошелёк вчера.",
+      "en": [
+        "You forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты обычно забываешь кошелёк утром.",
+      "en": [
+        "You usually forget the wallet in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы забыли кошелёк вчера.",
+      "en": [
+        "We forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы забываем кошелёк.",
+      "en": [
+        "We are forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они забыли кошелёк вчера.",
+      "en": [
+        "They forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они обычно забывают кошелёк утром.",
+      "en": [
+        "They usually forget the wallet in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он забыл кошелёк вчера.",
+      "en": [
+        "He forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас он забывает кошелёк.",
+      "en": [
+        "He is forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она забыла кошелёк вчера.",
+      "en": [
+        "She forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она обычно забывает кошелёк утром.",
+      "en": [
+        "She usually forgets the wallet in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна забыла кошелёк вчера.",
+      "en": [
+        "Anna forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас Анна забывает кошелёк.",
+      "en": [
+        "Anna is forgetting the wallet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том забыл кошелёк вчера.",
+      "en": [
+        "Tom forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том обычно забывает кошелёк утром.",
+      "en": [
+        "Tom usually forgets the wallet in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я оплатил счёт вчера.",
+      "en": [
+        "I paid the bill yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я оплачиваю счёт.",
+      "en": [
+        "I am paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты оплатил счёт вчера.",
+      "en": [
+        "You paid the bill yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты обычно оплачиваешь счёт утром.",
+      "en": [
+        "You usually pay the bill in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы оплатили счёт вчера.",
+      "en": [
+        "We paid the bill yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы оплачиваем счёт.",
+      "en": [
+        "We are paying the bill now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они оплатили счёт вчера.",
+      "en": [
+        "They paid the bill yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они обычно оплачивают счёт утром.",
+      "en": [
+        "They usually pay the bill in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он оплатил счёт вчера.",
+      "en": [
+        "He paid the bill yesterday."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

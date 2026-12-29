@@ -1,0 +1,1261 @@
+{
+  "id": 26,
+  "section": "Причастия",
+  "title": "Past Participle",
+  "subtitle": "Третья форма как признак, а не как сказуемое",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Past Participle — третья форма глагола. Она может быть признаком предмета."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Нужен признак предмета: какой?"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Кто-то сам сделал действие.",
+        "Действие идёт сейчас."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Если спрашивают, кто что сделал, нужна личная форма. Если какой предмет — третья форма."
+    }
+  ],
+  "words": [
+    {
+      "en": "paper",
+      "ru": "бумага"
+    },
+    {
+      "en": "wood",
+      "ru": "дерево, материал"
+    },
+    {
+      "en": "fire",
+      "ru": "пожар"
+    },
+    {
+      "en": "cigarette",
+      "ru": "сигарета"
+    },
+    {
+      "en": "surname",
+      "ru": "фамилия"
+    },
+    {
+      "en": "accident",
+      "ru": "авария"
+    },
+    {
+      "en": "deliver",
+      "ru": "доставлять",
+      "forms": "delivered, delivered"
+    },
+    {
+      "en": "steal",
+      "ru": "красть",
+      "forms": "stole, stolen"
+    },
+    {
+      "en": "injure",
+      "ru": "ранить",
+      "forms": "injured, injured"
+    },
+    {
+      "en": "lecture",
+      "ru": "лекция"
+    },
+    {
+      "en": "document",
+      "ru": "документ"
+    },
+    {
+      "en": "wasp",
+      "ru": "оса"
+    },
+    {
+      "en": "dishes",
+      "ru": "посуда"
+    },
+    {
+      "en": "wash",
+      "ru": "мыть",
+      "forms": "washed, washed"
+    },
+    {
+      "en": "serve",
+      "ru": "обслуживать",
+      "forms": "served, served"
+    },
+    {
+      "en": "bored",
+      "ru": "скучающий"
+    },
+    {
+      "en": "interesting",
+      "ru": "интересный"
+    },
+    {
+      "en": "tiring",
+      "ru": "утомительный"
+    },
+    {
+      "en": "exciting",
+      "ru": "захватывающий"
+    },
+    {
+      "en": "disappointed",
+      "ru": "разочарованный"
+    },
+    {
+      "en": "embarrassed",
+      "ru": "смущённый"
+    },
+    {
+      "en": "confused",
+      "ru": "сбитый с толку"
+    },
+    {
+      "en": "annoyed",
+      "ru": "раздражённый"
+    },
+    {
+      "en": "exhausted",
+      "ru": "измученный"
+    },
+    {
+      "en": "frightened",
+      "ru": "испуганный"
+    },
+    {
+      "en": "surprising",
+      "ru": "удивительный"
+    },
+    {
+      "en": "disappointing",
+      "ru": "разочаровывающий"
+    },
+    {
+      "en": "confusing",
+      "ru": "запутанный"
+    },
+    {
+      "en": "annoying",
+      "ru": "раздражающий"
+    },
+    {
+      "en": "worrying",
+      "ru": "тревожный"
+    },
+    {
+      "en": "interested in",
+      "ru": "интересующийся"
+    },
+    {
+      "en": "be made from",
+      "ru": "делаться из"
+    },
+    {
+      "en": "include",
+      "ru": "включать",
+      "forms": "included, included"
+    },
+    {
+      "en": "cause",
+      "ru": "вызывать",
+      "forms": "caused, caused"
+    },
+    {
+      "en": "spell",
+      "ru": "писать по буквам",
+      "forms": "spelt, spelt"
+    },
+    {
+      "en": "be called",
+      "ru": "называться"
+    },
+    {
+      "en": "solve",
+      "ru": "решать",
+      "forms": "solved, solved"
+    },
+    {
+      "en": "disturb",
+      "ru": "беспокоить",
+      "forms": "disturbed, disturbed"
+    },
+    {
+      "en": "safe",
+      "ru": "надёжный"
+    },
+    {
+      "en": "place",
+      "ru": "место"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Это чистая бумага.",
+      "en": [
+        "This is clean paper."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Этот стол сделан из дерева.",
+      "en": [
+        "This table is made of wood."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пожар уже потушен.",
+      "en": [
+        "The fire is already out."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новая сигарета.",
+      "en": [
+        "This is a new cigarette."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новая фамилия.",
+      "en": [
+        "This is a new surname."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Авария уже описана в отчёте.",
+      "en": [
+        "The accident is already described in the report."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: доставлять.",
+      "en": [
+        "This is the delivered result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: красть.",
+      "en": [
+        "This is the stolen result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: ранить.",
+      "en": [
+        "This is the injured result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новая лекция.",
+      "en": [
+        "This is a new lecture."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новый документ.",
+      "en": [
+        "This is a new document."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новая оса.",
+      "en": [
+        "This is a new wasp."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новая посуда.",
+      "en": [
+        "This is a new dishes."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: мыть.",
+      "en": [
+        "This is the washed result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: обслуживать.",
+      "en": [
+        "This is the served result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это скучающий результат.",
+      "en": [
+        "This is a bored result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это интересный результат.",
+      "en": [
+        "This is a interesting result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это утомительный результат.",
+      "en": [
+        "This is a tiring result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это захватывающий результат.",
+      "en": [
+        "This is a exciting result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это разочарованный результат.",
+      "en": [
+        "This is a disappointed result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это смущённый результат.",
+      "en": [
+        "This is a embarrassed result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это сбитый с толку результат.",
+      "en": [
+        "This is a confused result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это раздражённый результат.",
+      "en": [
+        "This is a annoyed result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это измученный результат.",
+      "en": [
+        "This is a exhausted result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это испуганный результат.",
+      "en": [
+        "This is a frightened result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это удивительный результат.",
+      "en": [
+        "This is a surprising result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это разочаровывающий результат.",
+      "en": [
+        "This is a disappointing result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это запутанный результат.",
+      "en": [
+        "This is a confusing result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это раздражающий результат.",
+      "en": [
+        "This is a annoying result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это тревожный результат.",
+      "en": [
+        "This is a worrying result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сосед, интересующийся музыкой, уже пришёл.",
+      "en": [
+        "The neighbour interested in music has already arrived."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Эта бумага сделана из дерева.",
+      "en": [
+        "This paper is made from wood."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: включать.",
+      "en": [
+        "This is the included result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: вызывать.",
+      "en": [
+        "This is the caused result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: писать по буквам.",
+      "en": [
+        "This is the spelt result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Эту дорогу называют парковой.",
+      "en": [
+        "This road is called Park Road."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: решать.",
+      "en": [
+        "This is the solved result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это уже готовый результат, действие: беспокоить.",
+      "en": [
+        "This is the disturbed result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это надёжный результат.",
+      "en": [
+        "This is a safe result."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Это новое место.",
+      "en": [
+        "This is a new place."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Помытая посуда лежат на кухне.",
+      "en": [
+        "The washed dishes are in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы взяли помытую посуду на кухне.",
+      "en": [
+        "We took the washed dishes in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Доставленная посылка лежит у окна.",
+      "en": [
+        "The delivered parcel is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они взяли доставленную посылку у окна.",
+      "en": [
+        "They took the delivered parcel by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Прочитанная газета лежит у двери.",
+      "en": [
+        "The read newspaper is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она взяла прочитанную газету у двери.",
+      "en": [
+        "She took the read newspaper by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Переведённый документ лежит на столе.",
+      "en": [
+        "The translated document is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я взял переведённый документ на столе.",
+      "en": [
+        "I took the translated document on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Помытая посуда лежат у окна.",
+      "en": [
+        "The washed dishes are by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они взяли помытую посуду у окна.",
+      "en": [
+        "They took the washed dishes by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Доставленная посылка лежит на столе.",
+      "en": [
+        "The delivered parcel is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он взял доставленную посылку на столе.",
+      "en": [
+        "He took the delivered parcel on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забытый кошелёк лежит на столе.",
+      "en": [
+        "The forgotten wallet is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я взял забытый кошелёк на столе.",
+      "en": [
+        "I took the forgotten wallet on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплаченный счёт лежит у двери.",
+      "en": [
+        "The paid bill is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты взял оплаченный счёт у двери.",
+      "en": [
+        "You took the paid bill by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найденные очки лежат на кухне.",
+      "en": [
+        "The found glasses are in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы взяли найденные очки на кухне.",
+      "en": [
+        "We took the found glasses in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пролитое лекарство лежит у окна.",
+      "en": [
+        "The spilt medicine is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они взяли пролитое лекарство у окна.",
+      "en": [
+        "They took the spilt medicine by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сгоревшая сковородка лежит на столе.",
+      "en": [
+        "The burnt pan is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он взял сгоревшую сковородку на столе.",
+      "en": [
+        "He took the burnt pan on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почищенный ковёр лежит у двери.",
+      "en": [
+        "The cleaned carpet is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она взяла почищенный ковёр у двери.",
+      "en": [
+        "She took the cleaned carpet by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Проверенная почта лежит на кухне.",
+      "en": [
+        "The checked email is in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна взяла проверенную почту на кухне.",
+      "en": [
+        "Anna took the checked email in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Написанный отчёт лежит у окна.",
+      "en": [
+        "The written report is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том взял написанный отчёт у окна.",
+      "en": [
+        "Tom took the written report by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Покрашенный забор лежит на столе.",
+      "en": [
+        "The painted fence is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я взял покрашенный забор на столе.",
+      "en": [
+        "I took the painted fence on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Починенное пианино лежит у двери.",
+      "en": [
+        "The repaired piano is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты взял починенное пианино у двери.",
+      "en": [
+        "You took the repaired piano by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Собранный ноутбук лежит на столе.",
+      "en": [
+        "The packed laptop is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он взял собранный ноутбук на столе.",
+      "en": [
+        "He took the packed laptop on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Политый сад лежит на кухне.",
+      "en": [
+        "The watered garden is in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна взяла политый сад на кухне.",
+      "en": [
+        "Anna took the watered garden in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Починенный кран лежит у окна.",
+      "en": [
+        "The fixed tap is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том взял починенный кран у окна.",
+      "en": [
+        "Tom took the fixed tap by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забытый кошелёк лежит у двери.",
+      "en": [
+        "The forgotten wallet is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты взял забытый кошелёк у двери.",
+      "en": [
+        "You took the forgotten wallet by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплаченный счёт лежит на кухне.",
+      "en": [
+        "The paid bill is in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы взяли оплаченный счёт на кухне.",
+      "en": [
+        "We took the paid bill in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найденные очки лежат у окна.",
+      "en": [
+        "The found glasses are by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они взяли найденные очки у окна.",
+      "en": [
+        "They took the found glasses by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пролитое лекарство лежит на столе.",
+      "en": [
+        "The spilt medicine is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он взял пролитое лекарство на столе.",
+      "en": [
+        "He took the spilt medicine on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сгоревшая сковородка лежит у двери.",
+      "en": [
+        "The burnt pan is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она взяла сгоревшую сковородку у двери.",
+      "en": [
+        "She took the burnt pan by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почищенный ковёр лежит на кухне.",
+      "en": [
+        "The cleaned carpet is in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна взяла почищенный ковёр на кухне.",
+      "en": [
+        "Anna took the cleaned carpet in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Проверенная почта лежит у окна.",
+      "en": [
+        "The checked email is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том взял проверенную почту у окна.",
+      "en": [
+        "Tom took the checked email by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Написанный отчёт лежит на столе.",
+      "en": [
+        "The written report is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я взял написанный отчёт на столе.",
+      "en": [
+        "I took the written report on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Покрашенный забор лежит у двери.",
+      "en": [
+        "The painted fence is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты взял покрашенный забор у двери.",
+      "en": [
+        "You took the painted fence by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Починенное пианино лежит на кухне.",
+      "en": [
+        "The repaired piano is in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы взяли починенное пианино на кухне.",
+      "en": [
+        "We took the repaired piano in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Собранный ноутбук лежит у двери.",
+      "en": [
+        "The packed laptop is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она взяла собранный ноутбук у двери.",
+      "en": [
+        "She took the packed laptop by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера я купил бумагу.",
+      "en": [
+        "Yesterday I bought the paper."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Стол сделали из дерева.",
+      "en": [
+        "They made the table of wood."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера был пожар.",
+      "en": [
+        "There was a fire yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил сигарету.",
+      "en": [
+        "Yesterday I bought the cigarette."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил фамилию.",
+      "en": [
+        "Yesterday I bought the surname."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера была авария.",
+      "en": [
+        "There was an accident yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я доставил посылку.",
+      "en": [
+        "Yesterday I delivered the parcel."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я украл кошелёк.",
+      "en": [
+        "Yesterday I stole the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я ранил пассажира.",
+      "en": [
+        "Yesterday I injured the passenger."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил лекцию.",
+      "en": [
+        "Yesterday I bought the lecture."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил документ.",
+      "en": [
+        "Yesterday I bought the document."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил осу.",
+      "en": [
+        "Yesterday I bought the wasp."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил посуду.",
+      "en": [
+        "Yesterday I bought the dishes."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я помыл посуду.",
+      "en": [
+        "Yesterday I washed the dishes."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я обслужил гостя.",
+      "en": [
+        "Yesterday I served the guest."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был скучающим.",
+      "en": [
+        "The result was bored."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был интересным.",
+      "en": [
+        "The result was interesting."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был утомительным.",
+      "en": [
+        "The result was tiring."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был захватывающим.",
+      "en": [
+        "The result was exciting."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был разочарованным.",
+      "en": [
+        "The result was disappointed."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был смущённым.",
+      "en": [
+        "The result was embarrassed."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был сбитым с толку.",
+      "en": [
+        "The result was confused."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был раздражённым.",
+      "en": [
+        "The result was annoyed."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был измученным.",
+      "en": [
+        "The result was exhausted."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был испуганным.",
+      "en": [
+        "The result was frightened."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был удивительным.",
+      "en": [
+        "The result was surprising."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был разочаровывающим.",
+      "en": [
+        "The result was disappointing."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был запутанным.",
+      "en": [
+        "The result was confusing."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был раздражающим.",
+      "en": [
+        "The result was annoying."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был тревожным.",
+      "en": [
+        "The result was worrying."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сосед интересуется музыкой.",
+      "en": [
+        "The neighbour is interested in music."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы делаем бумагу из дерева.",
+      "en": [
+        "We make paper from wood."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я включил адрес.",
+      "en": [
+        "Yesterday I included the address."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я вызвал аварию.",
+      "en": [
+        "Yesterday I caused the accident."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я произнёс по буквам фамилию.",
+      "en": [
+        "Yesterday I spelt the surname."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я решил задачу.",
+      "en": [
+        "Yesterday I solved the problem."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я побеспокоил соседа.",
+      "en": [
+        "Yesterday I disturbed the neighbour."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Результат был надёжным.",
+      "en": [
+        "The result was safe."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я купил место.",
+      "en": [
+        "Yesterday I bought the place."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы помыли посуду утром.",
+      "en": [
+        "We washed the dishes in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы моем посуду.",
+      "en": [
+        "We are washing the dishes now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они доставили посылку утром.",
+      "en": [
+        "They delivered the parcel in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас они доставляют посылку.",
+      "en": [
+        "They are delivering the parcel now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она прочитала газету утром.",
+      "en": [
+        "She read the newspaper in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас она читает газету.",
+      "en": [
+        "She is reading the newspaper now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я перевёл документ утром.",
+      "en": [
+        "I translated the document in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я перевожу документ.",
+      "en": [
+        "I am translating the document now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они помыли посуду утром.",
+      "en": [
+        "They washed the dishes in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас они моют посуду.",
+      "en": [
+        "They are washing the dishes now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он доставил посылку утром.",
+      "en": [
+        "He delivered the parcel in the morning."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

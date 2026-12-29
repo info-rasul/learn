@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { ExamResult, Lesson } from '../types';
 import { useLessons } from '../lib/content';
+import { useCourseLinks } from '../lib/courseContext';
 import { useUserData } from '../lib/userData';
 import { shuffle } from '../lib/tiles';
 import { groupBySection } from '../lib/sections';
@@ -221,6 +222,7 @@ export default function ExamPage() {
 }
 
 function ExamResultView({ result, lessonById }: { result: ExamResult; lessonById: (id: number) => Lesson }) {
+  const links = useCourseLinks();
   const correct = result.perLesson.reduce((s, r) => s + r.correct, 0);
   const total = result.perLesson.reduce((s, r) => s + r.total, 0);
   const overall = gradeOf(correct, total);
@@ -243,7 +245,7 @@ function ExamResultView({ result, lessonById }: { result: ExamResult; lessonById
               </span>
               <span className={grade >= PASS_SCORE ? 'score-badge good' : 'score-badge weak'}>{formatScore(grade)}</span>
               {grade < PASS_SCORE && (
-                <Link className="small" to={`/lesson/${lesson.id}/practice`}>
+                <Link className="small" to={links.lesson(lesson.id, 'practice')}>
                   потренироваться
                 </Link>
               )}

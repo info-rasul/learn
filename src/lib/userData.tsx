@@ -1,12 +1,18 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { Attempt, ExamResult, LessonResults, SavedAnalysis, UserSettings } from '../types';
+import type { CourseId } from './course';
 import { readJSON, userKey, writeJSON } from './storage';
 import { isPassing, pushResult } from './scoring';
 
 const HISTORY_LIMIT = 5000;
 
-/** Progress of the Murphy course is kept apart from the old 16-lesson course: lesson ids overlap. */
-export const courseKey = (email: string, name: string) => userKey(email, `murphy:${name}`);
+/** Murphy keys stay `murphy:*`, so existing progress survives. Polyglot 32 uses `p32:*`. */
+export const courseKey = (email: string, course: CourseId, name: string) => userKey(email, `${course}:${name}`);
+
+/** A word is learnt after this many correct picks, as the 0–3 circles in Polyglot. */
+export const WORD_MASTERED = 3;
+
+export type WordScores = Record<number, Record<string, number>>;
 
 export const DEFAULT_SETTINGS: UserSettings = { mode: 'tiles', autoSpeak: true, speechRate: 0.9 };
 
@@ -18,10 +24,12 @@ interface UserDataValue {
   settings: UserSettings;
   analysis: SavedAnalysis | null;
   lastExam: ExamResult | null;
+  wordScores: WordScores;
   recordAttempt: (attempt: Omit<Attempt, 'ts'>) => void;
   updateSettings: (patch: Partial<UserSettings>) => void;
   saveAnalysis: (analysis: SavedAnalysis) => void;
   saveExam: (exam: ExamResult) => void;
+  setWordScore: (lessonId: number, word: string, score: number) => void;
   resetLesson: (lessonId: number) => void;
   resetAll: () => void;
 }
@@ -36,34 +44,36 @@ function resultsFromHistory(history: Attempt[]): LessonResults {
   return results;
 }
 
-function loadResults(email: string, history: Attempt[]): LessonResults {
-  const stored = readJSON<LessonResults | null>(courseKey(email, 'results'), null);
+function loadResults(email: string, course: CourseId, history: Attempt[]): LessonResults {
+  const stored = readJSON<LessonResults | null>(courseKey(email, course, 'results'), null);
   return stored ?? resultsFromHistory(history);
 }
 
-function loadPassed(email: string, results: LessonResults): number[] {
-  const stored = readJSON<number[] | null>(courseKey(email, 'passed'), null);
+function loadPassed(email: string, course: CourseId, results: LessonResults): number[] {
+  const stored = readJSON<number[] | null>(courseKey(email, course, 'passed'), null);
   return stored ?? Object.keys(results).map(Number).filter((id) => isPassing(results[id]));
 }
 
-/** All learning data lives in this browser only, namespaced by the signed-in email. */
-export function UserDataProvider({ email, children }: { email: string; children: ReactNode }) {
-  const [history, setHistory] = useState<Attempt[]>(() => readJSON(courseKey(email, 'history'), []));
-  const [results, setResults] = useState<LessonResults>(() => loadResults(email, history));
-  const [passed, setPassed] = useState<number[]>(() => loadPassed(email, results));
+/** All learning data lives in this browser only, namespaced by the signed-in email and the course. */
+export function UserDataProvider({ email, course, children }: { email: string; course: CourseId; children: ReactNode }) {
+  const [history, setHistory] = useState<Attempt[]>(() => readJSON(courseKey(email, course, 'history'), []));
+  const [results, setResults] = useState<LessonResults>(() => loadResults(email, course, history));
+  const [passed, setPassed] = useState<number[]>(() => loadPassed(email, course, results));
   const [settings, setSettings] = useState<UserSettings>(() => ({
     ...DEFAULT_SETTINGS,
     ...readJSON<Partial<UserSettings>>(userKey(email, 'settings'), {}),
   }));
-  const [analysis, setAnalysis] = useState<SavedAnalysis | null>(() => readJSON(courseKey(email, 'analysis'), null));
-  const [lastExam, setLastExam] = useState<ExamResult | null>(() => readJSON(courseKey(email, 'exam'), null));
+  const [analysis, setAnalysis] = useState<SavedAnalysis | null>(() => readJSON(courseKey(email, course, 'analysis'), null));
+  const [lastExam, setLastExam] = useState<ExamResult | null>(() => readJSON(courseKey(email, course, 'exam'), null));
+  const [wordScores, setWordScores] = useState<WordScores>(() => readJSON(courseKey(email, course, 'words'), {}));
 
-  useEffect(() => writeJSON(courseKey(email, 'history'), history), [email, history]);
-  useEffect(() => writeJSON(courseKey(email, 'results'), results), [email, results]);
-  useEffect(() => writeJSON(courseKey(email, 'passed'), passed), [email, passed]);
+  useEffect(() => writeJSON(courseKey(email, course, 'history'), history), [email, course, history]);
+  useEffect(() => writeJSON(courseKey(email, course, 'results'), results), [email, course, results]);
+  useEffect(() => writeJSON(courseKey(email, course, 'passed'), passed), [email, course, passed]);
   useEffect(() => writeJSON(userKey(email, 'settings'), settings), [email, settings]);
-  useEffect(() => writeJSON(courseKey(email, 'analysis'), analysis), [email, analysis]);
-  useEffect(() => writeJSON(courseKey(email, 'exam'), lastExam), [email, lastExam]);
+  useEffect(() => writeJSON(courseKey(email, course, 'analysis'), analysis), [email, course, analysis]);
+  useEffect(() => writeJSON(courseKey(email, course, 'exam'), lastExam), [email, course, lastExam]);
+  useEffect(() => writeJSON(courseKey(email, course, 'words'), wordScores), [email, course, wordScores]);
 
   // A lesson stays passed even if its score later drops, so the next lesson never re-locks.
   useEffect(() => {
@@ -87,8 +97,21 @@ export function UserDataProvider({ email, children }: { email: string; children:
     setSettings((prev) => ({ ...prev, ...patch }));
   }, []);
 
+  const setWordScore = useCallback((lessonId: number, word: string, score: number) => {
+    const nextScore = Math.max(0, Math.min(WORD_MASTERED, score));
+    setWordScores((prev) => ({
+      ...prev,
+      [lessonId]: { ...prev[lessonId], [word]: nextScore },
+    }));
+  }, []);
+
   const resetLesson = useCallback((lessonId: number) => {
     setResults((prev) => {
+      const next = { ...prev };
+      delete next[lessonId];
+      return next;
+    });
+    setWordScores((prev) => {
       const next = { ...prev };
       delete next[lessonId];
       return next;
@@ -101,6 +124,7 @@ export function UserDataProvider({ email, children }: { email: string; children:
     setPassed([]);
     setAnalysis(null);
     setLastExam(null);
+    setWordScores({});
   }, []);
 
   const value = useMemo<UserDataValue>(
@@ -112,14 +136,30 @@ export function UserDataProvider({ email, children }: { email: string; children:
       settings,
       analysis,
       lastExam,
+      wordScores,
       recordAttempt,
       updateSettings,
       saveAnalysis: setAnalysis,
       saveExam: setLastExam,
+      setWordScore,
       resetLesson,
       resetAll,
     }),
-    [email, results, passed, history, settings, analysis, lastExam, recordAttempt, updateSettings, resetLesson, resetAll],
+    [
+      email,
+      results,
+      passed,
+      history,
+      settings,
+      analysis,
+      lastExam,
+      wordScores,
+      recordAttempt,
+      updateSettings,
+      setWordScore,
+      resetLesson,
+      resetAll,
+    ],
   );
 
   return <UserDataContext.Provider value={value}>{children}</UserDataContext.Provider>;
