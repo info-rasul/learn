@@ -1,0 +1,1250 @@
+{
+  "id": 28,
+  "section": "Причастия",
+  "title": "The Participle",
+  "subtitle": "Выбор между -ing, третьей формой и having done",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Нужно выбрать форму: -ing для одновременности, третью форму для признака, having done для порядка действий."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Одновременность, признак или сначала закончил."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Обычное сказуемое и два действия через and."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Сначала решите, нужна ли вообще причастная форма."
+    }
+  ],
+  "words": [
+    {
+      "en": "while",
+      "ru": "пока"
+    },
+    {
+      "en": "having done",
+      "ru": "сделав"
+    },
+    {
+      "en": "newspaper",
+      "ru": "газета"
+    },
+    {
+      "en": "armchair",
+      "ru": "кресло"
+    },
+    {
+      "en": "van",
+      "ru": "фургон"
+    },
+    {
+      "en": "biscuit",
+      "ru": "печенье"
+    },
+    {
+      "en": "lecture",
+      "ru": "лекция"
+    },
+    {
+      "en": "document",
+      "ru": "документ"
+    },
+    {
+      "en": "dishes",
+      "ru": "посуда"
+    },
+    {
+      "en": "accident",
+      "ru": "авария"
+    },
+    {
+      "en": "cigarette",
+      "ru": "сигарета"
+    },
+    {
+      "en": "paper",
+      "ru": "бумага"
+    },
+    {
+      "en": "wood",
+      "ru": "дерево"
+    },
+    {
+      "en": "salad",
+      "ru": "салат"
+    },
+    {
+      "en": "meat",
+      "ru": "мясо"
+    },
+    {
+      "en": "kettle",
+      "ru": "чайник"
+    },
+    {
+      "en": "laptop",
+      "ru": "ноутбук"
+    },
+    {
+      "en": "sandwich",
+      "ru": "бутерброд"
+    },
+    {
+      "en": "umbrella",
+      "ru": "зонт"
+    },
+    {
+      "en": "photo",
+      "ru": "фотография"
+    },
+    {
+      "en": "guitar",
+      "ru": "гитара"
+    },
+    {
+      "en": "sofa",
+      "ru": "диван"
+    },
+    {
+      "en": "jacket",
+      "ru": "куртка"
+    },
+    {
+      "en": "scarf",
+      "ru": "шарф"
+    },
+    {
+      "en": "coat",
+      "ru": "пальто"
+    },
+    {
+      "en": "box",
+      "ru": "коробка"
+    },
+    {
+      "en": "picture",
+      "ru": "снимок"
+    },
+    {
+      "en": "roof",
+      "ru": "крыша"
+    },
+    {
+      "en": "flight",
+      "ru": "рейс"
+    },
+    {
+      "en": "passport",
+      "ru": "паспорт"
+    },
+    {
+      "en": "beach",
+      "ru": "пляж"
+    },
+    {
+      "en": "boat",
+      "ru": "лодка"
+    },
+    {
+      "en": "flower",
+      "ru": "цветок"
+    },
+    {
+      "en": "horse",
+      "ru": "лошадь"
+    },
+    {
+      "en": "park",
+      "ru": "парк"
+    },
+    {
+      "en": "mountain",
+      "ru": "гора"
+    },
+    {
+      "en": "path",
+      "ru": "тропа"
+    },
+    {
+      "en": "bridge",
+      "ru": "мост"
+    },
+    {
+      "en": "parcel",
+      "ru": "посылка"
+    },
+    {
+      "en": "uniform",
+      "ru": "форма"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Пока я ждал, я читал газету.",
+      "en": [
+        "While waiting, I read the newspaper."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сделав работу, я закрыл дверь.",
+      "en": [
+        "Having done the work, I closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя кресло, я ушёл.",
+      "en": [
+        "Having found the armchair, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя фургон, я ушёл.",
+      "en": [
+        "Having found the van, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя печенье, я ушёл.",
+      "en": [
+        "Having found the biscuit, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя лекцию, я ушёл.",
+      "en": [
+        "Having found the lecture, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя документ, я ушёл.",
+      "en": [
+        "Having found the document, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя посуду, я ушёл.",
+      "en": [
+        "Having found the dishes, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя аварию, я ушёл.",
+      "en": [
+        "Having found the accident, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя сигарету, я ушёл.",
+      "en": [
+        "Having found the cigarette, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя дерево, я ушёл.",
+      "en": [
+        "Having found the wood, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя салат, я ушёл.",
+      "en": [
+        "Having found the salad, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя мясо, я ушёл.",
+      "en": [
+        "Having found the meat, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя чайник, я ушёл.",
+      "en": [
+        "Having found the kettle, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя ноутбук, я ушёл.",
+      "en": [
+        "Having found the laptop, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя бутерброд, я ушёл.",
+      "en": [
+        "Having found the sandwich, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя зонт, я ушёл.",
+      "en": [
+        "Having found the umbrella, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя фотографию, я ушёл.",
+      "en": [
+        "Having found the photo, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя гитару, я ушёл.",
+      "en": [
+        "Having found the guitar, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя диван, я ушёл.",
+      "en": [
+        "Having found the sofa, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя куртку, я ушёл.",
+      "en": [
+        "Having found the jacket, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя шарф, я ушёл.",
+      "en": [
+        "Having found the scarf, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя пальто, я ушёл.",
+      "en": [
+        "Having found the coat, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя коробку, я ушёл.",
+      "en": [
+        "Having found the box, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя снимок, я ушёл.",
+      "en": [
+        "Having found the picture, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя крышу, я ушёл.",
+      "en": [
+        "Having found the roof, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя рейс, я ушёл.",
+      "en": [
+        "Having found the flight, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя паспорт, я ушёл.",
+      "en": [
+        "Having found the passport, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Побывав на пляж, я ушёл.",
+      "en": [
+        "Having been to the beach, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя лодку, я ушёл.",
+      "en": [
+        "Having found the boat, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя цветок, я ушёл.",
+      "en": [
+        "Having found the flower, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя лошадь, я ушёл.",
+      "en": [
+        "Having found the horse, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Побывав в парк, я ушёл.",
+      "en": [
+        "Having been to the park, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Побывав на гору, я ушёл.",
+      "en": [
+        "Having been to the mountain, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Побывав на тропу, я ушёл.",
+      "en": [
+        "Having been to the path, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Побывав на мост, я ушёл.",
+      "en": [
+        "Having been to the bridge, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя посылку, я ушёл.",
+      "en": [
+        "Having found the parcel, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найдя форму, я ушёл.",
+      "en": [
+        "Having found the uniform, I left."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, ты заметил посуду.",
+      "en": [
+        "Paying the bill, you noticed the dishes in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Помытая посуда лежат на кухне.",
+      "en": [
+        "The washed dishes are in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мы взяли помытую посуду на кухне.",
+      "en": [
+        "We took the washed dishes in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, он заметил газету.",
+      "en": [
+        "Paying the bill, he noticed the newspaper in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Прочитанная газета лежит у двери.",
+      "en": [
+        "The read newspaper is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Она взяла прочитанную газету у двери.",
+      "en": [
+        "She took the read newspaper by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Переведённый документ лежит на столе.",
+      "en": [
+        "The translated document is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я взял переведённый документ на столе.",
+      "en": [
+        "I took the translated document on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Доставленная посылка лежит на столе.",
+      "en": [
+        "The delivered parcel is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он взял доставленную посылку на столе.",
+      "en": [
+        "He took the delivered parcel on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, Анна заметила посылку.",
+      "en": [
+        "Cooking breakfast, Anna noticed the parcel in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, я заметил завтрак.",
+      "en": [
+        "Forgetting the wallet, I noticed breakfast in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забываю кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплаченный счёт лежит у двери.",
+      "en": [
+        "The paid bill is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты взял оплаченный счёт у двери.",
+      "en": [
+        "You took the paid bill by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забыв кошелёк утром, мы ушли домой.",
+      "en": [
+        "Having forgotten the wallet, we went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забыв кошелёк, мы закрыли дверь.",
+      "en": [
+        "Having forgotten the wallet, we closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, они заметили сковородку.",
+      "en": [
+        "Forgetting the wallet, they noticed the pan in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забывают кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сгоревшая сковородка лежит на столе.",
+      "en": [
+        "The burnt pan is on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он взял сгоревшую сковородку на столе.",
+      "en": [
+        "He took the burnt pan on the table."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забыв кошелёк утром, она ушла домой.",
+      "en": [
+        "Having forgotten the wallet, she went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забыв кошелёк, она закрыла дверь.",
+      "en": [
+        "Having forgotten the wallet, she closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забывая кошелёк утром, Анна заметила отчёт.",
+      "en": [
+        "Forgetting the wallet, Anna noticed the report in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас забывает кошелёк, наш сосед.",
+      "en": [
+        "The person forgetting the wallet is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Написанный отчёт лежит у окна.",
+      "en": [
+        "The written report is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Том взял написанный отчёт у окна.",
+      "en": [
+        "Tom took the written report by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплатив счёт утром, я ушёл домой.",
+      "en": [
+        "Having paid the bill, I went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплатив счёт, я закрыл дверь.",
+      "en": [
+        "Having paid the bill, I closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачиваешь счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплатив счёт утром, они ушли домой.",
+      "en": [
+        "Having paid the bill, they went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплатив счёт, они закрыли дверь.",
+      "en": [
+        "Having paid the bill, they closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас оплачивает счёт, наш сосед.",
+      "en": [
+        "The person paying the bill is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплатив счёт утром, Анна ушла домой.",
+      "en": [
+        "Having paid the bill, Anna went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплатив счёт, Анна закрыла дверь.",
+      "en": [
+        "Having paid the bill, Anna closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Оплачивая счёт утром, Том заметил кран.",
+      "en": [
+        "Paying the bill, Tom noticed the tap in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навестив соседа утром, ты ушёл домой.",
+      "en": [
+        "Having visited the neighbour, you went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навестив соседа, ты закрыл дверь.",
+      "en": [
+        "Having visited the neighbour, you closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, мы заметили счёт.",
+      "en": [
+        "Visiting the neighbour, we noticed the bill in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещаем соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Найденные очки лежат у окна.",
+      "en": [
+        "The found glasses are by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Они взяли найденные очки у окна.",
+      "en": [
+        "They took the found glasses by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навестив соседа утром, он ушёл домой.",
+      "en": [
+        "Having visited the neighbour, he went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навестив соседа, он закрыл дверь.",
+      "en": [
+        "Having visited the neighbour, he closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навещая соседа утром, она заметила очки.",
+      "en": [
+        "Visiting the neighbour, she noticed the glasses in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас навещает соседа, наш сосед.",
+      "en": [
+        "The person visiting the neighbour is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почищенный ковёр лежит на кухне.",
+      "en": [
+        "The cleaned carpet is in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Анна взяла почищенный ковёр на кухне.",
+      "en": [
+        "Anna took the cleaned carpet in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навестив соседа утром, Том ушёл домой.",
+      "en": [
+        "Having visited the neighbour, Tom went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Навестив соседа, Том закрыл дверь.",
+      "en": [
+        "Having visited the neighbour, Tom closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, я заметил ковёр.",
+      "en": [
+        "Cooking breakfast, I noticed the carpet in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовлю завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Покрашенный забор лежит у двери.",
+      "en": [
+        "The painted fence is by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты взял покрашенный забор у двери.",
+      "en": [
+        "You took the painted fence by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Приготовив завтрак утром, мы ушли домой.",
+      "en": [
+        "Having cooked breakfast, we went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Приготовив завтрак, мы закрыли дверь.",
+      "en": [
+        "Having cooked breakfast, we closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Готовя завтрак утром, они заметили забор.",
+      "en": [
+        "Cooking breakfast, they noticed the fence in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовят завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Приготовив завтрак утром, она ушла домой.",
+      "en": [
+        "Having cooked breakfast, she went home in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Приготовив завтрак, она закрыла дверь.",
+      "en": [
+        "Having cooked breakfast, she closed the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Человек, который сейчас готовит завтрак, наш сосед.",
+      "en": [
+        "The person cooking breakfast is our neighbour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Политый сад лежит у окна.",
+      "en": [
+        "The watered garden is by the window."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я ждал и читал газету.",
+      "en": [
+        "I waited and read the newspaper."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл кресло и ушёл.",
+      "en": [
+        "I found the armchair and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл фургон и ушёл.",
+      "en": [
+        "I found the van and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл печенье и ушёл.",
+      "en": [
+        "I found the biscuit and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл лекцию и ушёл.",
+      "en": [
+        "I found the lecture and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл документ и ушёл.",
+      "en": [
+        "I found the document and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл посуду и ушёл.",
+      "en": [
+        "I found the dishes and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл аварию и ушёл.",
+      "en": [
+        "I found the accident and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл сигарету и ушёл.",
+      "en": [
+        "I found the cigarette and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл дерево и ушёл.",
+      "en": [
+        "I found the wood and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл салат и ушёл.",
+      "en": [
+        "I found the salad and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл мясо и ушёл.",
+      "en": [
+        "I found the meat and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл чайник и ушёл.",
+      "en": [
+        "I found the kettle and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл ноутбук и ушёл.",
+      "en": [
+        "I found the laptop and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл бутерброд и ушёл.",
+      "en": [
+        "I found the sandwich and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл зонт и ушёл.",
+      "en": [
+        "I found the umbrella and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл фотографию и ушёл.",
+      "en": [
+        "I found the photo and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл гитару и ушёл.",
+      "en": [
+        "I found the guitar and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл диван и ушёл.",
+      "en": [
+        "I found the sofa and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл куртку и ушёл.",
+      "en": [
+        "I found the jacket and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл шарф и ушёл.",
+      "en": [
+        "I found the scarf and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл пальто и ушёл.",
+      "en": [
+        "I found the coat and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл коробку и ушёл.",
+      "en": [
+        "I found the box and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл снимок и ушёл.",
+      "en": [
+        "I found the picture and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл крышу и ушёл.",
+      "en": [
+        "I found the roof and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл рейс и ушёл.",
+      "en": [
+        "I found the flight and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл паспорт и ушёл.",
+      "en": [
+        "I found the passport and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я был на пляж и ушёл.",
+      "en": [
+        "I was at the beach and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл лодку и ушёл.",
+      "en": [
+        "I found the boat and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл цветок и ушёл.",
+      "en": [
+        "I found the flower and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл лошадь и ушёл.",
+      "en": [
+        "I found the horse and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я был в парк и ушёл.",
+      "en": [
+        "I was at the park and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я был на гору и ушёл.",
+      "en": [
+        "I was at the mountain and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я был на тропу и ушёл.",
+      "en": [
+        "I was at the path and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я был на мост и ушёл.",
+      "en": [
+        "I was at the bridge and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл посылку и ушёл.",
+      "en": [
+        "I found the parcel and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я нашёл форму и ушёл.",
+      "en": [
+        "I found the uniform and left."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты оплатил счёт утром и заметил посуду.",
+      "en": [
+        "You paid the bill in the morning and noticed the dishes."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы помыли посуду утром.",
+      "en": [
+        "We washed the dishes in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы моем посуду.",
+      "en": [
+        "We are washing the dishes now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он оплатил счёт утром и заметил газету.",
+      "en": [
+        "He paid the bill in the morning and noticed the newspaper."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она прочитала газету утром.",
+      "en": [
+        "She read the newspaper in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас она читает газету.",
+      "en": [
+        "She is reading the newspaper now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я перевёл документ утром.",
+      "en": [
+        "I translated the document in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я перевожу документ.",
+      "en": [
+        "I am translating the document now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он доставил посылку утром.",
+      "en": [
+        "He delivered the parcel in the morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас он доставляет посылку.",
+      "en": [
+        "He is delivering the parcel now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна приготовила завтрак утром и заметила посылку.",
+      "en": [
+        "Anna cooked breakfast in the morning and noticed the parcel."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я сделал работу и закрыл дверь.",
+      "en": [
+        "I did the work and closed the door."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я забыл кошелёк утром и заметил завтрак.",
+      "en": [
+        "I forgot the wallet in the morning and noticed breakfast."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

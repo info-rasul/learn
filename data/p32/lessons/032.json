@@ -1,0 +1,1263 @@
+{
+  "id": 32,
+  "section": "Passive",
+  "title": "Passive Voice",
+  "subtitle": "Выбор вида пассива или актива",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Нужно выбрать актив, Simple Passive, Continuous Passive или Perfect Passive."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Факт, процесс или результат над предметом."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Исполнитель сам делает действие."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Сначала решите, кто подлежащее: исполнитель или предмет."
+    }
+  ],
+  "words": [
+    {
+      "en": "have something done",
+      "ru": "поручить сделать"
+    },
+    {
+      "en": "roof",
+      "ru": "крыша"
+    },
+    {
+      "en": "test",
+      "ru": "проверять",
+      "forms": "tested, tested"
+    },
+    {
+      "en": "translate",
+      "ru": "переводить",
+      "forms": "translated, translated"
+    },
+    {
+      "en": "service",
+      "ru": "техосмотр"
+    },
+    {
+      "en": "frame",
+      "ru": "рамка"
+    },
+    {
+      "en": "picture",
+      "ru": "снимок"
+    },
+    {
+      "en": "flight",
+      "ru": "рейс"
+    },
+    {
+      "en": "search",
+      "ru": "обыск"
+    },
+    {
+      "en": "heart",
+      "ru": "сердце"
+    },
+    {
+      "en": "fight",
+      "ru": "драка"
+    },
+    {
+      "en": "himself",
+      "ru": "сам"
+    },
+    {
+      "en": "yourself",
+      "ru": "сам"
+    },
+    {
+      "en": "deliver",
+      "ru": "доставлять",
+      "forms": "delivered, delivered"
+    },
+    {
+      "en": "wash",
+      "ru": "мыть",
+      "forms": "washed, washed"
+    },
+    {
+      "en": "dishes",
+      "ru": "посуда"
+    },
+    {
+      "en": "document",
+      "ru": "документ"
+    },
+    {
+      "en": "parcel",
+      "ru": "посылка"
+    },
+    {
+      "en": "bridge",
+      "ru": "мост"
+    },
+    {
+      "en": "lecture",
+      "ru": "лекция"
+    },
+    {
+      "en": "concert",
+      "ru": "концерт"
+    },
+    {
+      "en": "jacket",
+      "ru": "куртка"
+    },
+    {
+      "en": "uniform",
+      "ru": "форма"
+    },
+    {
+      "en": "visa",
+      "ru": "виза"
+    },
+    {
+      "en": "passport",
+      "ru": "паспорт"
+    },
+    {
+      "en": "photo",
+      "ru": "фотография"
+    },
+    {
+      "en": "umbrella",
+      "ru": "зонт"
+    },
+    {
+      "en": "sofa",
+      "ru": "диван"
+    },
+    {
+      "en": "wedding",
+      "ru": "свадьба"
+    },
+    {
+      "en": "team",
+      "ru": "команда"
+    },
+    {
+      "en": "accident",
+      "ru": "авария"
+    },
+    {
+      "en": "injure",
+      "ru": "ранить",
+      "forms": "injured, injured"
+    },
+    {
+      "en": "steal",
+      "ru": "красть",
+      "forms": "stole, stolen"
+    },
+    {
+      "en": "repair",
+      "ru": "чинить",
+      "forms": "repaired, repaired"
+    },
+    {
+      "en": "paint",
+      "ru": "красить",
+      "forms": "painted, painted"
+    },
+    {
+      "en": "clean",
+      "ru": "чистить",
+      "forms": "cleaned, cleaned"
+    },
+    {
+      "en": "check",
+      "ru": "проверять",
+      "forms": "checked, checked"
+    },
+    {
+      "en": "fix",
+      "ru": "чинить",
+      "forms": "fixed, fixed"
+    },
+    {
+      "en": "build",
+      "ru": "строить",
+      "forms": "built, built"
+    },
+    {
+      "en": "serve",
+      "ru": "обслуживать",
+      "forms": "served, served"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Мне чинят крышу, я поручил это сделать.",
+      "en": [
+        "I have something done, the roof is being repaired."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ноутбук проверяют каждое утро.",
+      "en": [
+        "The laptop is tested every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Документ переводят каждое утро.",
+      "en": [
+        "The document is translated every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Техосмотр проверяют каждое утро.",
+      "en": [
+        "The service is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Рамку проверяют каждое утро.",
+      "en": [
+        "The frame is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Снимок проверяют каждое утро.",
+      "en": [
+        "The picture is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Рейс проверяют каждое утро.",
+      "en": [
+        "The flight is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Обыск проверяют каждое утро.",
+      "en": [
+        "The search is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сердце проверяют каждое утро.",
+      "en": [
+        "The heart is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Драку проверяют каждое утро.",
+      "en": [
+        "The fight is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Он сам чинит крышу.",
+      "en": [
+        "He repairs the roof himself."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ты сам моешь посуду.",
+      "en": [
+        "You wash the dishes yourself."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посылку доставляют каждое утро.",
+      "en": [
+        "The parcel is delivered every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мост проверяют каждое утро.",
+      "en": [
+        "The bridge is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекцию проверяют каждое утро.",
+      "en": [
+        "The lecture is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Концерт проверяют каждое утро.",
+      "en": [
+        "The concert is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Куртку проверяют каждое утро.",
+      "en": [
+        "The jacket is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Форму проверяют каждое утро.",
+      "en": [
+        "The uniform is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Визу проверяют каждое утро.",
+      "en": [
+        "The visa is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Паспорт проверяют каждое утро.",
+      "en": [
+        "The passport is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Фотографию проверяют каждое утро.",
+      "en": [
+        "The photo is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Зонт проверяют каждое утро.",
+      "en": [
+        "The umbrella is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Диван проверяют каждое утро.",
+      "en": [
+        "The sofa is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Свадьбу проверяют каждое утро.",
+      "en": [
+        "The wedding is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Команду проверяют каждое утро.",
+      "en": [
+        "The team is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Аварию проверяют каждое утро.",
+      "en": [
+        "The accident is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пассажира ранят каждое утро.",
+      "en": [
+        "The passenger is injured every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк крадут каждое утро.",
+      "en": [
+        "The wallet is stolen every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор красят каждое утро.",
+      "en": [
+        "The fence is painted every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр чистят каждое утро.",
+      "en": [
+        "The carpet is cleaned every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кран чинят каждое утро.",
+      "en": [
+        "The tap is fixed every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор строят каждое утро.",
+      "en": [
+        "The fence is built every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Гостя обслуживают каждое утро.",
+      "en": [
+        "The guest is served every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр уже почистили у двери.",
+      "en": [
+        "The carpet has already been cleaned by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ковёр уже почистили у двери.",
+      "en": [
+        "When we arrived, the carpet had already been cleaned by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас ковёр чистят дома.",
+      "en": [
+        "The carpet is being cleaned at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь ковёр чистили.",
+      "en": [
+        "Yesterday at seven the carpet was being cleaned."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас почту проверяют дома.",
+      "en": [
+        "The email is being checked at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь почту проверяли.",
+      "en": [
+        "Yesterday at seven the email was being checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту уже проверили у двери.",
+      "en": [
+        "The email has already been checked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, почту уже проверили у двери.",
+      "en": [
+        "When we arrived, the email had already been checked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор уже покрасили у двери.",
+      "en": [
+        "The fence has already been painted by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, забор уже покрасили у двери.",
+      "en": [
+        "When we arrived, the fence had already been painted by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас забор красят дома.",
+      "en": [
+        "The fence is being painted at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь забор красили.",
+      "en": [
+        "Yesterday at seven the fence was being painted."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас пианино чинят дома.",
+      "en": [
+        "The piano is being repaired at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь пианино чинили.",
+      "en": [
+        "Yesterday at seven the piano was being repaired."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пианино уже починили у двери.",
+      "en": [
+        "The piano has already been repaired by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, пианино уже починили у двери.",
+      "en": [
+        "When we arrived, the piano had already been repaired by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду помыли вчера.",
+      "en": [
+        "The dishes were washed yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас посуду моют дома.",
+      "en": [
+        "The dishes are being washed at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь посуду мыли.",
+      "en": [
+        "Yesterday at seven the dishes were being washed."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду уже помыли у двери.",
+      "en": [
+        "The dishes have already been washed by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, посуду уже помыли у двери.",
+      "en": [
+        "When we arrived, the dishes had already been washed by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посылку уже доставили у двери.",
+      "en": [
+        "The parcel has already been delivered by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, посылку уже доставили у двери.",
+      "en": [
+        "When we arrived, the parcel had already been delivered by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас посылку доставляют дома.",
+      "en": [
+        "The parcel is being delivered at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь посылку доставляли.",
+      "en": [
+        "Yesterday at seven the parcel was being delivered."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забывают каждое утро.",
+      "en": [
+        "The wallet is forgotten every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забыли вчера.",
+      "en": [
+        "The wallet was forgotten yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас кошелёк забывают дома.",
+      "en": [
+        "The wallet is being forgotten at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь кошелёк забывали.",
+      "en": [
+        "Yesterday at seven the wallet was being forgotten."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк уже забыли у двери.",
+      "en": [
+        "The wallet has already been forgotten by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, кошелёк уже забыли у двери.",
+      "en": [
+        "When we arrived, the wallet had already been forgotten by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт уже оплатили у двери.",
+      "en": [
+        "The bill has already been paid by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, счёт уже оплатили у двери.",
+      "en": [
+        "When we arrived, the bill had already been paid by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплачивают каждое утро.",
+      "en": [
+        "The bill is paid every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас счёт оплачивают дома.",
+      "en": [
+        "The bill is being paid at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь счёт оплачивали.",
+      "en": [
+        "Yesterday at seven the bill was being paid."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас соседа навещают дома.",
+      "en": [
+        "The neighbour is being visited at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь соседа навещали.",
+      "en": [
+        "Yesterday at seven the neighbour was being visited."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа уже навестили у двери.",
+      "en": [
+        "The neighbour has already been visited by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, соседа уже навестили у двери.",
+      "en": [
+        "When we arrived, the neighbour had already been visited by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак готовят каждое утро.",
+      "en": [
+        "Breakfast is cooked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак приготовили вчера.",
+      "en": [
+        "Breakfast was cooked yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас завтрак готовят дома.",
+      "en": [
+        "Breakfast is being cooked at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь завтрак готовили.",
+      "en": [
+        "Yesterday at seven breakfast was being cooked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак уже приготовили у двери.",
+      "en": [
+        "Breakfast has already been cooked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, завтрак уже приготовили у двери.",
+      "en": [
+        "When we arrived, breakfast had already been cooked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки уже нашли у двери.",
+      "en": [
+        "The glasses have already been found by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, очки уже нашли у двери.",
+      "en": [
+        "When we arrived, the glasses had already been found by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки ищут каждое утро.",
+      "en": [
+        "The glasses are found every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас очки ищут дома.",
+      "en": [
+        "The glasses are being found at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь очки искали.",
+      "en": [
+        "Yesterday at seven the glasses were being found."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас лекарство проливают дома.",
+      "en": [
+        "The medicine is being spilt at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь лекарство проливали.",
+      "en": [
+        "Yesterday at seven the medicine was being spilt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство уже пролили у двери.",
+      "en": [
+        "The medicine has already been spilt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, лекарство уже пролили у двери.",
+      "en": [
+        "When we arrived, the medicine had already been spilt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку жгут каждое утро.",
+      "en": [
+        "The pan is burnt every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку сожгли вчера.",
+      "en": [
+        "The pan was burnt yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас сковородку жгут дома.",
+      "en": [
+        "The pan is being burnt at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь сковородку жгли.",
+      "en": [
+        "Yesterday at seven the pan was being burnt."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку уже сожгли у двери.",
+      "en": [
+        "The pan has already been burnt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, сковородку уже сожгли у двери.",
+      "en": [
+        "When we arrived, the pan had already been burnt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт пишут каждое утро.",
+      "en": [
+        "The report is written every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт написали вчера.",
+      "en": [
+        "The report was written yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сейчас отчёт пишут дома.",
+      "en": [
+        "The report is being written at home now."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера в семь отчёт писали.",
+      "en": [
+        "Yesterday at seven the report was being written."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт уже написали у двери.",
+      "en": [
+        "The report has already been written by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, отчёт уже написали у двери.",
+      "en": [
+        "When we arrived, the report had already been written by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я сам чиню крышу.",
+      "en": [
+        "I repair the roof myself."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю ноутбук каждое утро.",
+      "en": [
+        "I test the laptop every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я перевожу документ каждое утро.",
+      "en": [
+        "I translate the document every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю техосмотр каждое утро.",
+      "en": [
+        "I check the service every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю рамку каждое утро.",
+      "en": [
+        "I check the frame every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю снимок каждое утро.",
+      "en": [
+        "I check the picture every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю рейс каждое утро.",
+      "en": [
+        "I check the flight every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю обыск каждое утро.",
+      "en": [
+        "I check the search every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю сердце каждое утро.",
+      "en": [
+        "I check the heart every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю драку каждое утро.",
+      "en": [
+        "I check the fight every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Крышу чинят без него.",
+      "en": [
+        "The roof is repaired without him."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Посуду моют каждое утро.",
+      "en": [
+        "The dishes are washed every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я доставляю посылку каждое утро.",
+      "en": [
+        "I deliver the parcel every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю мост каждое утро.",
+      "en": [
+        "I check the bridge every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю лекцию каждое утро.",
+      "en": [
+        "I check the lecture every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю концерт каждое утро.",
+      "en": [
+        "I check the concert every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю куртку каждое утро.",
+      "en": [
+        "I check the jacket every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю форму каждое утро.",
+      "en": [
+        "I check the uniform every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю визу каждое утро.",
+      "en": [
+        "I check the visa every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю паспорт каждое утро.",
+      "en": [
+        "I check the passport every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю фотографию каждое утро.",
+      "en": [
+        "I check the photo every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю зонт каждое утро.",
+      "en": [
+        "I check the umbrella every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю диван каждое утро.",
+      "en": [
+        "I check the sofa every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю свадьбу каждое утро.",
+      "en": [
+        "I check the wedding every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю команду каждое утро.",
+      "en": [
+        "I check the team every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю аварию каждое утро.",
+      "en": [
+        "I check the accident every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я раню пассажира каждое утро.",
+      "en": [
+        "I injure the passenger every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я краду кошелёк каждое утро.",
+      "en": [
+        "I steal the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я крашу забор каждое утро.",
+      "en": [
+        "I paint the fence every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я чищу ковёр каждое утро.",
+      "en": [
+        "I clean the carpet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я чиню кран каждое утро.",
+      "en": [
+        "I fix the tap every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я строю забор каждое утро.",
+      "en": [
+        "I build the fence every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я обслуживаю гостя каждое утро.",
+      "en": [
+        "I serve the guest every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я уже почистил ковёр.",
+      "en": [
+        "I have already cleaned the carpet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ковёр почистили вчера.",
+      "en": [
+        "The carpet was cleaned yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты чистишь ковёр каждое утро.",
+      "en": [
+        "You clean the carpet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты почистил ковёр вчера.",
+      "en": [
+        "You cleaned the carpet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас мы чистим ковёр.",
+      "en": [
+        "We are cleaning the carpet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они уже почистили ковёр.",
+      "en": [
+        "They have already cleaned the carpet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он чистит ковёр каждое утро.",
+      "en": [
+        "He cleans the carpet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он почистил ковёр вчера.",
+      "en": [
+        "He cleaned the carpet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас она чистит ковёр.",
+      "en": [
+        "She is cleaning the carpet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна уже почистила ковёр.",
+      "en": [
+        "Anna has already cleaned the carpet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том чистит ковёр каждое утро.",
+      "en": [
+        "Tom cleans the carpet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том почистил ковёр вчера.",
+      "en": [
+        "Tom cleaned the carpet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Почту проверяют каждое утро.",
+      "en": [
+        "The email is checked every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас я проверяю почту.",
+      "en": [
+        "I am checking the email now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты уже проверил почту.",
+      "en": [
+        "You have already checked the email."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Почту проверили вчера.",
+      "en": [
+        "The email was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы проверяем почту каждое утро.",
+      "en": [
+        "We check the email every morning."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

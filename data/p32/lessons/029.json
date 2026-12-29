@@ -1,0 +1,1262 @@
+{
+  "id": 29,
+  "section": "Passive",
+  "title": "Simple Passive",
+  "subtitle": "Важен объект и факт действия",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Simple Passive нужен, когда важен предмет и факт действия. Форма: <b>be + третья форма</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Исполнитель неизвестен или неважен."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Назван исполнитель и он важен."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Если подлежащее само делает действие, нужен актив. Если действие делают над предметом, нужен пассив."
+    }
+  ],
+  "words": [
+    {
+      "en": "deliver",
+      "ru": "доставлять",
+      "forms": "delivered, delivered"
+    },
+    {
+      "en": "steal",
+      "ru": "красть",
+      "forms": "stole, stolen"
+    },
+    {
+      "en": "injure",
+      "ru": "ранить",
+      "forms": "injured, injured"
+    },
+    {
+      "en": "accident",
+      "ru": "авария"
+    },
+    {
+      "en": "build",
+      "ru": "строить",
+      "forms": "built, built"
+    },
+    {
+      "en": "paper",
+      "ru": "бумага"
+    },
+    {
+      "en": "wood",
+      "ru": "дерево"
+    },
+    {
+      "en": "fire",
+      "ru": "пожар"
+    },
+    {
+      "en": "cigarette",
+      "ru": "сигарета"
+    },
+    {
+      "en": "surname",
+      "ru": "фамилия"
+    },
+    {
+      "en": "spell",
+      "ru": "писать по буквам",
+      "forms": "spelt, spelt"
+    },
+    {
+      "en": "document",
+      "ru": "документ"
+    },
+    {
+      "en": "dishes",
+      "ru": "посуда"
+    },
+    {
+      "en": "wash",
+      "ru": "мыть",
+      "forms": "washed, washed"
+    },
+    {
+      "en": "serve",
+      "ru": "обслуживать",
+      "forms": "served, served"
+    },
+    {
+      "en": "wasp",
+      "ru": "оса"
+    },
+    {
+      "en": "solve",
+      "ru": "решать",
+      "forms": "solved, solved"
+    },
+    {
+      "en": "disturb",
+      "ru": "беспокоить",
+      "forms": "disturbed, disturbed"
+    },
+    {
+      "en": "colleague",
+      "ru": "коллега"
+    },
+    {
+      "en": "baby",
+      "ru": "младенец"
+    },
+    {
+      "en": "praise",
+      "ru": "хвалить",
+      "forms": "praised, praised"
+    },
+    {
+      "en": "interrupt",
+      "ru": "перебивать",
+      "forms": "interrupted, interrupted"
+    },
+    {
+      "en": "during",
+      "ru": "во время"
+    },
+    {
+      "en": "part",
+      "ru": "часть"
+    },
+    {
+      "en": "keep waiting",
+      "ru": "заставлять ждать"
+    },
+    {
+      "en": "can't stand",
+      "ru": "терпеть не могу"
+    },
+    {
+      "en": "parcel",
+      "ru": "посылка"
+    },
+    {
+      "en": "bridge",
+      "ru": "мост"
+    },
+    {
+      "en": "uniform",
+      "ru": "форма"
+    },
+    {
+      "en": "passenger",
+      "ru": "пассажир"
+    },
+    {
+      "en": "visa",
+      "ru": "виза"
+    },
+    {
+      "en": "cancel",
+      "ru": "отменять",
+      "forms": "cancelled, cancelled"
+    },
+    {
+      "en": "jacket",
+      "ru": "куртка"
+    },
+    {
+      "en": "parking",
+      "ru": "парковка"
+    },
+    {
+      "en": "concert",
+      "ru": "концерт"
+    },
+    {
+      "en": "scarf",
+      "ru": "шарф"
+    },
+    {
+      "en": "coat",
+      "ru": "пальто"
+    },
+    {
+      "en": "box",
+      "ru": "коробка"
+    },
+    {
+      "en": "picture",
+      "ru": "снимок"
+    },
+    {
+      "en": "roof",
+      "ru": "крыша"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Посылку доставляют каждое утро.",
+      "en": [
+        "The parcel is delivered every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк крадут каждое утро.",
+      "en": [
+        "The wallet is stolen every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пассажира ранят каждое утро.",
+      "en": [
+        "The passenger is injured every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Аварию проверяют каждое утро.",
+      "en": [
+        "The accident is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор строят каждое утро.",
+      "en": [
+        "The fence is built every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Бумагу проверяют каждое утро.",
+      "en": [
+        "The paper is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Дерево проверяют каждое утро.",
+      "en": [
+        "The wood is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пожар проверяют каждое утро.",
+      "en": [
+        "The fire is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сигарету проверяют каждое утро.",
+      "en": [
+        "The cigarette is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Фамилию проверяют каждое утро.",
+      "en": [
+        "The surname is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Фамилию произносят по буквам каждое утро.",
+      "en": [
+        "The surname is spelt every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Документ проверяют каждое утро.",
+      "en": [
+        "The document is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду проверяют каждое утро.",
+      "en": [
+        "The dishes are checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду моют каждое утро.",
+      "en": [
+        "The dishes are washed every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Гостя обслуживают каждое утро.",
+      "en": [
+        "The guest is served every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Осу проверяют каждое утро.",
+      "en": [
+        "The wasp is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Задачу решают каждое утро.",
+      "en": [
+        "The problem is solved every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа беспокоят каждое утро.",
+      "en": [
+        "The neighbour is disturbed every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Коллегу проверяют каждое утро.",
+      "en": [
+        "The colleague is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Младенца проверяют каждое утро.",
+      "en": [
+        "The baby is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ребёнка хвалят каждое утро.",
+      "en": [
+        "The child is praised every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекцию перебивают каждое утро.",
+      "en": [
+        "The lecture is interrupted every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Во время лекции его перебили.",
+      "en": [
+        "He was interrupted during the lecture."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Часть документа уже переведена.",
+      "en": [
+        "Part of the document has already been translated."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Меня заставляют ждать каждое утро.",
+      "en": [
+        "I am kept waiting every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Такой шум нельзя терпеть.",
+      "en": [
+        "I can't stand this noise."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мост проверяют каждое утро.",
+      "en": [
+        "The bridge is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Форму проверяют каждое утро.",
+      "en": [
+        "The uniform is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Визу проверяют каждое утро.",
+      "en": [
+        "The visa is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Концерт отменяют каждое утро.",
+      "en": [
+        "The concert is cancelled every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Куртку проверяют каждое утро.",
+      "en": [
+        "The jacket is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Парковка закрыта каждое воскресенье.",
+      "en": [
+        "The parking is closed every Sunday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Шарф проверяют каждое утро.",
+      "en": [
+        "The scarf is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пальто проверяют каждое утро.",
+      "en": [
+        "The coat is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Коробку проверяют каждое утро.",
+      "en": [
+        "The box is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Снимок проверяют каждое утро.",
+      "en": [
+        "The picture is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Крышу проверяют каждое утро.",
+      "en": [
+        "The roof is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забывают каждое утро.",
+      "en": [
+        "The wallet is forgotten every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забыли вчера.",
+      "en": [
+        "The wallet was forgotten yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забывают по вечерам.",
+      "en": [
+        "The wallet is forgotten in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забыли в понедельник.",
+      "en": [
+        "The wallet was forgotten on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забывают по субботам.",
+      "en": [
+        "The wallet is forgotten on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк забыли утром.",
+      "en": [
+        "The wallet was forgotten in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплачивают по субботам.",
+      "en": [
+        "The bill is paid on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплатили утром.",
+      "en": [
+        "The bill was paid in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплачивают каждое утро.",
+      "en": [
+        "The bill is paid every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплатили вчера.",
+      "en": [
+        "The bill was paid yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплачивают по вечерам.",
+      "en": [
+        "The bill is paid in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт оплатили в понедельник.",
+      "en": [
+        "The bill was paid on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа навещают по вечерам.",
+      "en": [
+        "The neighbour is visited in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа навестили в понедельник.",
+      "en": [
+        "The neighbour was visited on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа навещают по субботам.",
+      "en": [
+        "The neighbour is visited on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа навестили утром.",
+      "en": [
+        "The neighbour was visited in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа навещают каждое утро.",
+      "en": [
+        "The neighbour is visited every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа навестили вчера.",
+      "en": [
+        "The neighbour was visited yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак готовят каждое утро.",
+      "en": [
+        "Breakfast is cooked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак приготовили вчера.",
+      "en": [
+        "Breakfast was cooked yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак готовят по вечерам.",
+      "en": [
+        "Breakfast is cooked in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак приготовили в понедельник.",
+      "en": [
+        "Breakfast was cooked on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак готовят по субботам.",
+      "en": [
+        "Breakfast is cooked on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак приготовили утром.",
+      "en": [
+        "Breakfast was cooked in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки ищут по субботам.",
+      "en": [
+        "The glasses are found on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки нашли утром.",
+      "en": [
+        "The glasses were found in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки ищут каждое утро.",
+      "en": [
+        "The glasses are found every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки нашли вчера.",
+      "en": [
+        "The glasses were found yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки ищут по вечерам.",
+      "en": [
+        "The glasses are found in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки нашли в понедельник.",
+      "en": [
+        "The glasses were found on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство проливают по вечерам.",
+      "en": [
+        "The medicine is spilt in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство пролили в понедельник.",
+      "en": [
+        "The medicine was spilt on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство проливают по субботам.",
+      "en": [
+        "The medicine is spilt on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство пролили утром.",
+      "en": [
+        "The medicine was spilt in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство проливают каждое утро.",
+      "en": [
+        "The medicine is spilt every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство пролили вчера.",
+      "en": [
+        "The medicine was spilt yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку жгут каждое утро.",
+      "en": [
+        "The pan is burnt every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку сожгли вчера.",
+      "en": [
+        "The pan was burnt yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку жгут по вечерам.",
+      "en": [
+        "The pan is burnt in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку сожгли в понедельник.",
+      "en": [
+        "The pan was burnt on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку жгут по субботам.",
+      "en": [
+        "The pan is burnt on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку сожгли утром.",
+      "en": [
+        "The pan was burnt in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр чистят по субботам.",
+      "en": [
+        "The carpet is cleaned on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр почистили утром.",
+      "en": [
+        "The carpet was cleaned in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр чистят каждое утро.",
+      "en": [
+        "The carpet is cleaned every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр почистили вчера.",
+      "en": [
+        "The carpet was cleaned yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр чистят по вечерам.",
+      "en": [
+        "The carpet is cleaned in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр почистили в понедельник.",
+      "en": [
+        "The carpet was cleaned on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту проверяют по вечерам.",
+      "en": [
+        "The email is checked in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту проверили в понедельник.",
+      "en": [
+        "The email was checked on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту проверяют по субботам.",
+      "en": [
+        "The email is checked on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту проверили утром.",
+      "en": [
+        "The email was checked in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту проверяют каждое утро.",
+      "en": [
+        "The email is checked every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту проверили вчера.",
+      "en": [
+        "The email was checked yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт пишут каждое утро.",
+      "en": [
+        "The report is written every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт написали вчера.",
+      "en": [
+        "The report was written yesterday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт пишут по вечерам.",
+      "en": [
+        "The report is written in the evening."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт написали в понедельник.",
+      "en": [
+        "The report was written on Monday."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт пишут по субботам.",
+      "en": [
+        "The report is written on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт написали утром.",
+      "en": [
+        "The report was written in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор красят по субботам.",
+      "en": [
+        "The fence is painted on Saturdays."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор покрасили утром.",
+      "en": [
+        "The fence was painted in the morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор красят каждое утро.",
+      "en": [
+        "The fence is painted every morning."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Я доставляю посылку каждое утро.",
+      "en": [
+        "I deliver the parcel every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я краду кошелёк каждое утро.",
+      "en": [
+        "I steal the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я раню пассажира каждое утро.",
+      "en": [
+        "I injure the passenger every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю аварию каждое утро.",
+      "en": [
+        "I check the accident every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я строю забор каждое утро.",
+      "en": [
+        "I build the fence every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю бумагу каждое утро.",
+      "en": [
+        "I check the paper every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю дерево каждое утро.",
+      "en": [
+        "I check the wood every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю пожар каждое утро.",
+      "en": [
+        "I check the fire every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю сигарету каждое утро.",
+      "en": [
+        "I check the cigarette every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю фамилию каждое утро.",
+      "en": [
+        "I check the surname every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я произношу по буквам фамилию каждое утро.",
+      "en": [
+        "I spell the surname every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю документ каждое утро.",
+      "en": [
+        "I check the document every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю посуду каждое утро.",
+      "en": [
+        "I check the dishes every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я мою посуду каждое утро.",
+      "en": [
+        "I wash the dishes every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я обслуживаю гостя каждое утро.",
+      "en": [
+        "I serve the guest every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю осу каждое утро.",
+      "en": [
+        "I check the wasp every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я решаю задачу каждое утро.",
+      "en": [
+        "I solve the problem every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я беспокою соседа каждое утро.",
+      "en": [
+        "I disturb the neighbour every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю коллегу каждое утро.",
+      "en": [
+        "I check the colleague every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю младенца каждое утро.",
+      "en": [
+        "I check the baby every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я хвалю ребёнка каждое утро.",
+      "en": [
+        "I praise the child every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я перебиваю лекцию каждое утро.",
+      "en": [
+        "I interrupt the lecture every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он говорил во время лекции.",
+      "en": [
+        "He spoke during the lecture."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он перевёл часть документа.",
+      "en": [
+        "He translated part of the document."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю мост каждое утро.",
+      "en": [
+        "I check the bridge every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю форму каждое утро.",
+      "en": [
+        "I check the uniform every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю визу каждое утро.",
+      "en": [
+        "I check the visa every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я отменяю концерт каждое утро.",
+      "en": [
+        "I cancel the concert every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю куртку каждое утро.",
+      "en": [
+        "I check the jacket every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я закрываю парковку.",
+      "en": [
+        "I close the parking."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю шарф каждое утро.",
+      "en": [
+        "I check the scarf every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю пальто каждое утро.",
+      "en": [
+        "I check the coat every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю коробку каждое утро.",
+      "en": [
+        "I check the box every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю снимок каждое утро.",
+      "en": [
+        "I check the picture every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я проверяю крышу каждое утро.",
+      "en": [
+        "I check the roof every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я жду каждое утро.",
+      "en": [
+        "I wait every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера этот шум мешал.",
+      "en": [
+        "This noise was annoying yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я забываю кошелёк каждое утро.",
+      "en": [
+        "I forget the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я забыл кошелёк вчера.",
+      "en": [
+        "I forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты забываешь кошелёк каждое утро.",
+      "en": [
+        "You forget the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты забыл кошелёк вчера.",
+      "en": [
+        "You forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы забываем кошелёк каждое утро.",
+      "en": [
+        "We forget the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы забыли кошелёк вчера.",
+      "en": [
+        "We forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они забывают кошелёк каждое утро.",
+      "en": [
+        "They forget the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они забыли кошелёк вчера.",
+      "en": [
+        "They forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он забывает кошелёк каждое утро.",
+      "en": [
+        "He forgets the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он забыл кошелёк вчера.",
+      "en": [
+        "He forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она забывает кошелёк каждое утро.",
+      "en": [
+        "She forgets the wallet every morning."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она забыла кошелёк вчера.",
+      "en": [
+        "She forgot the wallet yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна забывает кошелёк каждое утро.",
+      "en": [
+        "Anna forgets the wallet every morning."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

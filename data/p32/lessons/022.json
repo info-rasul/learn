@@ -1,0 +1,1268 @@
+{
+  "id": 22,
+  "section": "Perfect Continuous",
+  "title": "Past Perfect Continuous",
+  "subtitle": "Процесс, который уже шёл до точки в прошлом",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Past Perfect Continuous нужен, когда к моменту в прошлом процесс уже длился какое-то время. Форма: <b>had been + -ing</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "К прошлой точке процесс уже шёл какое-то время."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "В тот момент процесс просто шёл, без длительности.",
+        "Один законченный факт прошлого."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Was doing — процесс в тот момент. Had been doing — процесс уже длился до того момента."
+    }
+  ],
+  "words": [
+    {
+      "en": "out of breath",
+      "ru": "запыхавшийся"
+    },
+    {
+      "en": "eye",
+      "ru": "глаз"
+    },
+    {
+      "en": "red",
+      "ru": "красный"
+    },
+    {
+      "en": "road",
+      "ru": "дорога"
+    },
+    {
+      "en": "wet",
+      "ru": "мокрый"
+    },
+    {
+      "en": "guilty",
+      "ru": "виноватый"
+    },
+    {
+      "en": "smell of",
+      "ru": "пахнуть"
+    },
+    {
+      "en": "food",
+      "ru": "еда"
+    },
+    {
+      "en": "company",
+      "ru": "компания"
+    },
+    {
+      "en": "feel bad",
+      "ru": "плохо себя чувствовать"
+    },
+    {
+      "en": "boil",
+      "ru": "кипеть",
+      "forms": "boiled, boiled"
+    },
+    {
+      "en": "kettle",
+      "ru": "чайник"
+    },
+    {
+      "en": "melt",
+      "ru": "таять",
+      "forms": "melted, melted"
+    },
+    {
+      "en": "ice",
+      "ru": "лёд"
+    },
+    {
+      "en": "rain",
+      "ru": "дождь"
+    },
+    {
+      "en": "walk",
+      "ru": "гулять",
+      "forms": "walked, walked"
+    },
+    {
+      "en": "stay with",
+      "ru": "гостить у"
+    },
+    {
+      "en": "on holiday",
+      "ru": "в отпуске"
+    },
+    {
+      "en": "hard",
+      "ru": "усердно"
+    },
+    {
+      "en": "call",
+      "ru": "звонить",
+      "forms": "called, called"
+    },
+    {
+      "en": "improve",
+      "ru": "улучшаться",
+      "forms": "improved, improved"
+    },
+    {
+      "en": "by bike",
+      "ru": "на велосипеде"
+    },
+    {
+      "en": "complain about",
+      "ru": "жаловаться на"
+    },
+    {
+      "en": "weather",
+      "ru": "погода"
+    },
+    {
+      "en": "argue",
+      "ru": "спорить",
+      "forms": "argued, argued"
+    },
+    {
+      "en": "arrive",
+      "ru": "прибывать",
+      "forms": "arrived, arrived"
+    },
+    {
+      "en": "on time",
+      "ru": "вовремя"
+    },
+    {
+      "en": "look at",
+      "ru": "смотреть на"
+    },
+    {
+      "en": "believe",
+      "ru": "верить",
+      "forms": "believed, believed"
+    },
+    {
+      "en": "remember",
+      "ru": "помнить",
+      "forms": "remembered, remembered"
+    },
+    {
+      "en": "prefer",
+      "ru": "предпочитать",
+      "forms": "preferred, preferred"
+    },
+    {
+      "en": "hear",
+      "ru": "слышать",
+      "forms": "heard, heard"
+    },
+    {
+      "en": "taste",
+      "ru": "быть на вкус"
+    },
+    {
+      "en": "need",
+      "ru": "нуждаться",
+      "forms": "needed, needed"
+    },
+    {
+      "en": "drop",
+      "ru": "ронять",
+      "forms": "dropped, dropped"
+    },
+    {
+      "en": "drive",
+      "ru": "ехать на машине",
+      "forms": "drove, driven"
+    },
+    {
+      "en": "sit",
+      "ru": "сидеть",
+      "forms": "sat, sat"
+    },
+    {
+      "en": "bench",
+      "ru": "скамейка"
+    },
+    {
+      "en": "dance",
+      "ru": "танцевать",
+      "forms": "danced, danced"
+    },
+    {
+      "en": "expect",
+      "ru": "ожидать",
+      "forms": "expected, expected"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Когда мы пришли, я уже запыхался.",
+      "en": [
+        "When we arrived, I was already out of breath."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, у меня уже час болел глаз.",
+      "en": [
+        "When we arrived, my eye had been hurting for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день глаз остаётся красным.",
+      "en": [
+        "The eye has been red all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час искал дорогу.",
+      "en": [
+        "When we arrived, I had been looking for the road for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день дорога остаётся мокрой.",
+      "en": [
+        "The road has been wet all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Весь день гость остаётся виноватым.",
+      "en": [
+        "The guest has been guilty all day."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, на кухне уже час пахло едой.",
+      "en": [
+        "When we arrived, the kitchen had been smelling of food for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час искал компанию.",
+      "en": [
+        "When we arrived, I had been looking for the company for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час плохо себя чувствовал.",
+      "en": [
+        "When we arrived, I had been feeling bad for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час вскипятил чайник.",
+      "en": [
+        "When we arrived, I had been boiling the kettle for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час растаял.",
+      "en": [
+        "When we arrived, I had been melting for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час искал лёд.",
+      "en": [
+        "When we arrived, I had been looking for the ice for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час искал дождь.",
+      "en": [
+        "When we arrived, I had been looking for the rain for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час погулял.",
+      "en": [
+        "When we arrived, I had been walking for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы приехали, они уже неделю гостили у друзей.",
+      "en": [
+        "When we arrived, they had been staying with friends for a week."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы позвонили, они уже неделю были в отпуске.",
+      "en": [
+        "When we called, they had been on holiday for a week."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, он уже час усердно работал.",
+      "en": [
+        "When we arrived, he had been working hard for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час улучшил результат.",
+      "en": [
+        "When we arrived, I had been improving the result for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы встретились, он уже час ехал на велосипеде.",
+      "en": [
+        "When we met, he had been riding by bike for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, он уже неделю жаловался на шум.",
+      "en": [
+        "When we arrived, he had been complaining about the noise for a week."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы вышли, погода уже час была плохой.",
+      "en": [
+        "When we left, the weather had been bad for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час спорил.",
+      "en": [
+        "When we arrived, I had been arguing for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К тому утру поезд уже месяц прибывал вовремя.",
+      "en": [
+        "By that morning the train had been arriving on time for a month."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ждал и всё ещё поверил истории.",
+      "en": [
+        "When we arrived, I had been waiting for an hour, and I still believed the story."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ждал и всё ещё вспомнил адрес.",
+      "en": [
+        "When we arrived, I had been waiting for an hour, and I still remembered the address."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ждал и всё ещё предпочёл чай.",
+      "en": [
+        "When we arrived, I had been waiting for an hour, and I still preferred tea."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ждал и всё ещё услышал новость.",
+      "en": [
+        "When we arrived, I had been waiting for an hour, and I still heard the news."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы сели, суп уже остыл и был на вкус странным.",
+      "en": [
+        "When we sat down, the soup had gone cold and tasted strange."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ждал и всё ещё нуждался в перерыве.",
+      "en": [
+        "When we arrived, I had been waiting for an hour, and I still needed a break."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час уронил очки.",
+      "en": [
+        "When we arrived, I had been dropping the glasses for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ехал.",
+      "en": [
+        "When we arrived, I had been driving for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час искал скамейку.",
+      "en": [
+        "When we arrived, I had been looking for the bench for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час танцевал.",
+      "en": [
+        "When we arrived, I had been dancing for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час ожидал гостя.",
+      "en": [
+        "When we arrived, I had been expecting the guest for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час забывал кошелёк.",
+      "en": [
+        "When we arrived, I had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ты уже час забывал кошелёк.",
+      "en": [
+        "When we arrived, you had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, мы уже час забывали кошелёк.",
+      "en": [
+        "When we arrived, we had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, они уже час забывали кошелёк.",
+      "en": [
+        "When we arrived, they had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, он уже час забывал кошелёк.",
+      "en": [
+        "When we arrived, he had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, она уже час забывала кошелёк.",
+      "en": [
+        "When we arrived, she had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Анна уже час забывала кошелёк.",
+      "en": [
+        "When we arrived, Anna had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Том уже час забывал кошелёк.",
+      "en": [
+        "When we arrived, Tom had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час оплачивал счёт.",
+      "en": [
+        "When we arrived, I had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ты уже час оплачивал счёт.",
+      "en": [
+        "When we arrived, you had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, мы уже час оплачивали счёт.",
+      "en": [
+        "When we arrived, we had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, они уже час оплачивали счёт.",
+      "en": [
+        "When we arrived, they had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, он уже час оплачивал счёт.",
+      "en": [
+        "When we arrived, he had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, она уже час оплачивала счёт.",
+      "en": [
+        "When we arrived, she had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Анна уже час оплачивала счёт.",
+      "en": [
+        "When we arrived, Anna had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Том уже час оплачивал счёт.",
+      "en": [
+        "When we arrived, Tom had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час навещал соседа.",
+      "en": [
+        "When we arrived, I had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду я уже час навещал соседа.",
+      "en": [
+        "By lunch I had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ты уже час навещал соседа.",
+      "en": [
+        "When we arrived, you had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду ты уже час навещал соседа.",
+      "en": [
+        "By lunch you had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, мы уже час навещали соседа.",
+      "en": [
+        "When we arrived, we had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду мы уже час навещали соседа.",
+      "en": [
+        "By lunch we had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, они уже час навещали соседа.",
+      "en": [
+        "When we arrived, they had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду они уже час навещали соседа.",
+      "en": [
+        "By lunch they had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, он уже час навещал соседа.",
+      "en": [
+        "When we arrived, he had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду он уже час навещал соседа.",
+      "en": [
+        "By lunch he had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, она уже час навещала соседа.",
+      "en": [
+        "When we arrived, she had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду она уже час навещала соседа.",
+      "en": [
+        "By lunch she had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Анна уже час навещала соседа.",
+      "en": [
+        "When we arrived, Anna had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Анна уже час навещала соседа.",
+      "en": [
+        "By lunch Anna had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Том уже час навещал соседа.",
+      "en": [
+        "When we arrived, Tom had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Том уже час навещал соседа.",
+      "en": [
+        "By lunch Tom had been visiting the neighbour for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час готовил завтрак.",
+      "en": [
+        "When we arrived, I had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ты уже час готовил завтрак.",
+      "en": [
+        "When we arrived, you had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, мы уже час готовили завтрак.",
+      "en": [
+        "When we arrived, we had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, они уже час готовили завтрак.",
+      "en": [
+        "When we arrived, they had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, он уже час готовил завтрак.",
+      "en": [
+        "When we arrived, he had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, она уже час готовила завтрак.",
+      "en": [
+        "When we arrived, she had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Анна уже час готовила завтрак.",
+      "en": [
+        "When we arrived, Anna had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, Том уже час готовил завтрак.",
+      "en": [
+        "When we arrived, Tom had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, я уже час искал очки.",
+      "en": [
+        "When we arrived, I had been looking for the glasses for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду я уже час забывал кошелёк.",
+      "en": [
+        "By lunch I had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду ты уже час забывал кошелёк.",
+      "en": [
+        "By lunch you had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду мы уже час забывали кошелёк.",
+      "en": [
+        "By lunch we had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду они уже час забывали кошелёк.",
+      "en": [
+        "By lunch they had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду он уже час забывал кошелёк.",
+      "en": [
+        "By lunch he had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду она уже час забывала кошелёк.",
+      "en": [
+        "By lunch she had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Анна уже час забывала кошелёк.",
+      "en": [
+        "By lunch Anna had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Том уже час забывал кошелёк.",
+      "en": [
+        "By lunch Tom had been forgetting the wallet for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду я уже час оплачивал счёт.",
+      "en": [
+        "By lunch I had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду ты уже час оплачивал счёт.",
+      "en": [
+        "By lunch you had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду мы уже час оплачивали счёт.",
+      "en": [
+        "By lunch we had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду они уже час оплачивали счёт.",
+      "en": [
+        "By lunch they had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду он уже час оплачивал счёт.",
+      "en": [
+        "By lunch he had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду она уже час оплачивала счёт.",
+      "en": [
+        "By lunch she had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Анна уже час оплачивала счёт.",
+      "en": [
+        "By lunch Anna had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Том уже час оплачивал счёт.",
+      "en": [
+        "By lunch Tom had been paying the bill for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду я уже час готовил завтрак.",
+      "en": [
+        "By lunch I had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду ты уже час готовил завтрак.",
+      "en": [
+        "By lunch you had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду мы уже час готовили завтрак.",
+      "en": [
+        "By lunch we had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду они уже час готовили завтрак.",
+      "en": [
+        "By lunch they had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду он уже час готовил завтрак.",
+      "en": [
+        "By lunch he had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду она уже час готовила завтрак.",
+      "en": [
+        "By lunch she had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Анна уже час готовила завтрак.",
+      "en": [
+        "By lunch Anna had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду Том уже час готовил завтрак.",
+      "en": [
+        "By lunch Tom had been cooking breakfast for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "К обеду я уже час искал очки.",
+      "en": [
+        "By lunch I had been looking for the glasses for an hour."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Вчера я запыхался.",
+      "en": [
+        "I was out of breath yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера у меня болел глаз.",
+      "en": [
+        "My eye hurt yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас глаз красный.",
+      "en": [
+        "The eye is red now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я искал дорогу.",
+      "en": [
+        "When we arrived, I was looking for the road."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас дорога мокрый.",
+      "en": [
+        "The road is wet now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас гость виноватый.",
+      "en": [
+        "The guest is guilty now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас на кухне пахнет едой.",
+      "en": [
+        "The kitchen smells of food now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я искал компанию.",
+      "en": [
+        "When we arrived, I was looking for the company."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я плохо себя чувствовал.",
+      "en": [
+        "I felt bad yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я вскипятил чайник.",
+      "en": [
+        "When we arrived, I was boiling the kettle."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я растаял.",
+      "en": [
+        "When we arrived, I was melting."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я искал лёд.",
+      "en": [
+        "When we arrived, I was looking for the ice."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я искал дождь.",
+      "en": [
+        "When we arrived, I was looking for the rain."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я погулял.",
+      "en": [
+        "When we arrived, I was walking."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас они гостят у друзей.",
+      "en": [
+        "They are staying with friends now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас они в отпуске.",
+      "en": [
+        "They are on holiday now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера он работал усердно.",
+      "en": [
+        "He worked hard yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я улучшил результат.",
+      "en": [
+        "When we arrived, I was improving the result."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас он едет на велосипеде.",
+      "en": [
+        "He is riding by bike now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сейчас он жалуется на шум.",
+      "en": [
+        "He is complaining about the noise now."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера погода была плохой.",
+      "en": [
+        "The weather was bad yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я спорил.",
+      "en": [
+        "When we arrived, I was arguing."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сегодня поезд прибыл вовремя.",
+      "en": [
+        "The train arrived on time today."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я поверил истории.",
+      "en": [
+        "I believed the story yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я вспомнил адрес.",
+      "en": [
+        "I remembered the address yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я предпочёл чай.",
+      "en": [
+        "I preferred tea yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я услышал новость.",
+      "en": [
+        "I heard the news yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Суп был на вкус странным.",
+      "en": [
+        "The soup tasted strange."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Вчера я нуждался в перерыве.",
+      "en": [
+        "I needed a break yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я уронил очки.",
+      "en": [
+        "When we arrived, I was dropping the glasses."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я ехал.",
+      "en": [
+        "When we arrived, I was driving."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я искал скамейку.",
+      "en": [
+        "When we arrived, I was looking for the bench."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я танцевал.",
+      "en": [
+        "When we arrived, I was dancing."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я ожидал гостя.",
+      "en": [
+        "When we arrived, I was expecting the guest."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я забывал кошелёк.",
+      "en": [
+        "When we arrived, I was forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, ты забывал кошелёк.",
+      "en": [
+        "When we arrived, you were forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, мы забывали кошелёк.",
+      "en": [
+        "When we arrived, we were forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, они забывали кошелёк.",
+      "en": [
+        "When we arrived, they were forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, он забывал кошелёк.",
+      "en": [
+        "When we arrived, he was forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, она забывала кошелёк.",
+      "en": [
+        "When we arrived, she was forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, Анна забывала кошелёк.",
+      "en": [
+        "When we arrived, Anna was forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, Том забывал кошелёк.",
+      "en": [
+        "When we arrived, Tom was forgetting the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, я оплачивал счёт.",
+      "en": [
+        "When we arrived, I was paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, ты оплачивал счёт.",
+      "en": [
+        "When we arrived, you were paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, мы оплачивали счёт.",
+      "en": [
+        "When we arrived, we were paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, они оплачивали счёт.",
+      "en": [
+        "When we arrived, they were paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, он оплачивал счёт.",
+      "en": [
+        "When we arrived, he was paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, она оплачивала счёт.",
+      "en": [
+        "When we arrived, she was paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, Анна оплачивала счёт.",
+      "en": [
+        "When we arrived, Anna was paying the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Когда мы пришли, Том оплачивал счёт.",
+      "en": [
+        "When we arrived, Tom was paying the bill."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}

@@ -1,0 +1,1255 @@
+{
+  "id": 31,
+  "section": "Passive",
+  "title": "Perfect Passive",
+  "subtitle": "Результат над предметом к моменту",
+  "theory": [
+    {
+      "type": "p",
+      "text": "Perfect Passive нужен, когда к моменту важен результат действия над предметом. Форма: <b>have/had been + третья форма</b>."
+    },
+    {
+      "type": "h",
+      "text": "Когда правило нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Результат уже есть сейчас или уже был к прошлому моменту."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Когда правило не нужно"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Исполнитель важен.",
+        "Просто факт в прошлом."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Have been done — результат над предметом. Has done — исполнитель сам сделал."
+    }
+  ],
+  "words": [
+    {
+      "en": "deliver",
+      "ru": "доставлять",
+      "forms": "delivered, delivered"
+    },
+    {
+      "en": "steal",
+      "ru": "красть",
+      "forms": "stole, stolen"
+    },
+    {
+      "en": "document",
+      "ru": "документ"
+    },
+    {
+      "en": "dishes",
+      "ru": "посуда"
+    },
+    {
+      "en": "wash",
+      "ru": "мыть",
+      "forms": "washed, washed"
+    },
+    {
+      "en": "parcel",
+      "ru": "посылка"
+    },
+    {
+      "en": "picture",
+      "ru": "снимок"
+    },
+    {
+      "en": "roof",
+      "ru": "крыша"
+    },
+    {
+      "en": "flight",
+      "ru": "рейс"
+    },
+    {
+      "en": "passport",
+      "ru": "паспорт"
+    },
+    {
+      "en": "lecture",
+      "ru": "лекция"
+    },
+    {
+      "en": "report",
+      "ru": "отчёт"
+    },
+    {
+      "en": "bill",
+      "ru": "счёт"
+    },
+    {
+      "en": "wallet",
+      "ru": "кошелёк"
+    },
+    {
+      "en": "glasses",
+      "ru": "очки"
+    },
+    {
+      "en": "email",
+      "ru": "электронная почта"
+    },
+    {
+      "en": "laptop",
+      "ru": "ноутбук"
+    },
+    {
+      "en": "van",
+      "ru": "фургон"
+    },
+    {
+      "en": "accident",
+      "ru": "авария"
+    },
+    {
+      "en": "injure",
+      "ru": "ранить",
+      "forms": "injured, injured"
+    },
+    {
+      "en": "cigarette",
+      "ru": "сигарета"
+    },
+    {
+      "en": "paper",
+      "ru": "бумага"
+    },
+    {
+      "en": "bridge",
+      "ru": "мост"
+    },
+    {
+      "en": "concert",
+      "ru": "концерт"
+    },
+    {
+      "en": "jacket",
+      "ru": "куртка"
+    },
+    {
+      "en": "uniform",
+      "ru": "форма"
+    },
+    {
+      "en": "visa",
+      "ru": "виза"
+    },
+    {
+      "en": "photo",
+      "ru": "фотография"
+    },
+    {
+      "en": "umbrella",
+      "ru": "зонт"
+    },
+    {
+      "en": "guitar",
+      "ru": "гитара"
+    },
+    {
+      "en": "sofa",
+      "ru": "диван"
+    },
+    {
+      "en": "wedding",
+      "ru": "свадьба"
+    },
+    {
+      "en": "team",
+      "ru": "команда"
+    },
+    {
+      "en": "kettle",
+      "ru": "чайник"
+    },
+    {
+      "en": "fence",
+      "ru": "забор"
+    },
+    {
+      "en": "piano",
+      "ru": "пианино"
+    },
+    {
+      "en": "carpet",
+      "ru": "ковёр"
+    },
+    {
+      "en": "pan",
+      "ru": "сковородка"
+    },
+    {
+      "en": "tap",
+      "ru": "кран"
+    },
+    {
+      "en": "client",
+      "ru": "клиент"
+    }
+  ],
+  "items": [
+    {
+      "ru": "Посылку уже доставили.",
+      "en": [
+        "The parcel has already been delivered."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк уже украли.",
+      "en": [
+        "The wallet has already been stolen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Документ уже проверили.",
+      "en": [
+        "The document has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду уже проверили.",
+      "en": [
+        "The dishes have already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посуду уже помыли.",
+      "en": [
+        "The dishes have already been washed."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Снимок уже проверили.",
+      "en": [
+        "The picture has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Крышу уже проверили.",
+      "en": [
+        "The roof has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Рейс уже проверили.",
+      "en": [
+        "The flight has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Паспорт уже проверили.",
+      "en": [
+        "The passport has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекцию уже проверили.",
+      "en": [
+        "The lecture has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт уже проверили.",
+      "en": [
+        "The report has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт уже проверили.",
+      "en": [
+        "The bill has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки уже проверили.",
+      "en": [
+        "The glasses have already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Письмо уже проверили.",
+      "en": [
+        "The email has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ноутбук уже проверили.",
+      "en": [
+        "The laptop has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Фургон уже проверили.",
+      "en": [
+        "The van has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Аварию уже проверили.",
+      "en": [
+        "The accident has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пассажира уже ранили.",
+      "en": [
+        "The passenger has already been injured."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сигарету уже проверили.",
+      "en": [
+        "The cigarette has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Бумагу уже проверили.",
+      "en": [
+        "The paper has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Мост уже проверили.",
+      "en": [
+        "The bridge has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Концерт уже проверили.",
+      "en": [
+        "The concert has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Куртку уже проверили.",
+      "en": [
+        "The jacket has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Форму уже проверили.",
+      "en": [
+        "The uniform has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Визу уже проверили.",
+      "en": [
+        "The visa has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Фотографию уже проверили.",
+      "en": [
+        "The photo has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Зонт уже проверили.",
+      "en": [
+        "The umbrella has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Гитару уже проверили.",
+      "en": [
+        "The guitar has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Диван уже проверили.",
+      "en": [
+        "The sofa has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Свадьбу уже проверили.",
+      "en": [
+        "The wedding has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Команду уже проверили.",
+      "en": [
+        "The team has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Чайник уже проверили.",
+      "en": [
+        "The kettle has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор уже проверили.",
+      "en": [
+        "The fence has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Пианино уже проверили.",
+      "en": [
+        "The piano has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр уже проверили.",
+      "en": [
+        "The carpet has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку уже проверили.",
+      "en": [
+        "The pan has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кран уже проверили.",
+      "en": [
+        "The tap has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Клиента уже проверили.",
+      "en": [
+        "The client has already been checked."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк уже забыли на кухне.",
+      "en": [
+        "The wallet has already been forgotten in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, кошелёк уже забыли на кухне.",
+      "en": [
+        "When we arrived, the wallet had already been forgotten in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк уже забыли дома.",
+      "en": [
+        "The wallet has already been forgotten at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, кошелёк уже забыли дома.",
+      "en": [
+        "When we arrived, the wallet had already been forgotten at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Кошелёк уже забыли у двери.",
+      "en": [
+        "The wallet has already been forgotten by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, кошелёк уже забыли у двери.",
+      "en": [
+        "When we arrived, the wallet had already been forgotten by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт уже оплатили у двери.",
+      "en": [
+        "The bill has already been paid by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, счёт уже оплатили у двери.",
+      "en": [
+        "When we arrived, the bill had already been paid by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт уже оплатили на кухне.",
+      "en": [
+        "The bill has already been paid in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, счёт уже оплатили на кухне.",
+      "en": [
+        "When we arrived, the bill had already been paid in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Счёт уже оплатили дома.",
+      "en": [
+        "The bill has already been paid at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, счёт уже оплатили дома.",
+      "en": [
+        "When we arrived, the bill had already been paid at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки уже нашли у двери.",
+      "en": [
+        "The glasses have already been found by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, очки уже нашли у двери.",
+      "en": [
+        "When we arrived, the glasses had already been found by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки уже нашли на кухне.",
+      "en": [
+        "The glasses have already been found in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, очки уже нашли на кухне.",
+      "en": [
+        "When we arrived, the glasses had already been found in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Очки уже нашли дома.",
+      "en": [
+        "The glasses have already been found at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, очки уже нашли дома.",
+      "en": [
+        "When we arrived, the glasses had already been found at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку уже сожгли на кухне.",
+      "en": [
+        "The pan has already been burnt in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, сковородку уже сожгли на кухне.",
+      "en": [
+        "When we arrived, the pan had already been burnt in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку уже сожгли дома.",
+      "en": [
+        "The pan has already been burnt at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, сковородку уже сожгли дома.",
+      "en": [
+        "When we arrived, the pan had already been burnt at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Сковородку уже сожгли у двери.",
+      "en": [
+        "The pan has already been burnt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, сковородку уже сожгли у двери.",
+      "en": [
+        "When we arrived, the pan had already been burnt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр уже почистили у двери.",
+      "en": [
+        "The carpet has already been cleaned by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ковёр уже почистили у двери.",
+      "en": [
+        "When we arrived, the carpet had already been cleaned by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр уже почистили на кухне.",
+      "en": [
+        "The carpet has already been cleaned in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ковёр уже почистили на кухне.",
+      "en": [
+        "When we arrived, the carpet had already been cleaned in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Ковёр уже почистили дома.",
+      "en": [
+        "The carpet has already been cleaned at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, ковёр уже почистили дома.",
+      "en": [
+        "When we arrived, the carpet had already been cleaned at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту уже проверили дома.",
+      "en": [
+        "The email has already been checked at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, почту уже проверили дома.",
+      "en": [
+        "When we arrived, the email had already been checked at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту уже проверили у двери.",
+      "en": [
+        "The email has already been checked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, почту уже проверили у двери.",
+      "en": [
+        "When we arrived, the email had already been checked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Почту уже проверили на кухне.",
+      "en": [
+        "The email has already been checked in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, почту уже проверили на кухне.",
+      "en": [
+        "When we arrived, the email had already been checked in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт уже написали на кухне.",
+      "en": [
+        "The report has already been written in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, отчёт уже написали на кухне.",
+      "en": [
+        "When we arrived, the report had already been written in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт уже написали дома.",
+      "en": [
+        "The report has already been written at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, отчёт уже написали дома.",
+      "en": [
+        "When we arrived, the report had already been written at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Отчёт уже написали у двери.",
+      "en": [
+        "The report has already been written by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, отчёт уже написали у двери.",
+      "en": [
+        "When we arrived, the report had already been written by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Забор уже покрасили у двери.",
+      "en": [
+        "The fence has already been painted by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, забор уже покрасили у двери.",
+      "en": [
+        "When we arrived, the fence had already been painted by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа уже навестили дома.",
+      "en": [
+        "The neighbour has already been visited at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, соседа уже навестили дома.",
+      "en": [
+        "When we arrived, the neighbour had already been visited at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа уже навестили у двери.",
+      "en": [
+        "The neighbour has already been visited by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, соседа уже навестили у двери.",
+      "en": [
+        "When we arrived, the neighbour had already been visited by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Соседа уже навестили на кухне.",
+      "en": [
+        "The neighbour has already been visited in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, соседа уже навестили на кухне.",
+      "en": [
+        "When we arrived, the neighbour had already been visited in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак уже приготовили на кухне.",
+      "en": [
+        "Breakfast has already been cooked in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, завтрак уже приготовили на кухне.",
+      "en": [
+        "When we arrived, breakfast had already been cooked in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак уже приготовили дома.",
+      "en": [
+        "Breakfast has already been cooked at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, завтрак уже приготовили дома.",
+      "en": [
+        "When we arrived, breakfast had already been cooked at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Завтрак уже приготовили у двери.",
+      "en": [
+        "Breakfast has already been cooked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, завтрак уже приготовили у двери.",
+      "en": [
+        "When we arrived, breakfast had already been cooked by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство уже пролили дома.",
+      "en": [
+        "The medicine has already been spilt at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, лекарство уже пролили дома.",
+      "en": [
+        "When we arrived, the medicine had already been spilt at home."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство уже пролили у двери.",
+      "en": [
+        "The medicine has already been spilt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, лекарство уже пролили у двери.",
+      "en": [
+        "When we arrived, the medicine had already been spilt by the door."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Лекарство уже пролили на кухне.",
+      "en": [
+        "The medicine has already been spilt in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Когда мы пришли, лекарство уже пролили на кухне.",
+      "en": [
+        "When we arrived, the medicine had already been spilt in the kitchen."
+      ],
+      "focus": "rule"
+    },
+    {
+      "ru": "Посылку доставили вчера.",
+      "en": [
+        "The parcel was delivered yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кошелёк украли вчера.",
+      "en": [
+        "The wallet was stolen yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Документ проверили вчера.",
+      "en": [
+        "The document was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Посуду проверили вчера.",
+      "en": [
+        "The dishes were checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Посуду помыли вчера.",
+      "en": [
+        "The dishes were washed yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Снимок проверили вчера.",
+      "en": [
+        "The picture was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Крышу проверили вчера.",
+      "en": [
+        "The roof was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Рейс проверили вчера.",
+      "en": [
+        "The flight was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Паспорт проверили вчера.",
+      "en": [
+        "The passport was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Лекцию проверили вчера.",
+      "en": [
+        "The lecture was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Отчёт проверили вчера.",
+      "en": [
+        "The report was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Счёт проверили вчера.",
+      "en": [
+        "The bill was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Очки проверили вчера.",
+      "en": [
+        "The glasses were checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Письмо проверили вчера.",
+      "en": [
+        "The email was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ноутбук проверили вчера.",
+      "en": [
+        "The laptop was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Фургон проверили вчера.",
+      "en": [
+        "The van was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Аварию проверили вчера.",
+      "en": [
+        "The accident was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Пассажира ранили вчера.",
+      "en": [
+        "The passenger was injured yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сигарету проверили вчера.",
+      "en": [
+        "The cigarette was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Бумагу проверили вчера.",
+      "en": [
+        "The paper was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мост проверили вчера.",
+      "en": [
+        "The bridge was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Концерт проверили вчера.",
+      "en": [
+        "The concert was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Куртку проверили вчера.",
+      "en": [
+        "The jacket was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Форму проверили вчера.",
+      "en": [
+        "The uniform was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Визу проверили вчера.",
+      "en": [
+        "The visa was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Фотографию проверили вчера.",
+      "en": [
+        "The photo was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Зонт проверили вчера.",
+      "en": [
+        "The umbrella was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Гитару проверили вчера.",
+      "en": [
+        "The guitar was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Диван проверили вчера.",
+      "en": [
+        "The sofa was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Свадьбу проверили вчера.",
+      "en": [
+        "The wedding was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Команду проверили вчера.",
+      "en": [
+        "The team was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Чайник проверили вчера.",
+      "en": [
+        "The kettle was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Забор проверили вчера.",
+      "en": [
+        "The fence was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Пианино проверили вчера.",
+      "en": [
+        "The piano was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ковёр проверили вчера.",
+      "en": [
+        "The carpet was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Сковородку проверили вчера.",
+      "en": [
+        "The pan was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кран проверили вчера.",
+      "en": [
+        "The tap was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Клиента проверили вчера.",
+      "en": [
+        "The client was checked yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я уже забыл кошелёк.",
+      "en": [
+        "I have already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Кошелёк забыли вчера.",
+      "en": [
+        "The wallet was forgotten yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты уже забыл кошелёк.",
+      "en": [
+        "You have already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Мы уже забыли кошелёк.",
+      "en": [
+        "We have already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Они уже забыли кошелёк.",
+      "en": [
+        "They have already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Он уже забыл кошелёк.",
+      "en": [
+        "He has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Она уже забыла кошелёк.",
+      "en": [
+        "She has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Анна уже забыла кошелёк.",
+      "en": [
+        "Anna has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Том уже забыл кошелёк.",
+      "en": [
+        "Tom has already forgotten the wallet."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Я уже оплатил счёт.",
+      "en": [
+        "I have already paid the bill."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Счёт оплатили вчера.",
+      "en": [
+        "The bill was paid yesterday."
+      ],
+      "focus": "contrast"
+    },
+    {
+      "ru": "Ты уже оплатил счёт.",
+      "en": [
+        "You have already paid the bill."
+      ],
+      "focus": "contrast"
+    }
+  ]
+}
