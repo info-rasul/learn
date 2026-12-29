@@ -1526,6 +1526,13 @@ body.task-open {
   transition: background 0.2s;
 }
 
+.task-answer > span {
+  display: block;
+  width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
 .task-answer.correct {
   background: var(--good-soft);
   color: var(--good);
@@ -1541,19 +1548,28 @@ body.task-open {
 
 .task-input {
   display: flex;
+  align-items: flex-end;
   gap: 0.5rem;
   width: 100%;
 }
 
-.task-input input {
+.task-input textarea {
   flex: 1;
   min-width: 0;
+  min-height: 2.4rem;
+  max-height: none;
   padding: 0.5rem 0.25rem;
   border: 0;
   border-bottom: 2px solid var(--bar);
   background: transparent;
+  font: inherit;
   font-size: 1.35rem;
+  line-height: 1.35;
   outline: none;
+  resize: none;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
 
 .task-input .btn {

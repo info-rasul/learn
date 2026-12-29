@@ -68,7 +68,7 @@ export default function TaskScreen(props: Props) {
   const [listening, setListening] = useState(false);
   const [voiceError, setVoiceError] = useState('');
   const stopListening = useRef<() => void>(() => {});
-  const inputRef = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   const closest = closestAnswer(answer, item.en);
   const hint = findVerb(item.en[0]);
@@ -128,6 +128,18 @@ export default function TaskScreen(props: Props) {
   useEffect(() => {
     if (mode === 'keyboard' && status === 'answer' && !sheet) inputRef.current?.focus();
   }, [mode, status, sheet]);
+
+  useEffect(() => {
+    const fit = () => {
+      const field = inputRef.current;
+      if (!field) return;
+      field.style.height = 'auto';
+      field.style.height = `${field.scrollHeight + 2}px`;
+    };
+    fit();
+    window.addEventListener('resize', fit);
+    return () => window.removeEventListener('resize', fit);
+  }, [input, mode, status]);
 
   const onNextRef = useRef(onNext);
   onNextRef.current = onNext;
@@ -241,10 +253,17 @@ export default function TaskScreen(props: Props) {
                 check(input);
               }}
             >
-              <input
+              <textarea
                 ref={inputRef}
+                rows={1}
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    check(input);
+                  }
+                }}
                 placeholder="Введите перевод"
                 autoCapitalize="sentences"
                 autoCorrect="off"
